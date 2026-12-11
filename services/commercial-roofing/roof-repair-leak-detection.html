@@ -165,7 +165,7 @@
   <!-- ===================== FONTS ===================== -->
   <link href="https://fonts.googleapis.com" rel="preconnect"/>
   <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
-  <link href="https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@100..900&amp;amp;display=swap" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@400;500;600&amp;family=Inter:wght@100..900&amp;display=swap" rel="stylesheet"/>
   <link href="https://use.typekit.net/vml5vif.css" rel="stylesheet"/>
   <!-- ===================== SHARED ASSETS ===================== -->
   <!-- Matomo -->
@@ -261,6 +261,9 @@
   <link href="/vendor/lenis.css" rel="stylesheet"/>
   <link href="/homepage.css?v=20261115-site-theme" rel="stylesheet"/>
   <link href="/site-theme.css?v=20261115-sticky-header" rel="stylesheet"/>
+  <link rel="stylesheet" href="/index-layout.css?v=20261210-site-footer" />
+  <link rel="stylesheet" href="/commercial-roofing-theme.css?v=19" />
+ <link rel="stylesheet" href="/roof-repair-layout.css?v=25" />
  </head>
  <style>
   :root {
@@ -1071,23 +1074,8 @@
     .stat-bar-inner       { grid-template-columns: 1fr 1fr; }
   }
  </style>
- <body class="site-page" data-page="services/commercial-roofing/roof-repair-leak-detection.html">
-  <div class="utility">
-   <div class="wrap">
-    <span>
-     Commercial roofing &amp; construction · Greater Houston
-    </span>
-    <a href="tel:+12813976614">
-     <span aria-hidden="true" class="status-dot">
-     </span>
-     24/7 emergency service
-     <b>
-      (281) 397-6614
-     </b>
-    </a>
-   </div>
-  </div>
-  <header class="site-header">
+ <body class="site-page roofing-page roof-repair-page" data-page="services/commercial-roofing/roof-repair-leak-detection.html">
+  <header class="site-header" id="home-navigation">
    <div class="wrap header-inner">
     <a aria-label="All-Type home" class="brand" href="/index.html">
      <img alt="All-Type Roofing &amp; Construction" height="78" src="/images/optimized/alltype-logo.webp" width="214"/>
@@ -1176,456 +1164,126 @@
      <a href="/about.html">
       About
      </a>
-     <a aria-label="Call All-Type at (281) 397-6614" class="button small nav-call" href="tel:+12813976614">
-      <svg aria-hidden="true" class="nav-phone-icon" fill="currentColor" focusable="false" viewbox="0 0 24 24">
-       <path d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.01-.24 11.47 11.47 0 003.59.57 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1 11.47 11.47 0 00.57 3.59 1 1 0 01-.25 1.01l-2.2 2.19z">
-       </path>
-      </svg>
-      CALL
-     </a>
+     <a class="button small nav-contact" href="/contact.html"><span class="nav-quote-label">Get a Free Quote</span><span class="nav-mobile-contact-label">Contact</span></a>
     </nav>
    </div>
   </header>
   <main id="main-content">
-   <nav aria-label="Breadcrumb" class="seo-breadcrumbs container">
-    <a href="/index.html">
-     Home
-    </a>
-    <span aria-hidden="true">
-     /
-    </span>
-    <a href="/services.html">
-     Services
-    </a>
-    <span aria-hidden="true">
-     /
-    </span>
-    <a href="/services/commercial-roofing.html">
-     Commercial Roofing
-    </a>
-    <span aria-hidden="true">
-     /
-    </span>
-    <span aria-current="page">
-     Commercial Roof Repair &amp; Leak Detection in Houston
-    </span>
-   </nav>
    <!-- ══════════ HERO ══════════ -->
-   <section class="about-hero page-hero page-section photo-page-hero">
-    <div class="hero-image-wrap page-hero-backdrop">
-     <img alt="Aerial view of a flat high-rise roof with rows of rooftop mechanical equipment" src="/images/services/commercial-metal-roof-restored-surface.webp"/>
-    </div>
-    <div class="container about-hero-inner">
-     <div class="hero-top-row">
-      <div class="hero-heading-wrap">
-       <span class="hero-eyebrow">
-        Services
-       </span>
-       <h1 class="hero-title">
-        Commercial
-        <span>
-         Roof Repair &amp; Leak Detection
-        </span>
-        in Houston
-       </h1>
-      </div>
-     </div>
-     <div class="hero-bottom-row">
-      <div class="hero-copy">
-       <p>
-        A commercial roof leak can shut down operations, damage inventory, and compromise your building's structure fast. At All-Type Roofing and Construction, we respond quickly — diagnosing the source of the leak with precision and repairing it right the first time.
-       </p>
-       <p>
-        We serve warehouses, retail centers, industrial facilities, and multi-tenant properties throughout the greater Houston area with honest assessments and long-term solutions.
-       </p>
-      </div>
-     </div>
+   <section class="hero roofing-hero" aria-labelledby="roofing-hero-title">
+    <img class="hero-backdrop hero-backdrop-fit" src="/images/services/roof-cleaning-2.webp" alt="Flat commercial rooftop beneath a cloudy skyline" fetchpriority="high" />
+    <div class="wrap hero-content">
+      <h1 id="roofing-hero-title">Commercial Roof Repair &amp; Leak Detection in Houston</h1>
+      <p class="hero-description">From the first ceiling stain to the final sealed seam, our Houston crews trace the leak and repair the roof where water gets in.</p>
+      <a class="hero-estimate-link" href="/contact.html">Request an inspection</a>
     </div>
    </section>
-   <section class="service-comparison-section page-section" id="service-before-after">
-    <div class="container">
-     <h2>
-      Services: Before &amp; After
-     </h2>
-     <p class="service-comparison-intro">
-      Explore our services and before-and-after project photos below.
-     </p>
-     <nav aria-label="Services on this page" class="service-comparison-jumps">
-      <a href="#commercial-roof-repairs">
-       Roof Repair
-      </a>
-     </nav>
-     <article class="service-comparison" id="commercial-roof-repairs">
-      <h3>
-       Roof Repair
-      </h3>
-      <div class="service-comparison-images">
-       <figure class="service-comparison-photo">
+<section class="repair-spread" id="service-before-after"><header id="commercial-roof-repairs"><h2>Roof repair, before &amp; after</h2><p>A puncture in the roof membrane can let water reach the building below. See the damage up close and the sealed patch that covers it.</p></header><div class="repair-pair"><figure>
         <figcaption>
          Before
         </figcaption>
         <img alt="Close-up of a puncture in a commercial roof membrane before repair" decoding="async" height="1957" loading="lazy" src="/images/services/roof-repair-1.webp" width="2048"/>
-       </figure>
-       <figure class="service-comparison-photo">
+       </figure><figure>
         <figcaption>
          After
         </figcaption>
         <img alt="White repair patch sealed over an existing commercial roof membrane" decoding="async" height="2048" loading="lazy" src="/images/services/roof-repair-2.webp" width="2048"/>
        </figure>
-      </div>
-      <h3 class="roof-repair-photo-heading">
-       Commercial Roofing Project Photos
-      </h3>
-      <div aria-label="Metal roof repair project photos" class="roof-repair-feature-grid">
-       <figure class="roof-repair-feature-photo">
-        <img alt="Metal roof ridge with patched seams" decoding="async" height="1800" loading="lazy" src="/images/services/commercial-roof-ridge-repair-detail.webp" width="1350"/>
+       <div class="repair-scope-panel">
+         <h3>Scope details</h3>
+         <p>We check the membrane around the puncture, then inspect nearby seams, flashing, and drains to trace where water enters.</p>
+         <p>When requesting a repair, tell us where the leak appears, when it happens, and which repairs have already been tried.</p>
+         <a href="/services/commercial-roofing/emergency-roof-repair.html">Emergency roof repair</a>
+       </div>
+     </div></section>
+   <section class="repair-band" aria-label="All-Type at a glance"><div><strong>24/7</strong><span>Emergency Leak Response</span></div><div><strong>100+</strong><span>Yrs. Combined Experience</span></div><div><strong>500+</strong><span>Roofing Projects Completed</span></div><div><strong>Fully</strong><span>Licensed &amp; Insured</span></div></section>
+   <section class="repair-spread repair-process"><header><h2>How we find the leak</h2><p>Water can travel across a roof before it shows up indoors. Our crews trace that path before recommending a repair.</p><img class="diagnostic-photo" loading="lazy" src="/images/refreshed/rooftop-inspection.jpg" alt="Commercial rooftop inspection"></header><div class="repair-steps"><article><small>Step 01</small><h3>On-Site Inspection</h3><p>We perform a full visual inspection of your roof surface, membrane seams, flashing, penetrations, drains, and parapet walls to identify all potential problem areas.</p></article><article><small>Step 02</small><h3>Infrared &amp; Moisture Scanning</h3><p>For complex or hidden leaks, we use infrared thermal imaging to detect wet insulation and trapped moisture beneath the membrane surface — without tearing anything up.</p></article><article><small>Step 03</small><h3>Diagnostic Report</h3><p>You receive a clear written report outlining the leak source, affected areas, and our recommended repair plan — with honest options and no upsells.</p></article><article><small>Step 04</small><h3>Repair &amp; Verification</h3><p>Once approved, we complete repairs using materials matched to your existing system. We verify the fix before we leave — and follow up to make sure the problem is solved.</p></article></div></section>
+   <section class="repair-spread repair-split" id="repair-services"><div><h2>Repair services</h2><img loading="lazy" src="/images/services/commercial-roof-ridge-repair-detail.webp" alt="Repaired seams along a commercial metal roof ridge"></div><div class="repair-options"><details name="repair-services"><summary>Emergency Roof Leak Repair</summary><p>For water entering an occupied space, tell us which tenant or room is affected and whether the leak is still active.</p></details><details name="repair-services"><summary>Infrared Leak Detection</summary><p>When the surface offers few clues, moisture scanning helps narrow the search for wet insulation beneath the membrane.</p></details><details name="repair-services"><summary>TPO, EPDM &amp; PVC Membrane Repair</summary><p>We identify the existing membrane and select a compatible patch for punctures, splits, and open laps.</p></details><details name="repair-services"><summary>Seam &amp; Flashing Repair</summary><p>We inspect the joints where roof sheets overlap and the flashing where the roof meets a wall or curb.</p></details><details name="repair-services"><summary>Penetration &amp; Pipe Boot Sealing</summary><p>We check the seal where each pipe or piece of equipment passes through the roof.</p></details><details name="repair-services"><summary>Ponding Water &amp; Drainage Solutions</summary><p>We trace standing water to blocked outlets, low spots, or drainage details that need attention.</p></details><details name="repair-services"><summary>Storm &amp; Hail Damage Repair</summary><p>After severe weather, we check exposed edges, lifted material, and impact marks for openings.</p></details><details name="repair-services"><summary>Preventative Maintenance Programs</summary><p>Scheduled inspections track vulnerable seams, drains, and previous repairs before the next storm.</p></details></div></section>
+   <aside class="repair-call" aria-labelledby="leak-response">
+     <h2 id="leak-response">24/7 emergency roof repair</h2>
+     <span class="repair-call-label">Emergency line</span>
+     <a href="tel:+12813976614" aria-label="Call the emergency line at (281) 397-6614">(281) 397-6614</a>
+     <p>If water is coming in, call with the property address and the location of the leak. Our Houston team takes calls day and night.</p>
+   </aside>
+   <section class="repair-spread leak-causes" id="roof-leak-causes">
+     <header><h2>Where roof leaks start</h2><p>Water can travel before it reaches your ceiling. These are three places our crews check when tracing a Houston roof leak.</p></header>
+     <div class="work-grid">
+       <a class="work-card" href="#repair-services">
+         <img loading="lazy" src="/images/services/commercial-metal-roof-seams-overview.webp" alt="Parallel seams across a metal roof">
+         <div><h3>Seams &amp; surfaces</h3><p class="work-description">Sun exposure can shrink a membrane and pull seams apart. Hail and foot traffic can also leave small punctures.</p>
+           <span class="work-arrow" aria-hidden="true"><svg
+                  class="brand-arrow"
+                  viewBox="0 0 600 378"
+                  aria-hidden="true"
+                  focusable="false"
+                >
+                  <g transform="translate(0,378) scale(0.05,-0.05)" fill="currentColor">
+                    <path
+                      d="M5465 6827 l5 -716 280 -162 c154 -89 429 -247 610 -352 462 -268 1778 -1026 1970 -1136 l160 -91 -4240 -10 -4240 -10 -5 -615 -6 -615 4172 0 c2294 0 4167 -7 4161 -16 -5 -9 -112 -76 -236 -148 -680 -394 -1274 -737 -1656 -956 -236 -135 -502 -288 -590 -340 -88 -52 -212 -123 -275 -158 l-115 -65 0 -708 c0 -390 4 -709 8 -709 11 0 602 340 3252 1870 138 79 462 266 720 415 259 149 578 333 710 410 577 333 788 455 1240 715 264 152 505 292 537 311 l56 35 -106 63 c-109 66 -549 320 -1317 760 -236 136 -479 277 -540 313 -141 83 -1887 1091 -2060 1188 -71 40 -251 143 -400 230 -148 86 -436 253 -640 370 -203 117 -523 302 -710 410 -187 108 -403 232 -480 276 -77 43 -169 96 -205 118 l-66 40 6 -717z"
+                    />
+                  </g></svg></span>
+         </div>
+       </a>
+       <a class="work-card" href="#repair-services">
+         <img loading="lazy" src="/images/services/commercial-roof-stack-flashing-detail.webp" alt="Flashing around a rooftop stack">
+         <div><h3>Edges &amp; penetrations</h3><p class="work-description">Wind can lift a roof edge. Cracked pipe boots and loose flashing around walls or curbs give rain a way inside.</p>
+           <span class="work-arrow" aria-hidden="true"><svg
+                  class="brand-arrow"
+                  viewBox="0 0 600 378"
+                  aria-hidden="true"
+                  focusable="false"
+                >
+                  <g transform="translate(0,378) scale(0.05,-0.05)" fill="currentColor">
+                    <path
+                      d="M5465 6827 l5 -716 280 -162 c154 -89 429 -247 610 -352 462 -268 1778 -1026 1970 -1136 l160 -91 -4240 -10 -4240 -10 -5 -615 -6 -615 4172 0 c2294 0 4167 -7 4161 -16 -5 -9 -112 -76 -236 -148 -680 -394 -1274 -737 -1656 -956 -236 -135 -502 -288 -590 -340 -88 -52 -212 -123 -275 -158 l-115 -65 0 -708 c0 -390 4 -709 8 -709 11 0 602 340 3252 1870 138 79 462 266 720 415 259 149 578 333 710 410 577 333 788 455 1240 715 264 152 505 292 537 311 l56 35 -106 63 c-109 66 -549 320 -1317 760 -236 136 -479 277 -540 313 -141 83 -1887 1091 -2060 1188 -71 40 -251 143 -400 230 -148 86 -436 253 -640 370 -203 117 -523 302 -710 410 -187 108 -403 232 -480 276 -77 43 -169 96 -205 118 l-66 40 6 -717z"
+                    />
+                  </g></svg></span>
+         </div>
+       </a>
+       <a class="work-card" href="#repair-services">
+         <img loading="lazy" src="/images/services/drain-cleanout-1.webp" alt="Roof drain before cleanout">
+         <div><h3>Drains &amp; low spots</h3><p class="work-description">Blocked outlets let water collect. We check for ponding and inspect the seams and seals around the drain.</p>
+           <span class="work-arrow" aria-hidden="true"><svg
+                  class="brand-arrow"
+                  viewBox="0 0 600 378"
+                  aria-hidden="true"
+                  focusable="false"
+                >
+                  <g transform="translate(0,378) scale(0.05,-0.05)" fill="currentColor">
+                    <path
+                      d="M5465 6827 l5 -716 280 -162 c154 -89 429 -247 610 -352 462 -268 1778 -1026 1970 -1136 l160 -91 -4240 -10 -4240 -10 -5 -615 -6 -615 4172 0 c2294 0 4167 -7 4161 -16 -5 -9 -112 -76 -236 -148 -680 -394 -1274 -737 -1656 -956 -236 -135 -502 -288 -590 -340 -88 -52 -212 -123 -275 -158 l-115 -65 0 -708 c0 -390 4 -709 8 -709 11 0 602 340 3252 1870 138 79 462 266 720 415 259 149 578 333 710 410 577 333 788 455 1240 715 264 152 505 292 537 311 l56 35 -106 63 c-109 66 -549 320 -1317 760 -236 136 -479 277 -540 313 -141 83 -1887 1091 -2060 1188 -71 40 -251 143 -400 230 -148 86 -436 253 -640 370 -203 117 -523 302 -710 410 -187 108 -403 232 -480 276 -77 43 -169 96 -205 118 l-66 40 6 -717z"
+                    />
+                  </g></svg></span>
+         </div>
+       </a>
+     </div>
+   </section>
+   <section class="repair-spread"><header><h2>Roof repair project photos</h2></header><div class="repair-gallery"><figure>
+        <button type="button" aria-label="Enlarge photo: Metal roof ridge with patched seams"><img alt="Metal roof ridge with patched seams" decoding="async" height="1800" loading="lazy" src="/images/services/commercial-roof-ridge-repair-detail.webp" width="1350"/><span aria-hidden="true">+</span></button>
         <figcaption>
          Metal roof ridge with patched seams
         </figcaption>
-       </figure>
-       <figure class="roof-repair-feature-photo">
-        <img alt="Industrial standing-seam metal roof with rooftop equipment" decoding="async" height="1800" loading="lazy" src="/images/services/commercial-industrial-metal-roof-overview.webp" width="1350"/>
+       </figure><figure>
+        <button type="button" aria-label="Enlarge photo: Industrial standing-seam metal roof with rooftop equipment"><img alt="Industrial standing-seam metal roof with rooftop equipment" decoding="async" height="1800" loading="lazy" src="/images/services/commercial-industrial-metal-roof-overview.webp" width="1350"/><span aria-hidden="true">+</span></button>
         <figcaption>
          Industrial standing-seam metal roof with rooftop equipment
         </figcaption>
-       </figure>
-       <figure class="roof-repair-feature-photo">
-        <img alt="Industrial metal roof with skylight and ventilation details" decoding="async" height="1350" loading="lazy" src="/images/services/commercial-metal-roof-maintenance-overview.webp" width="1800"/>
+       </figure><figure>
+        <button type="button" aria-label="Enlarge photo: Industrial metal roof with skylight and ventilation details"><img alt="Industrial metal roof with skylight and ventilation details" decoding="async" height="1350" loading="lazy" src="/images/services/commercial-metal-roof-maintenance-overview.webp" width="1800"/><span aria-hidden="true">+</span></button>
         <figcaption>
          Industrial metal roof with skylight and ventilation details
         </figcaption>
-       </figure>
-       <figure class="roof-repair-feature-photo">
-        <img alt="Patches across an industrial metal roof" decoding="async" height="1800" loading="lazy" src="/images/services/commercial-metal-roof-patch-detail.webp" width="1350"/>
+       </figure><figure>
+        <button type="button" aria-label="Enlarge photo: Patches across an industrial metal roof"><img alt="Patches across an industrial metal roof" decoding="async" height="1800" loading="lazy" src="/images/services/commercial-metal-roof-patch-detail.webp" width="1350"/><span aria-hidden="true">+</span></button>
         <figcaption>
          Patches across an industrial metal roof
         </figcaption>
-       </figure>
-       <figure class="roof-repair-feature-photo">
-        <img alt="Industrial roof showing multiple prior repair areas" decoding="async" height="1800" loading="lazy" src="/images/services/commercial-metal-roof-repair-areas.webp" width="1350"/>
+       </figure><figure>
+        <button type="button" aria-label="Enlarge photo: Industrial roof showing multiple prior repair areas"><img alt="Industrial roof showing multiple prior repair areas" decoding="async" height="1800" loading="lazy" src="/images/services/commercial-metal-roof-repair-areas.webp" width="1350"/><span aria-hidden="true">+</span></button>
         <figcaption>
          Industrial roof showing multiple prior repair areas
         </figcaption>
-       </figure>
-      </div>
-      <p class="service-comparison-description">
-       Diagnosis and targeted repair of commercial roofing leaks and damaged details. We review the affected area, seams, flashings, penetrations, and drainage before defining the repair instead of relying only on the interior stain location.
-      </p>
-      <details class="service-scope-details">
-       <summary>
-        Scope details
-       </summary>
-       <p>
-        All-Type repairs commercial roofing at shopping centers, storefronts, offices, and warehouses. We assess the reported leak together with seams, flashings, penetrations, roof edges, and drainage to define a targeted repair.
-       </p>
-       <p>
-        Tell us which tenant or roof area is affected, when water enters, and what repairs have already been attempted. Active leaks or exposed roofing can be directed to
-        <a href="/services/commercial-roofing/emergency-roof-repair.html">
-         24/7 emergency commercial roof repair
-        </a>
-        .
-       </p>
-      </details>
-     </article>
-    </div>
-   </section>
-   <!-- ══════════ STAT BAR ══════════ -->
-   <div class="stat-bar">
-    <div class="container stat-bar-inner">
-     <div class="stat-item">
-      <div class="stat-num">
-       24/7
-      </div>
-      <div class="stat-label">
-       Emergency Leak Response
-      </div>
-     </div>
-     <div class="stat-item">
-      <div class="stat-num">
-       100+
-      </div>
-      <div class="stat-label">
-       Yrs. Combined Experience
-      </div>
-     </div>
-     <div class="stat-item">
-      <div class="stat-num">
-       500+
-      </div>
-      <div class="stat-label">
-       Roofing Projects Completed
-      </div>
-     </div>
-     <div class="stat-item">
-      <div class="stat-num">
-       Fully
-      </div>
-      <div class="stat-label">
-       Licensed &amp; Insured
-      </div>
-     </div>
-    </div>
-   </div>
-   <!-- ══════════ PROCESS ══════════ -->
-   <section class="process-section page-section">
-    <div class="container">
-     <div class="process-head">
-      <div>
-       <div class="process-eyebrow">
-        Our Approach
-       </div>
-       <h2 class="process-title">
-        How We
-        <br/>
-        Find It
-       </h2>
-      </div>
-      <p class="process-intro">
-       Roof leaks rarely appear where you think they do. Our step-by-step diagnostic process locates the true source — not just the symptom — before any repair work begins.
-      </p>
-     </div>
-     <div class="process-steps">
-      <div class="process-step">
-       <div class="process-step-bar">
-       </div>
-       <div class="process-step-num">
-        Step 01
-       </div>
-       <h3>
-        On-Site Inspection
-       </h3>
-       <p>
-        We perform a full visual inspection of your roof surface, membrane seams, flashing, penetrations, drains, and parapet walls to identify all potential problem areas.
-       </p>
-      </div>
-      <div class="process-step">
-       <div class="process-step-bar">
-       </div>
-       <div class="process-step-num">
-        Step 02
-       </div>
-       <h3>
-        Infrared &amp; Moisture Scanning
-       </h3>
-       <p>
-        For complex or hidden leaks, we use infrared thermal imaging to detect wet insulation and trapped moisture beneath the membrane surface — without tearing anything up.
-       </p>
-      </div>
-      <div class="process-step">
-       <div class="process-step-bar">
-       </div>
-       <div class="process-step-num">
-        Step 03
-       </div>
-       <h3>
-        Diagnostic Report
-       </h3>
-       <p>
-        You receive a clear written report outlining the leak source, affected areas, and our recommended repair plan — with honest options and no upsells.
-       </p>
-      </div>
-      <div class="process-step">
-       <div class="process-step-bar">
-       </div>
-       <div class="process-step-num">
-        Step 04
-       </div>
-       <h3>
-        Repair &amp; Verification
-       </h3>
-       <p>
-        Once approved, we complete repairs using materials matched to your existing system. We verify the fix before we leave — and follow up to make sure the problem is solved.
-       </p>
-      </div>
-     </div>
-    </div>
-   </section>
-   <!-- ══════════ SERVICES ══════════ -->
-   <section class="services-section page-section">
-    <div class="container">
-     <div class="services-head">
-      <div>
-       <div class="services-eyebrow">
-        What We Do
-       </div>
-       <h2 class="services-title">
-        Repair
-        <br/>
-        Services
-       </h2>
-      </div>
-      <p class="services-intro">
-       From single-point leaks to widespread membrane failures, our repair services cover every common commercial roofing issue — built for lasting results, not temporary patches.
-      </p>
-     </div>
-     <div class="services-grid">
-      <div class="service-item">
-       <span class="service-num">
-        01
-       </span>
-       <span class="service-text">
-        Emergency Roof Leak Repair
-       </span>
-      </div>
-      <div class="service-item">
-       <span class="service-num">
-        02
-       </span>
-       <span class="service-text">
-        Infrared Leak Detection
-       </span>
-      </div>
-      <div class="service-item">
-       <span class="service-num">
-        03
-       </span>
-       <span class="service-text">
-        TPO, EPDM &amp; PVC Membrane Repair
-       </span>
-      </div>
-      <div class="service-item">
-       <span class="service-num">
-        04
-       </span>
-       <span class="service-text">
-        Seam &amp; Flashing Repair
-       </span>
-      </div>
-      <div class="service-item">
-       <span class="service-num">
-        05
-       </span>
-       <span class="service-text">
-        Penetration &amp; Pipe Boot Sealing
-       </span>
-      </div>
-      <div class="service-item">
-       <span class="service-num">
-        06
-       </span>
-       <span class="service-text">
-        Ponding Water &amp; Drainage Solutions
-       </span>
-      </div>
-      <div class="service-item">
-       <span class="service-num">
-        07
-       </span>
-       <span class="service-text">
-        Storm &amp; Hail Damage Repair
-       </span>
-      </div>
-      <div class="service-item">
-       <span class="service-num">
-        08
-       </span>
-       <span class="service-text">
-        Preventative Maintenance Programs
-       </span>
-      </div>
-     </div>
-    </div>
-   </section>
-   <!-- ══════════ EMERGENCY BANNER ══════════ -->
-   <div class="emergency-banner">
-    <div class="container emergency-inner">
-     <div>
-      <div class="emergency-label">
-       Active Leak?
-      </div>
-      <h2 class="emergency-title">
-       We Respond 24/7 — Including Weekends &amp; Holidays
-      </h2>
-      <p class="emergency-sub">
-       Don't let a leak cause more damage overnight. Our emergency response team is on call around the clock for Houston-area commercial properties.
-      </p>
-     </div>
-     <a class="emergency-btn" href="tel:+12813976614">
-      Call (281) 397-6614
-     </a>
-    </div>
-   </div>
-   <!-- ══════════ CAUSES ══════════ -->
-   <section class="causes-section page-section">
-    <div class="container">
-     <div class="causes-grid">
-      <div class="causes-left">
-       <div class="causes-eyebrow">
-        Common Causes
-       </div>
-       <h2 class="causes-title">
-        Why Commercial
-        <br/>
-        Roofs Leak
-       </h2>
-       <p class="causes-body">
-        Houston's climate — heavy rain, high UV exposure, and dramatic temperature swings — puts more stress on commercial roofs than most regions in the country.
-       </p>
-       <p class="causes-body">
-        Most leaks aren't random. They develop at predictable failure points over time. Knowing where to look is half the battle — and our team knows exactly where to start.
-       </p>
-      </div>
-      <div class="causes-right">
-       <div class="cause-item">
-        <span class="cause-num">
-         01
-        </span>
-        <span class="cause-text">
-         Failed or separated membrane seams
-        </span>
-       </div>
-       <div class="cause-item">
-        <span class="cause-num">
-         02
-        </span>
-        <span class="cause-text">
-         Deteriorated flashing at walls, curbs &amp; edges
-        </span>
-       </div>
-       <div class="cause-item">
-        <span class="cause-num">
-         03
-        </span>
-        <span class="cause-text">
-         Clogged or inadequate roof drainage
-        </span>
-       </div>
-       <div class="cause-item">
-        <span class="cause-num">
-         04
-        </span>
-        <span class="cause-text">
-         Punctures from foot traffic or equipment
-        </span>
-       </div>
-       <div class="cause-item">
-        <span class="cause-num">
-         05
-        </span>
-        <span class="cause-text">
-         UV degradation and membrane shrinkage
-        </span>
-       </div>
-       <div class="cause-item">
-        <span class="cause-num">
-         06
-        </span>
-        <span class="cause-text">
-         Storm, hail, or wind uplift damage
-        </span>
-       </div>
-       <div class="cause-item">
-        <span class="cause-num">
-         07
-        </span>
-        <span class="cause-text">
-         Failed pipe boots &amp; penetration seals
-        </span>
-       </div>
-      </div>
-     </div>
-    </div>
-   </section>
+       </figure><figure><button type="button" aria-label="Enlarge photo: Flashing repairs around rooftop vents"><img loading="lazy" src="/images/services/commercial-roof-vent-flashing-repairs.webp" alt="Flashing repairs around rooftop vents"><span aria-hidden="true">+</span></button><figcaption>Rooftop vent flashing repairs</figcaption></figure></div></section>
    <!-- ══════════ WHY ══════════ -->
    <section class="why-section page-section">
     <div class="container">
@@ -1701,9 +1359,6 @@
     <div class="container">
      <div class="area-grid">
       <div class="area-left">
-       <div class="area-eyebrow">
-        Service Area
-       </div>
        <h2 class="area-title">
         Houston &amp;
         <br/>
@@ -1761,9 +1416,6 @@
      <iframe allowfullscreen="" id="googleMap" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=13625%20Chrisman%20Rd%2C%20Houston%2C%20TX%2077039&amp;z=15&amp;output=embed" style="border:0" title="Google Map showing All-Type Roofing &amp; Construction at 13625 Chrisman Rd, Houston, TX 77039">
      </iframe>
      <div class="map-card">
-      <div class="map-eyebrow">
-       Corporate Office
-      </div>
       <h3>
        All-Type Roofing &amp; Construction
       </h3>
@@ -1779,66 +1431,6 @@
     </div>
    </section>
    <!-- ══════════ CTA ══════════ -->
-   <section class="cta-section page-section">
-    <div class="container cta-inner">
-     <div>
-      <h2 class="cta-title">
-       Get a Leak
-       <br/>
-       Diagnosed
-       <br/>
-       Today
-      </h2>
-      <p class="cta-sub">
-       Contact All-Type Roofing and Construction for fast roof repair and leak detection across the Houston area. We respond quickly — day or night.
-      </p>
-     </div>
-     <div class="cta-actions">
-      <a class="cta-btn solid" href="tel:+12813976614">
-       Call (281) 397-6614
-      </a>
-      <a class="cta-btn" href="/contact.html">
-       Request an Inspection
-      </a>
-     </div>
-    </div>
-   </section>
-   <section class="property-services page-section">
-    <div class="container">
-     <h2>
-      Diagnose the Leak, Then Plan the Repair
-     </h2>
-     <p class="property-services-intro">
-      The visible interior stain may be away from the roof entry point. Share when the leak occurs, which areas are affected, and previous repair history.
-     </p>
-     <div class="property-service-grid">
-      <article class="property-service-card">
-       <h3>
-        Targeted Repair Assessment
-       </h3>
-       <p>
-        Review roof seams, flashings, penetrations, drainage, and nearby transitions before selecting the repair scope.
-       </p>
-      </article>
-      <article class="property-service-card">
-       <h3>
-        Active Leak or Exposed Roof?
-       </h3>
-       <p>
-        For urgent damage,
-        <a href="/services/commercial-roofing/emergency-roof-repair.html">
-         visit emergency commercial roof repair
-        </a>
-        or
-        <a href="tel:+12813976614">
-         call (281) 397-6614
-        </a>
-        . Tell us whether water is still entering and which occupied areas are affected.
-       </p>
-      </article>
-     </div>
-    </div>
-   </section>
    <section class="property-services page-section" id="planning-your-service">
     <div class="container">
      <h2>
@@ -1895,15 +1487,15 @@
         <div class="wrap">
           <div>
             <p class="eyebrow">Put All-Type on your team</p>
-            <h2>What's next for<br />your property?</h2>
+            <h2>Need a roof<br />inspection?</h2>
           </div>
           <div class="cta-actions">
             <p>
-              A repair, a renovation, or a plan for ongoing care.<br />Let's start with a
+              Tell us where the leak appears and when it started.<br />Let's start with a
               conversation.
             </p>
             <a class="button light" href="/contact.html"
-              >Discuss your project
+              >Request an inspection
               <span aria-hidden="true"
                 ><svg
                   class="brand-arrow"
@@ -1930,89 +1522,69 @@
   <style>
    @media (max-width: 767px){.process-section .process-head{display:grid;grid-template-columns:minmax(0,1fr);gap:1.5rem;align-items:start}.process-section .process-intro{margin:0;align-self:auto}}
   </style>
-  <footer class="unified-footer">
-   <div class="wrap footer-grid">
-    <div>
-     <a class="brand" href="/index.html">
-      <img alt="All-Type Roofing &amp; Construction" height="224" loading="lazy" src="/images/Alltype%20Logo%202.png" width="615"/>
-     </a>
-     <p>
-      Commercial roofing, construction,
-      <br/>
-      and property maintenance.
-     </p>
-    </div>
-    <div>
-     <h2>
-      Services
-     </h2>
-     <a href="/services/commercial-roofing.html">
-      Roofing
-     </a>
-     <a href="/services/commercial-construction.html">
-      Construction
-     </a>
-     <a href="/services/commercial-property-maintenance-repairs.html">
-      Property maintenance
-     </a>
-     <a href="/services/commercial-painting.html">
-      Painting
-     </a>
-     <a href="/services/commercial-waterproofing.html">
-      Waterproofing
-     </a>
-    </div>
-    <div>
-     <h2>
-      Company
-     </h2>
-     <a href="/about.html">
-      About All-Type
-     </a>
-     <a href="/projects.html">
-      Projects
-     </a>
-     <a href="/properties-we-serve.html">
-      Properties we serve
-     </a>
-     <a href="/locations.html">
-      Service areas
-     </a>
-     <a href="/contact.html">
-      Contact
-     </a>
-    </div>
-    <div>
-     <h2>
-      Houston office
-     </h2>
-     <p>
-      13625 Chrisman Rd
-      <br/>
-      Houston, TX 77039
-     </p>
-     <a href="tel:+12813976614">
-      (281) 397-6614
-     </a>
-     <p>
-      Serving Greater Houston
-      <br/>
-      and surrounding communities.
-     </p>
-    </div>
-   </div>
-   <div class="wrap footer-bottom">
-    <span>
-     © 2026 Alltype Construction Inc.
-    </span>
-    <span>
-     Roofing. Construction. Long-term care.
-    </span>
-   </div>
-  </footer>
+  <footer class="site-footer">
+      <div class="wrap footer-grid">
+        <div>
+          <a class="brand" href="/index.html"
+            ><img
+              src="/images/optimized/alltype-logo.webp"
+              alt="All-Type Roofing &amp; Construction"
+              width="214"
+              height="78"
+              loading="lazy"
+          /></a>
+          <p>Commercial roofing, construction,<br />and property maintenance.</p>
+        </div>
+        <div>
+          <h2>Services</h2>
+          <a href="/services/commercial-roofing.html">Roofing</a
+          ><a href="/services/commercial-construction.html">Construction</a
+          ><a href="/services/commercial-property-maintenance-repairs.html">Property maintenance</a
+          ><a href="/services/commercial-painting.html">Painting</a
+          ><a href="/services/commercial-waterproofing.html">Waterproofing</a>
+        </div>
+        <div>
+          <h2>Company</h2>
+          <a href="/about.html">About All-Type</a><a href="/projects.html">Projects</a
+          ><a href="/properties-we-serve.html">Explore property types</a
+          ><a href="/locations.html">Service areas</a><a href="/contact.html">Contact</a>
+        </div>
+        <div>
+          <h2>Houston office</h2>
+          <p>13625 Chrisman Rd<br />Houston, TX 77039</p>
+          <a href="tel:+12813976614">(281) 397-6614</a>
+          <p>Serving Greater Houston<br />and surrounding communities.</p>
+        </div>
+      </div>
+      <div class="wrap footer-bottom">
+        <span>© 2026 Alltype Construction Inc.</span
+        ><span>Roofing. Construction. Long-term care.</span>
+      </div>
+    </footer>
   <script defer="" src="/vendor/lenis.min.js">
   </script>
   <script defer="" src="/homepage.js?v=20261115-site-theme">
+  </script>
+ <dialog class="repair-lightbox" aria-label="Project photo">
+    <button type="button" aria-label="Close photo">×</button>
+    <img alt="" />
+  </dialog>
+  <script>
+    const gallery = document.querySelector('.repair-gallery');
+    const lightbox = document.querySelector('.repair-lightbox');
+    const enlargedPhoto = lightbox.querySelector('img');
+
+    gallery.addEventListener('click', (event) => {
+      const trigger = event.target.closest('button');
+      if (!trigger) return;
+      const photo = trigger.querySelector('img');
+      enlargedPhoto.src = photo.currentSrc || photo.src;
+      enlargedPhoto.alt = photo.alt;
+      lightbox.showModal();
+    });
+    lightbox.addEventListener('click', (event) => {
+      if (event.target !== enlargedPhoto) lightbox.close();
+    });
   </script>
  </body>
 </html>

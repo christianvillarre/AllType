@@ -75,3 +75,15 @@ body.about-page main{background:var(--paper);color:var(--ink)}
 }
 
 .about-page .about-intro h1 em:after{display:none}
+
+.about-page .about-photo-hero { isolation:isolate; align-items:flex-end; background:#19232a; }
+.about-page .about-photo-hero .hero-backdrop { inset:0; height:100%; mask-image:none; object-position:center; }
+.about-page .about-photo-hero::after { content:""; position:absolute; inset:0; z-index:-1; background:linear-gradient(0deg,rgba(8,16,23,.84),transparent 75%); }
+.about-page .about-photo-hero .hero-content { width:100%; max-width:none; padding:100px clamp(20px,4vw,72px) clamp(36px,6vw,84px); }
+.about-page .about-photo-hero .hero-content h1 { font:500 clamp(2.5rem,5.6vw,5.6rem)/1 "Barlow Semi Condensed",sans-serif; max-width:20ch; color:#fff; }
+.about-page .about-story, .about-page .about-approach { background:white; color:#19232a; }
+.about-page :is(.about-story,.about-approach,.about-office) > .wrap { width:calc(100% - 2 * clamp(20px,4vw,72px)); max-width:none; }
+.about-page .about-steps .approach-photo { padding:0 0 22px; background:transparent; border:0; }
+.about-page .approach-photo img { display:block; width:100%; aspect-ratio:1.65; object-fit:cover; margin-bottom:22px; }
+.about-page .about-steps { gap:clamp(16px,2vw,32px); background:transparent; }
+.about-page .text-link .brand-arrow { width:24px; height:auto; }

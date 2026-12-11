@@ -906,24 +906,13 @@
   <link href="/vendor/lenis.css" rel="stylesheet"/>
   <link href="/homepage.css?v=20261115-site-theme" rel="stylesheet"/>
   <link href="/site-theme.css?v=20261115-sticky-header" rel="stylesheet"/>
- </head>
- <body class="site-page" data-page="services/commercial-roofing/metal-sheet-metal-roofing.html">
-  <div class="utility">
-   <div class="wrap">
-    <span>
-     Commercial roofing &amp; construction · Greater Houston
-    </span>
-    <a href="tel:+12813976614">
-     <span aria-hidden="true" class="status-dot">
-     </span>
-     24/7 emergency service
-     <b>
-      (281) 397-6614
-     </b>
-    </a>
-   </div>
-  </div>
-  <header class="site-header">
+   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@400;500;600&amp;family=Inter:wght@400;500;600&amp;display=swap" />
+  <link rel="stylesheet" href="/index-layout.css?v=20261210-site-footer" />
+  <link rel="stylesheet" href="/commercial-roofing-theme.css?v=19" />
+  <link rel="stylesheet" href="/roof-repair-layout.css?v=30" />
+</head>
+ <body class="site-page roofing-page roof-repair-page service-theme-page" data-page="services/commercial-roofing/metal-sheet-metal-roofing.html">
+  <header class="site-header" id="home-navigation">
    <div class="wrap header-inner">
     <a aria-label="All-Type home" class="brand" href="/index.html">
      <img alt="All-Type Roofing &amp; Construction" height="78" src="/images/optimized/alltype-logo.webp" width="214"/>
@@ -1012,80 +1001,29 @@
      <a href="/about.html">
       About
      </a>
-     <a aria-label="Call All-Type at (281) 397-6614" class="button small nav-call" href="tel:+12813976614">
-      <svg aria-hidden="true" class="nav-phone-icon" fill="currentColor" focusable="false" viewbox="0 0 24 24">
-       <path d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.01-.24 11.47 11.47 0 003.59.57 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1 11.47 11.47 0 00.57 3.59 1 1 0 01-.25 1.01l-2.2 2.19z">
-       </path>
-      </svg>
-      CALL
-     </a>
+     <a class="button small nav-contact" href="/contact.html"><span class="nav-quote-label">Get a Free Quote</span><span class="nav-mobile-contact-label">Contact</span></a>
     </nav>
    </div>
   </header>
   <main id="main-content">
-   <nav aria-label="Breadcrumb" class="seo-breadcrumbs container">
-    <a href="/index.html">
-     Home
-    </a>
-    <span aria-hidden="true">
-     /
-    </span>
-    <a href="/services.html">
-     Services
-    </a>
-    <span aria-hidden="true">
-     /
-    </span>
-    <a href="/services/commercial-roofing.html">
-     Commercial Roofing
-    </a>
-    <span aria-hidden="true">
-     /
-    </span>
-    <span aria-current="page">
-     Commercial Metal &amp; Sheet Metal Roofing in Houston
-    </span>
-   </nav>
-   <section class="hero page-hero page-section photo-page-hero">
-    <div class="hero-image-wrap page-hero-backdrop">
-     <img alt="Workers installing metal roof panels beside rooftop equipment" src="/images/sheetmetal.png"/>
-    </div>
-    <div class="container hero-inner">
-     <div class="hero-top">
-      <div>
-       <span class="hero-eyebrow">
-        Services
-       </span>
-       <h1 class="hero-title">
-        Commercial
-        <span>
-         Metal &amp; Sheet Metal Roofing
-        </span>
-        in Houston
-       </h1>
-      </div>
-     </div>
-     <div class="hero-bottom">
-      <div class="hero-copy">
-       <p>
-        All-Type Roofing &amp; Construction provides sheet metal roofing for commercial properties across Greater Houston. We assess the existing roof, building use, and drainage details before planning installation, replacement, or repair.
-       </p>
-       <p style="margin-top:1rem;">
-        Our team coordinates metal panels, flashings, penetrations, and transitions as parts of one roofing system.
-       </p>
-      </div>
-     </div>
+<section class="hero roofing-hero">
+    <img class="hero-backdrop" src="/images/sheetmetal.png" alt="" fetchpriority="high" />
+    <div class="wrap hero-content">
+     <h1>Commercial Metal &amp; Sheet Metal Roofing in Houston</h1>
+     <p class="hero-description">All-Type Roofing &amp; Construction provides sheet metal roofing for commercial properties across Greater Houston. We assess the existing roof, building use, and drainage details before planning installation, replacement, or repair.</p>
+<p class="hero-description">Our team coordinates metal panels, flashings, penetrations, and transitions as parts of one roofing system.</p>
+     <div class="service-hero-actions"><a class="hero-estimate-link" href="/contact.html">Request an assessment</a></div>
     </div>
    </section>
-   <section class="service-comparison-section page-section" id="service-before-after">
-    <div class="container">
+   <section class="repair-spread stucco-projects" id="service-before-after">
+    <div>
      <h2>
       Services: Before &amp; After
      </h2>
      <p class="service-comparison-intro">
       Explore our gutter installation service and before-and-after project photos below.
      </p>
-     <nav aria-label="Services on this page" class="service-comparison-jumps">
+     <nav aria-label="Services on this page" class="stucco-project-nav">
       <a href="#commercial-gutter-installation">
        Gutter Installation
       </a>
@@ -1094,21 +1032,20 @@
       <h3>
        Gutter Installation
       </h3>
-      <div class="service-comparison-images">
-       <figure class="service-comparison-photo">
+      <div class="repair-pair">
+       <figure>
         <figcaption>
          Before
         </figcaption>
         <img alt="Industrial building roof edge before commercial gutter installation" decoding="async" height="1024" loading="lazy" src="/images/services/gutter-installation-1.png" width="1536"/>
        </figure>
-       <figure class="service-comparison-photo">
+       <figure>
         <figcaption>
          After
         </figcaption>
         <img alt="Gutter and downspout along the roof edge of an industrial building" decoding="async" height="887" loading="lazy" src="/images/services/gutter-installation-2.png" width="1774"/>
        </figure>
-      </div>
-      <p class="service-comparison-description">
+      <div class="repair-scope-panel"><h4>Repair scope</h4><p class="service-comparison-description">
        Installation and repair of commercial gutters and downspouts, with attention to roof-edge attachments, outlets, and discharge routes. Underground drainage connections are identified separately from roof-edge work.
       </p>
       <details class="service-scope-details">
@@ -1125,86 +1062,14 @@
         </a>
         for drainage maintenance.
        </p>
-      </details>
-     </article>
+      </details></div></div></article>
     </div>
    </section>
-   <section class="services-section page-section">
-    <div class="container">
-     <div class="services-head">
-      <div>
-       <div class="services-eyebrow">
-        What We Do
-       </div>
-       <h2 class="services-title">
-        Sheet Metal
-        <br/>
-        Roofing Services
-       </h2>
-      </div>
-      <p class="services-intro">
-       Roofing scopes tailored to the building and its existing conditions.
-      </p>
-     </div>
-     <div class="services-grid">
-      <div class="service-item">
-       <span class="service-num">
-        01
-       </span>
-       <span class="service-text">
-        Metal Roof Installation
-       </span>
-      </div>
-      <div class="service-item">
-       <span class="service-num">
-        02
-       </span>
-       <span class="service-text">
-        Metal Roof Replacement
-       </span>
-      </div>
-      <div class="service-item">
-       <span class="service-num">
-        03
-       </span>
-       <span class="service-text">
-        Metal Roof Repairs
-       </span>
-      </div>
-      <div class="service-item">
-       <span class="service-num">
-        04
-       </span>
-       <span class="service-text">
-        Flashing &amp; Edge Details
-       </span>
-      </div>
-      <div class="service-item">
-       <span class="service-num">
-        05
-       </span>
-       <span class="service-text">
-        Penetration &amp; Transition Work
-       </span>
-      </div>
-      <div class="service-item">
-       <span class="service-num">
-        06
-       </span>
-       <span class="service-text">
-        Roof Condition Assessment
-       </span>
-      </div>
-     </div>
-    </div>
-   </section>
+   <section class="repair-spread repair-split"><div><h2>Sheet Metal Roofing Services</h2><p>Roofing scopes tailored to the building and its existing conditions.</p><img src="/images/sheetmetal.png" alt="" loading="lazy"></div><ul class="service-theme-list"><li>Metal Roof Installation</li><li>Metal Roof Replacement</li><li>Metal Roof Repairs</li><li>Flashing &amp; Edge Details</li><li>Penetration &amp; Transition Work</li><li>Roof Condition Assessment</li></ul></section>
    <section class="why-section page-section">
     <div class="container">
      <div class="why-grid">
       <div class="why-left">
-       <div class="why-eyebrow">
-        All-Type Roofing &amp; Construction
-       </div>
        <h2 class="why-title">
         Plan the Roof
         <br/>
@@ -1414,7 +1279,7 @@
         <div class="wrap">
           <div>
             <p class="eyebrow">Put All-Type on your team</p>
-            <h2>What's next for<br />your property?</h2>
+            <h2>Discuss your<br />project with All-Type</h2>
           </div>
           <div class="cta-actions">
             <p>
@@ -1444,86 +1309,45 @@
   <!-- END SHARED FOOTER -->
   <script src="https://unpkg.com/gsap@3/dist/gsap.min.js">
   </script>
-  <footer class="unified-footer">
-   <div class="wrap footer-grid">
-    <div>
-     <a class="brand" href="/index.html">
-      <img alt="All-Type Roofing &amp; Construction" height="224" loading="lazy" src="/images/Alltype%20Logo%202.png" width="615"/>
-     </a>
-     <p>
-      Commercial roofing, construction,
-      <br/>
-      and property maintenance.
-     </p>
-    </div>
-    <div>
-     <h2>
-      Services
-     </h2>
-     <a href="/services/commercial-roofing.html">
-      Roofing
-     </a>
-     <a href="/services/commercial-construction.html">
-      Construction
-     </a>
-     <a href="/services/commercial-property-maintenance-repairs.html">
-      Property maintenance
-     </a>
-     <a href="/services/commercial-painting.html">
-      Painting
-     </a>
-     <a href="/services/commercial-waterproofing.html">
-      Waterproofing
-     </a>
-    </div>
-    <div>
-     <h2>
-      Company
-     </h2>
-     <a href="/about.html">
-      About All-Type
-     </a>
-     <a href="/projects.html">
-      Projects
-     </a>
-     <a href="/properties-we-serve.html">
-      Properties we serve
-     </a>
-     <a href="/locations.html">
-      Service areas
-     </a>
-     <a href="/contact.html">
-      Contact
-     </a>
-    </div>
-    <div>
-     <h2>
-      Houston office
-     </h2>
-     <p>
-      13625 Chrisman Rd
-      <br/>
-      Houston, TX 77039
-     </p>
-     <a href="tel:+12813976614">
-      (281) 397-6614
-     </a>
-     <p>
-      Serving Greater Houston
-      <br/>
-      and surrounding communities.
-     </p>
-    </div>
-   </div>
-   <div class="wrap footer-bottom">
-    <span>
-     © 2026 Alltype Construction Inc.
-    </span>
-    <span>
-     Roofing. Construction. Long-term care.
-    </span>
-   </div>
-  </footer>
+  <footer class="site-footer">
+      <div class="wrap footer-grid">
+        <div>
+          <a class="brand" href="/index.html"
+            ><img
+              src="/images/optimized/alltype-logo.webp"
+              alt="All-Type Roofing &amp; Construction"
+              width="214"
+              height="78"
+              loading="lazy"
+          /></a>
+          <p>Commercial roofing, construction,<br />and property maintenance.</p>
+        </div>
+        <div>
+          <h2>Services</h2>
+          <a href="/services/commercial-roofing.html">Roofing</a
+          ><a href="/services/commercial-construction.html">Construction</a
+          ><a href="/services/commercial-property-maintenance-repairs.html">Property maintenance</a
+          ><a href="/services/commercial-painting.html">Painting</a
+          ><a href="/services/commercial-waterproofing.html">Waterproofing</a>
+        </div>
+        <div>
+          <h2>Company</h2>
+          <a href="/about.html">About All-Type</a><a href="/projects.html">Projects</a
+          ><a href="/properties-we-serve.html">Explore property types</a
+          ><a href="/locations.html">Service areas</a><a href="/contact.html">Contact</a>
+        </div>
+        <div>
+          <h2>Houston office</h2>
+          <p>13625 Chrisman Rd<br />Houston, TX 77039</p>
+          <a href="tel:+12813976614">(281) 397-6614</a>
+          <p>Serving Greater Houston<br />and surrounding communities.</p>
+        </div>
+      </div>
+      <div class="wrap footer-bottom">
+        <span>© 2026 Alltype Construction Inc.</span
+        ><span>Roofing. Construction. Long-term care.</span>
+      </div>
+    </footer>
   <script defer="" src="/vendor/lenis.min.js">
   </script>
   <script defer="" src="/homepage.js?v=20261115-site-theme">

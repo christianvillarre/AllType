@@ -913,24 +913,13 @@
   <link href="/vendor/lenis.css" rel="stylesheet"/>
   <link href="/homepage.css?v=20261115-site-theme" rel="stylesheet"/>
   <link href="/site-theme.css?v=20261115-sticky-header" rel="stylesheet"/>
- </head>
- <body class="site-page" data-page="services/commercial-roofing/roof-maintenance-inspections.html">
-  <div class="utility">
-   <div class="wrap">
-    <span>
-     Commercial roofing &amp; construction · Greater Houston
-    </span>
-    <a href="tel:+12813976614">
-     <span aria-hidden="true" class="status-dot">
-     </span>
-     24/7 emergency service
-     <b>
-      (281) 397-6614
-     </b>
-    </a>
-   </div>
-  </div>
-  <header class="site-header">
+   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@400;500;600&amp;family=Inter:wght@400;500;600&amp;display=swap" />
+  <link rel="stylesheet" href="/index-layout.css?v=20261210-site-footer" />
+  <link rel="stylesheet" href="/commercial-roofing-theme.css?v=19" />
+  <link rel="stylesheet" href="/roof-repair-layout.css?v=26" />
+</head>
+ <body class="site-page roofing-page roof-repair-page maintenance-page" data-page="services/commercial-roofing/roof-maintenance-inspections.html">
+  <header class="site-header" id="home-navigation">
    <div class="wrap header-inner">
     <a aria-label="All-Type home" class="brand" href="/index.html">
      <img alt="All-Type Roofing &amp; Construction" height="78" src="/images/optimized/alltype-logo.webp" width="214"/>
@@ -1019,104 +1008,48 @@
      <a href="/about.html">
       About
      </a>
-     <a aria-label="Call All-Type at (281) 397-6614" class="button small nav-call" href="tel:+12813976614">
-      <svg aria-hidden="true" class="nav-phone-icon" fill="currentColor" focusable="false" viewbox="0 0 24 24">
-       <path d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.01-.24 11.47 11.47 0 003.59.57 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1 11.47 11.47 0 00.57 3.59 1 1 0 01-.25 1.01l-2.2 2.19z">
-       </path>
-      </svg>
-      CALL
-     </a>
+     <a class="button small nav-contact" href="/contact.html"><span class="nav-quote-label">Get a Free Quote</span><span class="nav-mobile-contact-label">Contact</span></a>
     </nav>
    </div>
   </header>
   <main id="main-content">
-   <nav aria-label="Breadcrumb" class="seo-breadcrumbs container">
-    <a href="/index.html">
-     Home
-    </a>
-    <span aria-hidden="true">
-     /
-    </span>
-    <a href="/services.html">
-     Services
-    </a>
-    <span aria-hidden="true">
-     /
-    </span>
-    <a href="/services/commercial-roofing.html">
-     Commercial Roofing
-    </a>
-    <span aria-hidden="true">
-     /
-    </span>
-    <span aria-current="page">
-     Commercial Roof Maintenance &amp; Inspections
-    </span>
-   </nav>
+
    <!-- ══════════ HERO ══════════ -->
-   <section class="hero page-hero page-section photo-page-hero">
-    <div class="hero-image-wrap page-hero-backdrop">
-     <img alt="Aerial view of a flat high-rise roof with rows of rooftop mechanical equipment" src="/images/commercial_roof.png"/>
-    </div>
-    <div class="container hero-inner">
-     <div class="hero-top">
-      <div>
-       <span class="hero-eyebrow">
-        Services
-       </span>
-       <h1 class="hero-title">
-        Commercial Roof
-        <span>
-         Maintenance &amp; Inspections
-        </span>
-        in Houston
-       </h1>
-      </div>
-     </div>
-     <div class="hero-bottom">
-      <div class="hero-copy">
-       <p>
-        A commercial roof needs regular attention long before a leak interrupts operations. All-Type Roofing &amp; Construction inspects roof conditions, identifies visible wear, and helps property managers understand which issues need attention first.
-       </p>
-       <p style="margin-top:1rem;">
-        From recurring maintenance visits to post-storm assessments, we help you plan repairs and keep a clearer record of your roof’s condition.
-       </p>
-      </div>
-     </div>
+   <section class="hero roofing-hero" aria-labelledby="roofing-hero-title">
+    <img class="hero-backdrop" src="/images/services/commercial-metal-roof-maintenance-overview.webp" alt="Commercial metal roof with skylights and ventilation" fetchpriority="high" />
+    <div class="wrap hero-content">
+      <h1 id="roofing-hero-title">Commercial Roof Maintenance &amp; Inspections in Houston</h1>
+      <p class="hero-description">Identify what needs attention now and plan upcoming roof maintenance around your property.</p>
+      <a class="hero-estimate-link" href="/contact.html">Request an inspection</a>
     </div>
    </section>
-   <section class="service-comparison-section page-section" id="service-before-after">
-    <div class="container">
+   <section class="repair-spread" id="service-before-after">
+    <div>
      <h2>
-      Services: Before &amp; After
+      Roof cleaning, before &amp; after
      </h2>
      <p class="service-comparison-intro">
       Explore our roof-cleaning service and before-and-after project photos below.
      </p>
-     <nav aria-label="Services on this page" class="service-comparison-jumps">
-      <a href="#roof-cleaning">
-       Roof Cleaning
-      </a>
-     </nav>
+
      <article class="service-comparison" id="roof-cleaning">
       <h3>
        Roof Cleaning
       </h3>
-      <div class="service-comparison-images">
-       <figure class="service-comparison-photo">
+      <div class="repair-pair">
+       <figure>
         <figcaption>
          Before
         </figcaption>
         <img alt="Dark streaks and surface buildup across a commercial roof before cleaning" decoding="async" height="1083" loading="lazy" src="/images/services/roof-cleaning-1.webp" width="2048"/>
        </figure>
-       <figure class="service-comparison-photo">
+       <figure>
         <figcaption>
          After
         </figcaption>
         <img alt="Cleaned light-colored commercial roof surface beside a parapet wall" decoding="async" height="1371" loading="lazy" src="/images/services/roof-cleaning-2.webp" width="2048"/>
        </figure>
-      </div>
-      <p class="service-comparison-description">
+      <div class="repair-scope-panel"><h3>Scope details</h3><p class="service-comparison-description">
        System-appropriate roof cleaning and debris removal for commercial properties. We assess the membrane or coating before selecting methods and identify accessible drain clearing, disposal, and repair needs separately.
       </p>
       <details class="service-scope-details">
@@ -1140,225 +1073,62 @@
         </a>
         .
        </p>
-      </details>
-     </article>
+      </details></div></div></article>
     </div>
    </section>
-   <!-- ══════════ STAT BAR ══════════ -->
-   <div class="stat-bar">
-    <div class="container stat-bar-inner">
-     <div class="stat-item">
-      <div class="stat-num">
-       Inspect
-      </div>
-      <div class="stat-label">
-       Roof Conditions
-      </div>
-     </div>
-     <div class="stat-item">
-      <div class="stat-num">
-       Document
-      </div>
-      <div class="stat-label">
-       Visible Findings
-      </div>
-     </div>
-     <div class="stat-item">
-      <div class="stat-num">
-       Prioritize
-      </div>
-      <div class="stat-label">
-       Repair Needs
-      </div>
-     </div>
-     <div class="stat-item">
-      <div class="stat-num">
-       Maintain
-      </div>
-      <div class="stat-label">
-       Long-Term Performance
-      </div>
-     </div>
-    </div>
-   </div>
    <!-- ══════════ SERVICES ══════════ -->
-   <section class="services-section page-section">
-    <div class="container">
-     <div class="services-head">
-      <div>
-       <div class="services-eyebrow">
-        What We Do
-       </div>
-       <h2 class="services-title">
-        Maintenance &amp;
-        <br/>
-        Inspections
-       </h2>
-      </div>
-      <p class="services-intro">
-       Practical roof care focused on finding small problems early, documenting conditions, and planning the next step.
-      </p>
-     </div>
-     <div class="services-grid">
-      <div class="service-item">
-       <span class="service-num">
-        01
-       </span>
-       <span class="service-text">
-        Commercial Roof Inspections
-       </span>
-      </div>
-      <div class="service-item">
-       <span class="service-num">
-        02
-       </span>
-       <span class="service-text">
-        Preventative Maintenance Visits
-       </span>
-      </div>
-      <div class="service-item">
-       <span class="service-num">
-        03
-       </span>
-       <span class="service-text">
-        Leak Source Assessment
-       </span>
-      </div>
-      <div class="service-item">
-       <span class="service-num">
-        04
-       </span>
-       <span class="service-text">
-        Drainage &amp; Debris Checks
-       </span>
-      </div>
-      <div class="service-item">
-       <span class="service-num">
-        05
-       </span>
-       <span class="service-text">
-        Flashing &amp; Penetration Review
-       </span>
-      </div>
-      <div class="service-item">
-       <span class="service-num">
-        06
-       </span>
-       <span class="service-text">
-        Post-Storm Roof Assessment
-       </span>
-      </div>
-      <div class="service-item">
-       <span class="service-num">
-        07
-       </span>
-       <span class="service-text">
-        Condition Documentation
-       </span>
-      </div>
-      <div class="service-item">
-       <span class="service-num">
-        08
-       </span>
-       <span class="service-text">
-        Repair Prioritization
-       </span>
-      </div>
-     </div>
-    </div>
-   </section>
+   <section class="repair-spread repair-process"><header><h2>Maintenance &amp; inspections</h2><p>Find developing problems early and plan roof work around your property.</p><img class="diagnostic-photo" src="/images/refreshed/rooftop-inspection.jpg" alt="Commercial rooftop inspection" loading="lazy"></header><div class="repair-steps"><article><small>01</small><h3>Commercial Roof Inspections</h3><p>Review roof surfaces for wear, damage, and signs of water entry.</p></article>
+<article><small>02</small><h3>Preventative Maintenance Visits</h3><p>Schedule visits around roof condition and building operations.</p></article>
+<article><small>03</small><h3>Leak Source Assessment</h3><p>Trace reported leaks at seams, transitions, and penetrations.</p></article>
+<article><small>04</small><h3>Drainage &amp; Debris Checks</h3><p>Check drains, scuppers, and low spots for debris and standing water.</p></article>
+<article><small>05</small><h3>Flashing &amp; Penetration Review</h3><p>Review curbs, pipe boots, and wall connections for worn seals.</p></article>
+<article><small>06</small><h3>Post-Storm Roof Assessment</h3><p>Look for lifted edges, punctures, and damage after severe weather.</p></article>
+</div></section>
    <!-- ══════════ SYSTEMS ══════════ -->
-   <section class="systems-section page-section">
-    <div class="container">
-     <div class="systems-head">
-      <div class="systems-eyebrow">
-       Capabilities
-      </div>
-      <h2 class="systems-title">
-       What We
-       <br/>
-       Look For
-      </h2>
+   <section class="repair-spread leak-causes" id="roof-leak-causes">
+     <header><h2>What we look for</h2><p>Our inspections focus on the roof surfaces, connections, and drainage that need regular attention.</p></header>
+     <div class="work-grid">
+       <a class="work-card" href="#repair-services"><img src="/images/services/commercial-metal-roof-seams-overview.webp" alt="" loading="lazy"><div><h3>Seams &amp; roof surfaces</h3><p class="work-description">We check membrane wear, open seams, coating condition, earlier repairs, and storm damage.</p><span class="work-arrow" aria-hidden="true"><svg
+                  class="brand-arrow"
+                  viewBox="0 0 600 378"
+                  aria-hidden="true"
+                  focusable="false"
+                >
+                  <g transform="translate(0,378) scale(0.05,-0.05)" fill="currentColor">
+                    <path
+                      d="M5465 6827 l5 -716 280 -162 c154 -89 429 -247 610 -352 462 -268 1778 -1026 1970 -1136 l160 -91 -4240 -10 -4240 -10 -5 -615 -6 -615 4172 0 c2294 0 4167 -7 4161 -16 -5 -9 -112 -76 -236 -148 -680 -394 -1274 -737 -1656 -956 -236 -135 -502 -288 -590 -340 -88 -52 -212 -123 -275 -158 l-115 -65 0 -708 c0 -390 4 -709 8 -709 11 0 602 340 3252 1870 138 79 462 266 720 415 259 149 578 333 710 410 577 333 788 455 1240 715 264 152 505 292 537 311 l56 35 -106 63 c-109 66 -549 320 -1317 760 -236 136 -479 277 -540 313 -141 83 -1887 1091 -2060 1188 -71 40 -251 143 -400 230 -148 86 -436 253 -640 370 -203 117 -523 302 -710 410 -187 108 -403 232 -480 276 -77 43 -169 96 -205 118 l-66 40 6 -717z"
+                    />
+                  </g></svg></span></div></a>
+       <a class="work-card" href="#repair-services"><img src="/images/services/commercial-roof-stack-flashing-detail.webp" alt="" loading="lazy"><div><h3>Flashing &amp; penetrations</h3><p class="work-description">We inspect roof edges, curbs, vents, and pipe seals for gaps or deterioration.</p><span class="work-arrow" aria-hidden="true"><svg
+                  class="brand-arrow"
+                  viewBox="0 0 600 378"
+                  aria-hidden="true"
+                  focusable="false"
+                >
+                  <g transform="translate(0,378) scale(0.05,-0.05)" fill="currentColor">
+                    <path
+                      d="M5465 6827 l5 -716 280 -162 c154 -89 429 -247 610 -352 462 -268 1778 -1026 1970 -1136 l160 -91 -4240 -10 -4240 -10 -5 -615 -6 -615 4172 0 c2294 0 4167 -7 4161 -16 -5 -9 -112 -76 -236 -148 -680 -394 -1274 -737 -1656 -956 -236 -135 -502 -288 -590 -340 -88 -52 -212 -123 -275 -158 l-115 -65 0 -708 c0 -390 4 -709 8 -709 11 0 602 340 3252 1870 138 79 462 266 720 415 259 149 578 333 710 410 577 333 788 455 1240 715 264 152 505 292 537 311 l56 35 -106 63 c-109 66 -549 320 -1317 760 -236 136 -479 277 -540 313 -141 83 -1887 1091 -2060 1188 -71 40 -251 143 -400 230 -148 86 -436 253 -640 370 -203 117 -523 302 -710 410 -187 108 -403 232 -480 276 -77 43 -169 96 -205 118 l-66 40 6 -717z"
+                    />
+                  </g></svg></span></div></a>
+       <a class="work-card" href="#repair-services"><img src="/images/services/drain-cleanout-1.webp" alt="" loading="lazy"><div><h3>Drainage &amp; safe access</h3><p class="work-description">We look for blocked outlets, standing water, and access conditions that affect maintenance.</p><span class="work-arrow" aria-hidden="true"><svg
+                  class="brand-arrow"
+                  viewBox="0 0 600 378"
+                  aria-hidden="true"
+                  focusable="false"
+                >
+                  <g transform="translate(0,378) scale(0.05,-0.05)" fill="currentColor">
+                    <path
+                      d="M5465 6827 l5 -716 280 -162 c154 -89 429 -247 610 -352 462 -268 1778 -1026 1970 -1136 l160 -91 -4240 -10 -4240 -10 -5 -615 -6 -615 4172 0 c2294 0 4167 -7 4161 -16 -5 -9 -112 -76 -236 -148 -680 -394 -1274 -737 -1656 -956 -236 -135 -502 -288 -590 -340 -88 -52 -212 -123 -275 -158 l-115 -65 0 -708 c0 -390 4 -709 8 -709 11 0 602 340 3252 1870 138 79 462 266 720 415 259 149 578 333 710 410 577 333 788 455 1240 715 264 152 505 292 537 311 l56 35 -106 63 c-109 66 -549 320 -1317 760 -236 136 -479 277 -540 313 -141 83 -1887 1091 -2060 1188 -71 40 -251 143 -400 230 -148 86 -436 253 -640 370 -203 117 -523 302 -710 410 -187 108 -403 232 -480 276 -77 43 -169 96 -205 118 l-66 40 6 -717z"
+                    />
+                  </g></svg></span></div></a>
      </div>
-     <div class="systems-grid">
-      <div class="system-box">
-       <div class="system-box-num">
-        01
-       </div>
-       <h3>
-        Membrane Wear &amp; Open Seams
-       </h3>
-      </div>
-      <div class="system-box">
-       <div class="system-box-num">
-        02
-       </div>
-       <h3>
-        Flashing &amp; Edge Conditions
-       </h3>
-      </div>
-      <div class="system-box">
-       <div class="system-box-num">
-        03
-       </div>
-       <h3>
-        Ponding &amp; Drainage
-       </h3>
-      </div>
-      <div class="system-box">
-       <div class="system-box-num">
-        04
-       </div>
-       <h3>
-        Roof Penetrations
-       </h3>
-      </div>
-      <div class="system-box">
-       <div class="system-box-num">
-        05
-       </div>
-       <h3>
-        Previous Repair Areas
-       </h3>
-      </div>
-      <div class="system-box">
-       <div class="system-box-num">
-        06
-       </div>
-       <h3>
-        Coating Condition
-       </h3>
-      </div>
-      <div class="system-box">
-       <div class="system-box-num">
-        07
-       </div>
-       <h3>
-        Storm-Related Damage
-       </h3>
-      </div>
-      <div class="system-box">
-       <div class="system-box-num">
-        08
-       </div>
-       <h3>
-        Access &amp; Safety Concerns
-       </h3>
-      </div>
-     </div>
-     <p class="systems-footer">
-      Findings help shape a repair and maintenance plan suited to the roof system, building use, and budget.
-     </p>
-    </div>
    </section>
    <!-- ══════════ WHY ══════════ -->
    <section class="why-section page-section">
     <div class="container">
      <div class="why-grid">
       <div class="why-left">
-       <div class="why-eyebrow">
-        All-Type Roofing &amp; Construction
-       </div>
+
        <h2 class="why-title">
         Why Choose
         <br/>
@@ -1426,9 +1196,7 @@
     <div class="container">
      <div class="area-grid">
       <div class="area-left">
-       <div class="area-eyebrow">
-        Service Area
-       </div>
+
        <h2 class="area-title">
         Houston &amp;
         <br/>
@@ -1486,9 +1254,6 @@
      <iframe allowfullscreen="" id="googleMap" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=13625%20Chrisman%20Rd%2C%20Houston%2C%20TX%2077039&amp;z=15&amp;output=embed" style="border:0" title="Google Map showing All-Type Roofing &amp; Construction at 13625 Chrisman Rd, Houston, TX 77039">
      </iframe>
      <div class="map-card">
-      <div class="map-eyebrow">
-       Corporate Office
-      </div>
       <h3>
        All-Type Roofing &amp; Construction
       </h3>
@@ -1497,89 +1262,17 @@
        <br/>
        Houston, TX 77039
       </p>
-      <a href="https://maps.google.com/?q=13625+Chrisman+Rd+Houston+TX+77039" rel="noopener" target="_blank">
+      <a href="https://maps.google.com/?q=13625+Chrisman+Rd+Houston+TX+77039" target="_blank">
        Open in Google Maps →
       </a>
      </div>
     </div>
    </section>
    <!-- ══════════ CTA ══════════ -->
-   <section class="property-services page-section">
-    <div class="container">
-     <h2>
-      Plan Roof Care Around Your Property
-     </h2>
-     <p class="property-services-intro">
-      Agree on maintenance tasks and visit frequency after reviewing the roof system, tree coverage, drainage, and building use.
-     </p>
-     <div class="property-service-grid">
-      <article class="property-service-card">
-       <h3>
-        Cleaning, Debris &amp; Drainage
-       </h3>
-       <p>
-        Discuss roof-compatible cleaning, debris removal, and clearing accessible roof drains, scuppers, and gutters as part of the agreed maintenance scope. Note standing water and recurring drainage problems.
-       </p>
-      </article>
-      <article class="property-service-card">
-       <h3>
-        Maintenance Frequency Options
-       </h3>
-       <p>
-        Ask about quarterly, twice-yearly, or annual visits, plus inspections after significant storms. Confirm the appropriate schedule and included work in your proposal.
-       </p>
-      </article>
-      <article class="property-service-card">
-       <h3>
-        Condition Reporting
-       </h3>
-       <p>
-        Request a reporting format that records roof areas, dated photos, visible findings, recommended actions, and priority. Confirm the documentation included with your inspection.
-       </p>
-      </article>
-     </div>
-    </div>
-   </section>
-   <section class="property-services page-section">
-    <div class="container">
-     <h2>
-      Example Inspection Report Layout
-     </h2>
-     <p class="property-services-intro">
-      Illustrative fields to discuss when arranging an inspection; this is not a completed customer report.
-     </p>
-     <div class="property-service-grid">
-      <article class="property-service-card">
-       <h3>
-        Location &amp; Observation
-       </h3>
-       <p>
-        Building / roof area: [identify area]
-        <br/>
-        Inspection date: [date]
-        <br/>
-        Photo reference: [photo number]
-        <br/>
-        Visible condition: [observation]
-       </p>
-      </article>
-      <article class="property-service-card">
-       <h3>
-        Recommended Follow-Up
-       </h3>
-       <p>
-        Priority: [urgent / planned / monitor]
-        <br/>
-        Recommended action: [scope]
-        <br/>
-        Access requirements: [details]
-        <br/>
-        Next review: [agreed date]
-       </p>
-      </article>
-     </div>
-    </div>
-   </section>
+   <section class="repair-spread repair-split" id="repair-services"><div><h2>Plan roof care around your property</h2><p>Start with the roof’s age, leak history, and the hours your building operates. Those details help determine what to check on each visit and when to schedule the work.</p><img src="/images/services/roof-cleaning-2.webp" alt="Commercial roof after cleaning" loading="lazy"></div><div class="repair-options"><details name="maintenance-planning"><summary>Cleaning, Debris &amp; Drainage</summary><p>Discuss roof-compatible cleaning, debris removal, and clearing accessible roof drains, scuppers, and gutters as part of the agreed maintenance scope. Note standing water and recurring drainage problems.</p></details><details name="maintenance-planning"><summary>Maintenance Frequency Options</summary><p>Ask about quarterly, twice-yearly, or annual visits, plus inspections after significant storms. Confirm the appropriate schedule and included work in your proposal.</p></details><details name="maintenance-planning"><summary>Condition Reporting</summary><p>Request a reporting format that records roof areas, dated photos, visible findings, recommended actions, and priority. Confirm the documentation included with your inspection.</p></details>
+     <details name="maintenance-planning"><summary>Roof Access &amp; Tenant Coordination</summary><p>Identify who can provide roof access, where crews can park or stage equipment, and which entrances and delivery routes need to stay clear. Share any tenant hours that affect scheduling.</p></details>
+     <details name="maintenance-planning"><summary>Repair Priorities &amp; Budget Timing</summary><p>Use inspection findings to decide which issues need prompt attention, which repairs can be scheduled together, and which areas to monitor at the next visit.</p></details>
+     </div></section>
    <section class="property-services page-section" id="planning-your-service">
     <div class="container">
      <h2>
@@ -1666,86 +1359,45 @@
   <!-- END SHARED FOOTER -->
   <script src="https://unpkg.com/gsap@3/dist/gsap.min.js">
   </script>
-  <footer class="unified-footer">
-   <div class="wrap footer-grid">
-    <div>
-     <a class="brand" href="/index.html">
-      <img alt="All-Type Roofing &amp; Construction" height="224" loading="lazy" src="/images/Alltype%20Logo%202.png" width="615"/>
-     </a>
-     <p>
-      Commercial roofing, construction,
-      <br/>
-      and property maintenance.
-     </p>
-    </div>
-    <div>
-     <h2>
-      Services
-     </h2>
-     <a href="/services/commercial-roofing.html">
-      Roofing
-     </a>
-     <a href="/services/commercial-construction.html">
-      Construction
-     </a>
-     <a href="/services/commercial-property-maintenance-repairs.html">
-      Property maintenance
-     </a>
-     <a href="/services/commercial-painting.html">
-      Painting
-     </a>
-     <a href="/services/commercial-waterproofing.html">
-      Waterproofing
-     </a>
-    </div>
-    <div>
-     <h2>
-      Company
-     </h2>
-     <a href="/about.html">
-      About All-Type
-     </a>
-     <a href="/projects.html">
-      Projects
-     </a>
-     <a href="/properties-we-serve.html">
-      Properties we serve
-     </a>
-     <a href="/locations.html">
-      Service areas
-     </a>
-     <a href="/contact.html">
-      Contact
-     </a>
-    </div>
-    <div>
-     <h2>
-      Houston office
-     </h2>
-     <p>
-      13625 Chrisman Rd
-      <br/>
-      Houston, TX 77039
-     </p>
-     <a href="tel:+12813976614">
-      (281) 397-6614
-     </a>
-     <p>
-      Serving Greater Houston
-      <br/>
-      and surrounding communities.
-     </p>
-    </div>
-   </div>
-   <div class="wrap footer-bottom">
-    <span>
-     © 2026 Alltype Construction Inc.
-    </span>
-    <span>
-     Roofing. Construction. Long-term care.
-    </span>
-   </div>
-  </footer>
+  <footer class="site-footer">
+      <div class="wrap footer-grid">
+        <div>
+          <a class="brand" href="/index.html"
+            ><img
+              src="/images/optimized/alltype-logo.webp"
+              alt="All-Type Roofing &amp; Construction"
+              width="214"
+              height="78"
+              loading="lazy"
+          /></a>
+          <p>Commercial roofing, construction,<br />and property maintenance.</p>
+        </div>
+        <div>
+          <h2>Services</h2>
+          <a href="/services/commercial-roofing.html">Roofing</a
+          ><a href="/services/commercial-construction.html">Construction</a
+          ><a href="/services/commercial-property-maintenance-repairs.html">Property maintenance</a
+          ><a href="/services/commercial-painting.html">Painting</a
+          ><a href="/services/commercial-waterproofing.html">Waterproofing</a>
+        </div>
+        <div>
+          <h2>Company</h2>
+          <a href="/about.html">About All-Type</a><a href="/projects.html">Projects</a
+          ><a href="/properties-we-serve.html">Explore property types</a
+          ><a href="/locations.html">Service areas</a><a href="/contact.html">Contact</a>
+        </div>
+        <div>
+          <h2>Houston office</h2>
+          <p>13625 Chrisman Rd<br />Houston, TX 77039</p>
+          <a href="tel:+12813976614">(281) 397-6614</a>
+          <p>Serving Greater Houston<br />and surrounding communities.</p>
+        </div>
+      </div>
+      <div class="wrap footer-bottom">
+        <span>© 2026 Alltype Construction Inc.</span
+        ><span>Roofing. Construction. Long-term care.</span>
+      </div>
+    </footer>
   <script defer="" src="/vendor/lenis.min.js">
   </script>
   <script defer="" src="/homepage.js?v=20261115-site-theme">

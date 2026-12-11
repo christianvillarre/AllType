@@ -1,0 +1,398 @@
+/* Repair page editorial layouts */
+:is(.roof-repair-page, .stucco-page) main {
+  --repair-space: clamp(20px, 4vw, 76px);
+  --repair-rule: #d4d6d5;
+}
+.repair-spread {
+  padding: clamp(52px, 7vw, 112px) var(--repair-space);
+  background: #fff;
+  color: #161c21;
+}
+.repair-spread header, .repair-split, .repair-call {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: clamp(24px, 6vw, 100px);
+}
+.repair-spread header { align-items: end; margin-bottom: clamp(24px, 3vw, 48px); }
+.roof-repair-page main :is(.repair-spread,.repair-call) h2 {
+  margin: 0;
+  font: 500 clamp(2.4rem, 4.7vw, 5rem)/1 var(--slab, "Barlow Semi Condensed", sans-serif);
+  letter-spacing: -.035em;
+  text-wrap: balance;
+}
+.repair-spread p, .repair-call p { max-width: 58ch; font: 400 clamp(1rem, 1.25vw, 1.2rem)/1.55 Inter, sans-serif; }
+.repair-pair, .repair-gallery, .repair-steps, .repair-band { display: grid; gap: 4px; }
+.repair-pair { grid-template-columns: repeat(2,minmax(0,1fr)); }
+.repair-spread figure { position: relative; margin: 0; overflow: hidden; }
+.repair-spread figure img, .repair-split img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.repair-pair figure { aspect-ratio: 1.65; }
+.repair-pair figcaption, .repair-gallery figcaption { position: absolute; z-index: 1; color: white; }
+.repair-pair figcaption { bottom: 14px; left: 14px; padding: 6px 12px; background: #162029; font: 500 .94rem/1.3 Inter,sans-serif; }
+.repair-scope { margin-top: 18px; border-block: 1px solid var(--repair-rule); padding: 14px 0; }
+.repair-scope summary { cursor: pointer; font-weight: 600; }
+.repair-scope p, .repair-split p, .repair-call p { margin-top: 16px; }
+.repair-band { margin-inline: var(--repair-space); padding: clamp(24px,4vw,60px); grid-template-columns: repeat(4,1fr); gap: 24px; background: #a91f26; color: white; border-radius: 14px; }
+.repair-band strong, .repair-band span { display:block; }
+.repair-band strong { font: 500 clamp(2.4rem,4.4vw,4.8rem)/1.2 "Barlow Semi Condensed",sans-serif; }
+.repair-steps { grid-template-columns: repeat(4,minmax(0,1fr)); gap: clamp(20px,3vw,48px); }
+.repair-steps article, .repair-list li { border-top: 1px solid var(--repair-rule); padding-top: 18px; }
+.repair-steps small, .repair-list li::before { color: #a52127; font: 600 .85rem/1.4 Inter,sans-serif; }
+.repair-steps h3 { font: 500 clamp(1.5rem,2vw,2.2rem)/1.1 "Barlow Semi Condensed",sans-serif; margin: 18px 0 10px; }
+.repair-split { background: #f3f3ef; align-items:start; }
+.repair-split img { margin-top: 24px; aspect-ratio: 1.8; height:auto; }
+.repair-list { list-style:none; margin:0; padding:0; counter-reset:repair; }
+.repair-list li { counter-increment:repair; display:grid; grid-template-columns: 2rem 1fr; gap: 12px; align-items:baseline; padding-block: 14px; font: 500 clamp(1.3rem,2vw,2rem)/1.15 "Barlow Semi Condensed",sans-serif; }
+.repair-list li::before { content:counter(repair,decimal-leading-zero); }
+.repair-call { background:#15252e; color:white; align-items:center; padding:clamp(32px,5vw,80px) var(--repair-space); }
+.repair-call a { justify-self:end; color:white; font-size:clamp(1.3rem,2vw,2rem); text-decoration:underline; text-underline-offset:.3em; }
+.repair-gallery { grid-template-columns:repeat(3,minmax(0,1fr)); }
+.repair-gallery figure { aspect-ratio:1.4; }
+
+.repair-gallery figcaption { inset:auto 0 0; padding:36px 16px 14px; background:linear-gradient(transparent,rgba(9,18,24,.85)); font:500 1rem/1.25 Inter,sans-serif; }
+@media (max-width:850px) {
+  .repair-steps,.repair-band,.repair-gallery { grid-template-columns:repeat(2,minmax(0,1fr)); }
+
+}
+@media (max-width:650px) {
+  .repair-spread header,.repair-split,.repair-call { grid-template-columns:1fr; gap:20px; }
+  .repair-steps { grid-template-columns:1fr; }
+  .repair-call a { justify-self:start; }
+  .repair-pair figure { aspect-ratio:.88; }
+  .repair-pair figcaption { bottom:8px; left:8px; }
+  .repair-gallery figure { aspect-ratio:.95; }
+  .repair-gallery figcaption { padding-inline:10px; font-size:.88rem; }
+}
+
+/* A field photograph anchors the diagnostic sequence as the steps scroll. */
+.roof-repair-page main .repair-process {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, .9fr);
+  align-items: start;
+  gap: clamp(30px, 7vw, 112px);
+}
+.repair-process header { display: grid; grid-template-columns: 1fr; gap: 20px; margin: 0; }
+.diagnostic-photo { width: 100%; aspect-ratio: 1.9; display: block; object-fit: cover; }
+.repair-process .repair-steps { grid-template-columns: 1fr; gap: 0; }
+.repair-process .repair-steps article {
+  display: grid;
+  grid-template-columns: 4rem 1fr;
+  gap: 8px 18px;
+  padding-block: clamp(18px, 2.2vw, 34px);
+}
+.repair-steps article small { padding-top: .3em; }
+.repair-process .repair-steps h3 { margin: 0; }
+.repair-process .repair-steps p { grid-column: 2; margin: 0; }
+#repair-services { background: #fff; }
+.repair-options { border-bottom: 1px solid #bbc2c1; }
+.repair-options details { border-top: 1px solid #bbc2c1; }
+.repair-options summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: clamp(16px, 2vw, 26px) 0;
+  cursor: pointer;
+  font: 500 clamp(1.35rem, 2vw, 2rem)/1.12 "Barlow Semi Condensed", sans-serif;
+}
+.repair-options summary::-webkit-details-marker { display: none; }
+.repair-options details p { margin: 0 2rem 20px 0; }
+.repair-options summary:focus-visible { outline: 2px solid #98272b; outline-offset: 3px; }
+@media (min-width: 851px) and (min-height: 700px) {
+  .repair-process header { position: sticky; top: 100px; }
+}
+@media (max-width: 850px) {
+  .roof-repair-page main .repair-process { grid-template-columns: 1fr; }
+}
+@media (max-width: 650px) {
+  .repair-process .repair-steps article { grid-template-columns: 3.3rem 1fr; column-gap: 10px; }
+
+}
+
+.repair-pair { grid-template-columns: repeat(3,minmax(0,1fr)); }
+.repair-pair figure { aspect-ratio: auto; min-height: 240px; }
+.repair-pair figure img { position: absolute; inset: 0; }
+.repair-scope-panel { display: grid; align-content: center; gap: 14px; background: #f1f1eb; padding: clamp(20px,2.8vw,48px); }
+.repair-scope-panel h3 { margin: 0; font: 500 clamp(1.8rem,2.5vw,2.75rem)/1.05 "Barlow Semi Condensed",sans-serif; }
+.repair-scope-panel p { margin: 0; }
+.repair-scope-panel a { color: #792128; text-underline-offset: .24em; font-weight: 600; }
+@media (max-width: 800px) {
+  .repair-pair { grid-template-columns: repeat(2,minmax(0,1fr)); }
+  .repair-pair figure { aspect-ratio: 1.15; min-height: 0; }
+  .repair-scope-panel { grid-column: 1 / -1; }
+}
+
+.repair-options summary::after {
+  content: ""; flex: none; width: 20px; height: 20px;
+  background: linear-gradient(#98272b,#98272b) center / 16px 2px no-repeat,
+              linear-gradient(#98272b,#98272b) center / 2px 16px no-repeat;
+  transition: background-size .24s ease;
+}
+.repair-options details[open] summary::after { background-size: 16px 2px, 2px 0; }
+@supports (interpolate-size: allow-keywords) {
+  .repair-options { interpolate-size: allow-keywords; }
+  .repair-options details::details-content { height: 0; overflow: hidden; transition: height .24s ease, content-visibility .24s allow-discrete; }
+  .repair-options details[open]::details-content { height: auto; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .repair-options details::details-content, .repair-options summary::after { transition: none; }
+}
+.repair-call {
+  margin: 0 var(--repair-space);
+  grid-template-columns: minmax(0,1fr) auto;
+  grid-template-areas: ". label" "title phone" "copy copy";
+  align-items: baseline;
+  gap: 8px clamp(18px,3vw,48px);
+  border-radius: 12px;
+  padding: clamp(28px,4vw,64px);
+  background: #202930;
+}
+.roof-repair-page main .repair-call :is(h2,a) {
+  font: 500 clamp(1.8rem,3.6vw,4rem)/1.08 var(--slab,"Barlow Semi Condensed",sans-serif);
+  letter-spacing: -.035em;
+}
+.repair-call h2 { grid-area: title; }
+.repair-call-label { grid-area: label; font: 500 .95rem/1.2 Inter,sans-serif; color: #e3e6e8; }
+.repair-call a { grid-area: phone; justify-self: start; white-space: nowrap; text-decoration: none; }
+.repair-call p { grid-area: copy; margin: 8px 0 0; }
+.repair-call a:hover, .repair-call a:focus-visible { text-decoration: underline; }
+#roof-leak-causes .work-grid, .related-service-tiles .work-grid { padding: 0; }
+.repair-gallery { gap: clamp(10px,1.3vw,22px); }
+.repair-gallery figure { display: flex; flex-direction: column; aspect-ratio: auto; }
+.repair-gallery figure img { aspect-ratio: 1.55; height: auto; }
+.repair-gallery figure figcaption { position: static; padding: 9px 0 14px; background: none; color: #313941; }
+@media (max-width:650px) {
+  .repair-call { grid-template-columns: 1fr; grid-template-areas: "title" "copy" "label" "phone"; }
+  .repair-call-label { margin-top: 14px; }
+
+}
+
+.repair-gallery figure button {
+  position: relative;
+  display: block;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: zoom-in;
+}
+.repair-gallery button span {
+  position: absolute;
+  inset: 50% auto auto 50%;
+  translate: -50% -50%;
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  background: #fff;
+  color: #202930;
+  font: 400 2rem/1 Inter,sans-serif;
+  opacity: 0;
+}
+.repair-gallery button:is(:hover,:focus-visible) span { opacity: 1; }
+.repair-gallery button:focus-visible { outline: 2px solid #202930; outline-offset: -3px; }
+@media (hover: none) {
+  .repair-gallery button span { opacity: 1; inset: 8px 8px auto auto; translate: none; width: 32px; height: 32px; }
+}
+.repair-lightbox {
+  margin: auto;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  overflow: visible;
+}
+.repair-lightbox::backdrop { background: rgba(10,14,18,.88); }
+.repair-lightbox img { display: block; max-width: 92vw; max-height: 84dvh; object-fit: contain; }
+.repair-lightbox button {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  width: 44px;
+  height: 44px;
+  border: 0;
+  background: white;
+  color: #202930;
+  font: 400 2rem/1 Inter,sans-serif;
+  cursor: pointer;
+}
+
+.stucco-projects .service-comparison {
+  margin-top: clamp(32px,5vw,76px);
+  scroll-margin-top: 110px;
+}
+.stucco-projects .service-comparison > h3 {
+  margin-bottom: 14px;
+  font: 500 clamp(1.8rem,3.4vw,3.4rem)/1.1 var(--slab);
+}
+.stucco-projects .repair-scope-panel h4 {
+  margin: 0;
+  font: 500 clamp(1.5rem,2.2vw,2.4rem)/1.1 var(--slab);
+}
+.stucco-projects .repair-scope-panel p { font-size: 1rem; }
+.stucco-projects .repair-scope-panel summary { cursor: pointer; }
+.stucco-projects .repair-scope-panel details p { margin-top: 10px; }
+.stucco-page main > .property-services > .container {
+  width: calc(100% - 2 * clamp(20px,4vw,76px));
+  max-width: none;
+}
+
+.stucco-projects .stucco-project-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 12px;
+  margin-top: 22px;
+}
+.stucco-project-nav a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 8px 14px;
+  border-radius: 999px;
+  background: #f1f1eb;
+  color: #202930;
+  font-weight: 600;
+}
+.stucco-project-nav a:is(:hover, :focus-visible) { background: #202930; color: #fff; }
+.stucco-projects .repair-pair { gap: 8px; }
+.stucco-projects .repair-scope-panel { padding: clamp(16px,2vw,28px); }
+
+.replacement-sequence ol { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr)); gap:24px; margin:32px 0 0; padding:0; list-style:none; counter-reset:stage; }
+.replacement-sequence li { counter-increment:stage; padding-top:14px; border-top:2px solid #ad2430; }
+.replacement-sequence li::before { content:counter(stage,decimal-leading-zero); color:#9b2230; font-weight:600; }
+.replacement-sequence h3 { margin:12px 0; }
+.replacement-page main .repair-call p .replacement-assess { font:600 1rem/1.5 Inter,sans-serif; letter-spacing:normal; text-decoration:underline; }
+
+/* Place the sticky header and page content in the same grid row. */
+body:is(.replacement-page, .maintenance-page, .restoration-page, .service-theme-page) {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  margin: 0;
+  padding: 0;
+}
+body:is(.replacement-page, .maintenance-page, .restoration-page, .service-theme-page) > #home-navigation {
+  grid-area: 1 / 1;
+  position: sticky;
+  top: 0;
+  align-self: start;
+  width: 100%;
+  margin: 0;
+}
+body:is(.replacement-page, .maintenance-page, .restoration-page, .service-theme-page) > main#main-content {
+  grid-area: 1 / 1;
+  min-width: 0;
+  margin-top: 0;
+  padding-top: 0;
+}
+:is(.replacement-page, .maintenance-page, .restoration-page, .service-theme-page) .roofing-hero > .hero-backdrop {
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  mask-image: none;
+}
+
+body:is(.replacement-page, .maintenance-page, .restoration-page, .service-theme-page) #home-navigation:not(.is-scrolled):not(.menu-open) {
+  background: transparent !important;
+  box-shadow: none;
+  backdrop-filter: none;
+  border-top: 0;
+}
+.replacement-page .roofing-hero { margin-top: 0; }
+.replacement-page .replacement-material { position: relative; width: 100%; isolation: isolate; }
+.replacement-page.site-page main .replacement-material h3 { margin: 0; }
+.replacement-page.site-page main .systems-section .system-box {
+  display: block;
+  overflow: visible;
+}
+.replacement-page .replacement-material .system-material-photo {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+}
+.replacement-page.site-page main .replacement-material h3 {
+  border-radius: 0 0 8px 8px;
+}
+.replacement-page .systems-section .system-box > p { margin: 0; padding: 14px 0 0; }
+.replacement-page .replacement-retail { margin-top: clamp(32px,5vw,72px); }
+
+.replacement-page.site-page main :is(.repair-process, .systems-section) {
+  background: #fff;
+}
+
+.roof-repair-page.site-page main .repair-process .repair-steps h3 {
+  font-size: clamp(1.85rem, 2.8vw, 3rem) !important;
+  line-height: 1.08 !important;
+}
+
+.roofing-page .roofing-hero > .hero-backdrop-fit {
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 38%;
+  mask-image: none;
+}
+
+.roof-repair-page:not(.replacement-page) .repair-steps article small {
+  align-self: center;
+  padding-top: 0;
+}
+
+.restoration-choice-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+.restoration-page .restoration-systems { background: #fff; }
+.restoration-choice-grid article {
+  background: #f4f6f8;
+  border: 1px solid #dee3e8;
+  border-radius: 12px;
+  padding: clamp(22px,3vw,48px);
+}
+.restoration-choice-grid article:first-child { background: #172634; color: #fff; }
+.restoration-choice-grid article:first-child h3 { color: inherit; }
+.restoration-choice-grid li + li { border-top: 1px solid currentColor; border-top-color: color-mix(in srgb, currentColor 18%, transparent); padding-top: 8px; }
+.restoration-choice-grid h3 { margin: 0 0 16px; font: 500 clamp(1.7rem,3vw,3rem)/1.1 var(--slab); }
+.restoration-choice-grid ul { padding-left: 1.25em; }
+.restoration-choice-grid li { margin-block: 8px; }
+.restoration-page main .repair-call p .restoration-assessment { font: inherit; letter-spacing: normal; text-decoration: underline; }
+@media (max-width:650px) {
+  .restoration-choice-grid { grid-template-columns: 1fr; }
+}
+
+.service-theme-page .service-hero-actions { display: flex; flex-wrap: wrap; gap: 16px 26px; }
+.service-theme-page.site-page main :is(.services-section, .systems-section) { background: #fff; }
+.service-theme-page.site-page main :is(.services-section, .systems-section) > .container {
+  width: calc(100% - 2 * var(--repair-space));
+  max-width: none;
+}
+.service-theme-page.site-page main .property-services > .container {
+  width: calc(100% - 2 * var(--repair-space));
+  max-width: none;
+}
+.service-theme-page.site-page main .systems-section .system-box:not(:has(.system-material-photo)) h3 {
+  position: static;
+  padding: 0;
+  background: none;
+  color: var(--ink) !important;
+}
+
+.service-theme-list { list-style: none; margin: 0; padding: 0; }
+.service-theme-list li {
+  border-top: 1px solid var(--repair-rule);
+  padding: 16px 0;
+  font: 500 clamp(1.35rem, 2vw, 2rem)/1.15 var(--slab);
+}
+
+.service-theme-page main .repair-call .service-call-link {
+  display: inline;
+  font: inherit;
+  letter-spacing: normal;
+  white-space: normal;
+  text-decoration: underline;
+}
+.service-theme-page main .related-service-tiles .work-card h3 {
+  font-size: clamp(1.45rem, 2.3vw, 2.1rem) !important;
+}

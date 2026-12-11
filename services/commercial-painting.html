@@ -138,6 +138,10 @@
   <link href="/homepage.css?v=20261115-site-theme" rel="stylesheet"/>
   <link href="/site-theme.css?v=20261115-sticky-header" rel="stylesheet"/>
  <link rel="stylesheet" href="/painting-services.css?v=20261116-redesign">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@400;500;600&amp;family=Inter:wght@400;500;600&amp;display=swap" />
+  <link rel="stylesheet" href="/index-layout.css?v=20261210-site-footer" />
+  <link rel="stylesheet" href="/commercial-roofing-theme.css?v=19" />
+  <link rel="stylesheet" href="/roof-repair-layout.css?v=30" />
 </head>
  <style>
   :root {
@@ -940,23 +944,8 @@
     .stat-bar-inner     { grid-template-columns: 1fr 1fr; }
   }
  </style>
- <body class="site-page" data-page="services/commercial-painting.html">
-  <div class="utility">
-   <div class="wrap">
-    <span>
-     Commercial roofing &amp; construction · Greater Houston
-    </span>
-    <a href="tel:+12813976614">
-     <span aria-hidden="true" class="status-dot">
-     </span>
-     24/7 emergency service
-     <b>
-      (281) 397-6614
-     </b>
-    </a>
-   </div>
-  </div>
-  <header class="site-header">
+ <body class="site-page roofing-page roof-repair-page service-theme-page" data-page="services/commercial-painting.html">
+  <header class="site-header" id="home-navigation">
    <div class="wrap header-inner">
     <a aria-label="All-Type home" class="brand" href="/index.html">
      <img alt="All-Type Roofing &amp; Construction" height="78" src="/images/optimized/alltype-logo.webp" width="214"/>
@@ -1045,77 +1034,35 @@
      <a href="/about.html">
       About
      </a>
-     <a aria-label="Call All-Type at (281) 397-6614" class="button small nav-call" href="tel:+12813976614">
-      <svg aria-hidden="true" class="nav-phone-icon" fill="currentColor" focusable="false" viewbox="0 0 24 24">
-       <path d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.01-.24 11.47 11.47 0 003.59.57 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1 11.47 11.47 0 00.57 3.59 1 1 0 01-.25 1.01l-2.2 2.19z">
-       </path>
-      </svg>
-      CALL
-     </a>
+     <a class="button small nav-contact" href="/contact.html"><span class="nav-quote-label">Get a Free Quote</span><span class="nav-mobile-contact-label">Contact</span></a>
     </nav>
    </div>
   </header>
   <main id="main-content">
-   <nav aria-label="Breadcrumb" class="seo-breadcrumbs container">
-    <a href="/index.html">
-     Home
-    </a>
-    <span aria-hidden="true">
-     /
-    </span>
-    <a href="/services.html">
-     Services
-    </a>
-    <span aria-hidden="true">
-     /
-    </span>
-    <span aria-current="page">
-     Commercial Painting in Houston
-    </span>
-   </nav>
-   <!-- ══════════ HERO ══════════ -->
-   <section class="hero page-hero page-section photo-page-hero">
-    <div class="hero-image-wrap page-hero-backdrop">
-     <img alt="Painted commercial building exterior" fetchpriority="high" src="/images/services/commercial-pressure-wash-paint-2.webp"/>
-    </div>
-    <div class="container hero-inner">
-     <div class="hero-top">
-      <div>
-       <span class="hero-eyebrow">
-        Services
-       </span>
-       <h1 class="hero-title">Commercial Painting in Houston</h1>
-      </div>
-     </div>
-     <div class="hero-bottom">
-      <div class="hero-copy">
-       <p>
-        All-Type Roofing and Construction delivers professional commercial painting for warehouses, retail centers, industrial facilities, and office buildings across the greater Houston area.
-       </p>
-       <p>
-        From full exterior repaints to industrial coatings and epoxy floor systems, we prepare surfaces right, use materials built to withstand the Houston climate, and get the job done on your schedule.
-       </p>
-       <div class="hero-actions">
-        <a class="cta-btn solid" href="/contact.html">
+<!-- ══════════ HERO ══════════ -->
+   <section class="hero roofing-hero">
+    <img class="hero-backdrop" src="/images/services/commercial-pressure-wash-paint-2.webp" alt="" fetchpriority="high" />
+    <div class="wrap hero-content">
+     <h1>Commercial Painting in Houston</h1>
+     <p class="hero-description">All-Type Roofing and Construction delivers professional commercial painting for warehouses, retail centers, industrial facilities, and office buildings across the greater Houston area.</p>
+<p class="hero-description">From full exterior repaints to industrial coatings and epoxy floor systems, we prepare surfaces right, use materials built to withstand the Houston climate, and get the job done on your schedule.</p>
+     <div class="service-hero-actions"><a class="hero-estimate-link" href="/contact.html">
          Request service
         </a>
-        <a class="hero-text-link construction-hero-phone" href="tel:+12813976614">
+<a class="hero-estimate-link" href="tel:+12813976614">
          Call (281) 397-6614
-        </a>
-       </div>
-      </div>
-     </div>
+        </a></div>
     </div>
    </section>
-   <section class="service-comparison-section page-section" id="service-before-after">
-    <div class="container">
+   <section class="repair-spread stucco-projects" id="service-before-after">
+    <div>
      <h2>
       Services: Before &amp; After
      </h2>
      <p class="service-comparison-intro">
       Explore our painting services and before-and-after project photos below.
      </p>
-     <nav aria-label="Services on this page" class="service-comparison-jumps">
+     <nav aria-label="Services on this page" class="stucco-project-nav">
       <a href="#bollard-painting">
        Bollard Painting
       </a>
@@ -1139,65 +1086,60 @@
       <h3>
        Bollard Painting
       </h3>
-      <div class="service-comparison-images">
-       <figure class="service-comparison-photo">
+      <div class="repair-pair">
+       <figure>
         <figcaption>
          Before
         </figcaption>
         <img alt="Weathered protective bollards beside a commercial service entrance before painting" decoding="async" height="1536" loading="lazy" src="/images/services/bollard-painting-1.webp" width="2048"/>
        </figure>
-       <figure class="service-comparison-photo">
+       <figure>
         <figcaption>
          After
         </figcaption>
         <img alt="Bright yellow bollards beside a commercial service entrance after painting" decoding="async" height="1153" loading="lazy" src="/images/services/bollard-painting-2.webp" width="2048"/>
        </figure>
-      </div>
-      <p class="service-comparison-description">
+      <div class="repair-scope-panel"><h4>Repair scope</h4><p class="service-comparison-description">
        Preparation and repainting of commercial parking-area and walkway bollards. We review deteriorated coatings and surface condition; damaged bases or anchorage are a separate repair scope.
-      </p>
-     </article>
+      </p></div></div></article>
      <article class="service-comparison" id="fascia-painting">
       <h3>
        Fascia Painting
       </h3>
-      <div class="service-comparison-images">
-       <figure class="service-comparison-photo">
+      <div class="repair-pair">
+       <figure>
         <figcaption>
          Before
         </figcaption>
         <img alt="Corner retail building with existing fascia and exterior trim before painting" decoding="async" height="1153" loading="lazy" src="/images/services/fascia-painting-1.webp" width="2048"/>
        </figure>
-       <figure class="service-comparison-photo">
+       <figure>
         <figcaption>
          After
         </figcaption>
         <img alt="Repainted fascia and upper exterior trim above brick storefront walls" decoding="async" height="1024" loading="lazy" src="/images/services/fascia-painting-2.webp" width="2048"/>
        </figure>
-      </div>
-      <p class="service-comparison-description">
+      <div class="repair-scope-panel"><h4>Repair scope</h4><p class="service-comparison-description">
        Preparation and painting of commercial fascia and storefront trim. We review the existing finish, access height, deteriorated areas, and color requirements before repainting.
-      </p>
-     </article>
+      </p></div></div></article>
      <article class="service-comparison" id="graffiti-removal">
       <h3>
        Graffiti Removal
       </h3>
-      <div class="service-comparison-images">
-       <figure class="service-comparison-photo">
+      <div class="repair-pair">
+       <figure>
         <figcaption>
          Before
         </figcaption>
         <img alt="Graffiti across a rooftop wall before removal and surface refinishing" decoding="async" height="1265" loading="lazy" src="/images/services/graffiti-removal-1.webp" width="2048"/>
        </figure>
-       <figure class="service-comparison-photo">
+       <figure>
         <figcaption>
          After
         </figcaption>
         <img alt="Refinished rooftop wall with graffiti no longer visible" decoding="async" height="1266" loading="lazy" src="/images/services/graffiti-removal-2.webp" width="2048"/>
        </figure>
-      </div>
-      <p class="service-comparison-description">
+      <div class="repair-scope-panel"><h4>Repair scope</h4><p class="service-comparison-description">
        Graffiti treatment for commercial walls, doors, and other affected surfaces. Depending on the material and existing finish, the scope may involve removal, cleaning, surface preparation, and repainting.
       </p>
       <details class="service-scope-details">
@@ -1210,27 +1152,25 @@
        <p>
         For masonry, painted walls, metal doors, and other commercial surfaces, the proposal identifies the treatment area and finishing approach. A small test area may help establish a suitable method before treating the full affected area.
        </p>
-      </details>
-     </article>
+      </details></div></div></article>
      <article class="service-comparison" id="penthouse-pressure-wash-paint">
       <h3>
        Penthouse Pressure Wash &amp; Paint
       </h3>
-      <div class="service-comparison-images">
-       <figure class="service-comparison-photo">
+      <div class="repair-pair">
+       <figure>
         <figcaption>
          Before
         </figcaption>
         <img alt="Stained rooftop penthouse walls around an access door before washing and painting" decoding="async" height="1136" loading="lazy" src="/images/services/penthouse-pressure-wash-paint-1.webp" width="2048"/>
        </figure>
-       <figure class="service-comparison-photo">
+       <figure>
         <figcaption>
          After
         </figcaption>
         <img alt="Repainted rooftop penthouse enclosure and access door after surface preparation" decoding="async" height="1228" loading="lazy" src="/images/services/penthouse-pressure-wash-paint-2.webp" width="2048"/>
        </figure>
-      </div>
-      <p class="service-comparison-description">
+      <div class="repair-scope-panel"><h4>Repair scope</h4><p class="service-comparison-description">
        Cleaning and painting of rooftop mechanical penthouse enclosures that house or screen building equipment. Methods are matched to the surface, with protection of adjacent roofing and equipment included in planning.
       </p>
       <details class="service-scope-details">
@@ -1243,49 +1183,45 @@
        <p>
         Pressure washing and other cleaning methods are selected for the surface, existing coating, and surrounding roof conditions. The work plan addresses access, protection of equipment and roof materials, drying, and repaint preparation.
        </p>
-      </details>
-     </article>
+      </details></div></div></article>
      <article class="service-comparison" id="pressure-wash-paint">
       <h3>
        Pressure Washing &amp; Painting
       </h3>
-      <div class="service-comparison-images">
-       <figure class="service-comparison-photo">
+      <div class="repair-pair">
+       <figure>
         <figcaption>
          Before
         </figcaption>
         <img alt="Stained exterior walls beside palm trees before pressure washing and painting" decoding="async" height="1134" loading="lazy" src="/images/services/commercial-pressure-wash-paint-1.webp" width="2048"/>
        </figure>
-       <figure class="service-comparison-photo">
+       <figure>
         <figcaption>
          After
         </figcaption>
         <img alt="Freshly painted exterior walls and columns beside landscaped grounds" decoding="async" height="1153" loading="lazy" src="/images/services/commercial-pressure-wash-paint-2.webp" width="2048"/>
        </figure>
-      </div>
-      <p class="service-comparison-description">
+      <div class="repair-scope-panel"><h4>Repair scope</h4><p class="service-comparison-description">
        Commercial surface cleaning, preparation, and repainting coordinated as one scope. Cleaning pressure and methods are selected for the material and condition, with drying and coating compatibility addressed before painting.
-      </p>
-     </article>
+      </p></div></div></article>
      <article class="service-comparison" id="accessible-parking-markings">
       <h3>
        Accessible Parking Symbols &amp; Pavement Markings
       </h3>
-      <div class="service-comparison-images">
-       <figure class="service-comparison-photo">
+      <div class="repair-pair">
+       <figure>
         <figcaption>
          Before
         </figcaption>
         <img alt="Worn accessible parking symbol with painting tools laid out before repainting" decoding="async" height="1536" loading="lazy" src="/images/services/parking-symbol-painting-1.webp" width="2048"/>
        </figure>
-       <figure class="service-comparison-photo">
+       <figure>
         <figcaption>
          After
         </figcaption>
         <img alt="Fresh white accessible parking symbol on a blue pavement background" decoding="async" height="1536" loading="lazy" src="/images/services/parking-symbol-painting-2.webp" width="2048"/>
        </figure>
-      </div>
-      <p class="service-comparison-description">
+      <div class="repair-scope-panel"><h4>Repair scope</h4><p class="service-comparison-description">
        Painting and refreshing accessible parking symbols and agreed pavement markings on commercial properties. Confirm the approved layout and preparation; painting alone does not establish full accessibility compliance.
       </p>
       <details class="service-scope-details">
@@ -1302,8 +1238,7 @@
         </a>
         .
        </p>
-      </details>
-     </article>
+      </details></div></div></article>
     </div>
    </section>
    <!-- ══════════ STAT BAR ══════════ -->
@@ -1808,9 +1743,6 @@
      <iframe allowfullscreen="" id="googleMap" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=13625%20Chrisman%20Rd%2C%20Houston%2C%20TX%2077039&amp;z=15&amp;output=embed" style="border:0" title="Google Map showing All-Type Roofing &amp; Construction at 13625 Chrisman Rd, Houston, TX 77039">
      </iframe>
      <div class="map-card">
-      <div class="map-eyebrow">
-       Corporate Office
-      </div>
       <h3>
        All-Type Roofing &amp; Construction
       </h3>
@@ -1826,28 +1758,7 @@
     </div>
    </section>
    <!-- ══════════ CTA ══════════ -->
-   <section class="cta-section page-section">
-    <div class="container cta-inner">
-     <div>
-      <h2 class="cta-title">
-       Ready to
-       <br/>
-       Get Started?
-      </h2>
-      <p class="cta-sub">
-       Contact All-Type Roofing and Construction for a free painting estimate. We serve commercial and industrial properties throughout the Houston area.
-      </p>
-     </div>
-     <div class="cta-actions">
-      <a class="cta-btn solid" href="tel:+12813976614">
-       Call (281) 397-6614
-      </a>
-      <a class="cta-btn" href="/contact.html">
-       Request a Free Estimate
-      </a>
-     </div>
-    </div>
-   </section>
+   <aside class="repair-call"><h2>Ready to Get Started?</h2><span class="repair-call-label">Call our Houston team</span><a href="tel:+12813976614">(281) 397-6614</a><p>Contact All-Type Roofing and Construction for a free painting estimate. We serve commercial and industrial properties throughout the Houston area. <a class="service-call-link" href="/contact.html">Request a Free Estimate</a></p></aside>
    <section class="property-services page-section">
     <div class="container">
      <h2>
@@ -1985,7 +1896,7 @@
         <div class="wrap">
           <div>
             <p class="eyebrow">Put All-Type on your team</p>
-            <h2>What's next for<br />your property?</h2>
+            <h2>Discuss your<br />project with All-Type</h2>
           </div>
           <div class="cta-actions">
             <p>
@@ -2015,86 +1926,45 @@
   <!-- END SHARED FOOTER -->
   <script src="https://unpkg.com/gsap@3/dist/gsap.min.js">
   </script>
-  <footer class="unified-footer">
-   <div class="wrap footer-grid">
-    <div>
-     <a class="brand" href="/index.html">
-      <img alt="All-Type Roofing &amp; Construction" height="224" loading="lazy" src="/images/Alltype%20Logo%202.png" width="615"/>
-     </a>
-     <p>
-      Commercial roofing, construction,
-      <br/>
-      and property maintenance.
-     </p>
-    </div>
-    <div>
-     <h2>
-      Services
-     </h2>
-     <a href="/services/commercial-roofing.html">
-      Roofing
-     </a>
-     <a href="/services/commercial-construction.html">
-      Construction
-     </a>
-     <a href="/services/commercial-property-maintenance-repairs.html">
-      Property maintenance
-     </a>
-     <a href="/services/commercial-painting.html">
-      Painting
-     </a>
-     <a href="/services/commercial-waterproofing.html">
-      Waterproofing
-     </a>
-    </div>
-    <div>
-     <h2>
-      Company
-     </h2>
-     <a href="/about.html">
-      About All-Type
-     </a>
-     <a href="/projects.html">
-      Projects
-     </a>
-     <a href="/properties-we-serve.html">
-      Properties we serve
-     </a>
-     <a href="/locations.html">
-      Service areas
-     </a>
-     <a href="/contact.html">
-      Contact
-     </a>
-    </div>
-    <div>
-     <h2>
-      Houston office
-     </h2>
-     <p>
-      13625 Chrisman Rd
-      <br/>
-      Houston, TX 77039
-     </p>
-     <a href="tel:+12813976614">
-      (281) 397-6614
-     </a>
-     <p>
-      Serving Greater Houston
-      <br/>
-      and surrounding communities.
-     </p>
-    </div>
-   </div>
-   <div class="wrap footer-bottom">
-    <span>
-     © 2026 Alltype Construction Inc.
-    </span>
-    <span>
-     Roofing. Construction. Long-term care.
-    </span>
-   </div>
-  </footer>
+  <footer class="site-footer">
+      <div class="wrap footer-grid">
+        <div>
+          <a class="brand" href="/index.html"
+            ><img
+              src="/images/optimized/alltype-logo.webp"
+              alt="All-Type Roofing &amp; Construction"
+              width="214"
+              height="78"
+              loading="lazy"
+          /></a>
+          <p>Commercial roofing, construction,<br />and property maintenance.</p>
+        </div>
+        <div>
+          <h2>Services</h2>
+          <a href="/services/commercial-roofing.html">Roofing</a
+          ><a href="/services/commercial-construction.html">Construction</a
+          ><a href="/services/commercial-property-maintenance-repairs.html">Property maintenance</a
+          ><a href="/services/commercial-painting.html">Painting</a
+          ><a href="/services/commercial-waterproofing.html">Waterproofing</a>
+        </div>
+        <div>
+          <h2>Company</h2>
+          <a href="/about.html">About All-Type</a><a href="/projects.html">Projects</a
+          ><a href="/properties-we-serve.html">Explore property types</a
+          ><a href="/locations.html">Service areas</a><a href="/contact.html">Contact</a>
+        </div>
+        <div>
+          <h2>Houston office</h2>
+          <p>13625 Chrisman Rd<br />Houston, TX 77039</p>
+          <a href="tel:+12813976614">(281) 397-6614</a>
+          <p>Serving Greater Houston<br />and surrounding communities.</p>
+        </div>
+      </div>
+      <div class="wrap footer-bottom">
+        <span>© 2026 Alltype Construction Inc.</span
+        ><span>Roofing. Construction. Long-term care.</span>
+      </div>
+    </footer>
   <script defer="" src="/vendor/lenis.min.js">
   </script>
   <script defer="" src="/homepage.js?v=20261115-site-theme">

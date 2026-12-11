@@ -177,7 +177,11 @@
   <link href="/vendor/lenis.css" rel="stylesheet"/>
   <link href="/homepage.css?v=20261115-site-theme" rel="stylesheet"/>
   <link href="/site-theme.css?v=20261115-sticky-header" rel="stylesheet"/>
- </head>
+   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@400;500;600&amp;family=Inter:wght@400;500;600&amp;display=swap" />
+  <link rel="stylesheet" href="/index-layout.css?v=20261210-site-footer" />
+  <link rel="stylesheet" href="/commercial-roofing-theme.css?v=19" />
+  <link rel="stylesheet" href="/roof-repair-layout.css?v=30" />
+</head>
  <style>
   :root {
     --red: #f00303;
@@ -1084,23 +1088,8 @@
     .stat-bar-inner       { grid-template-columns: 1fr 1fr; }
   }
  </style>
- <body class="site-page" data-page="services/commercial-roofing/emergency-roof-repair.html">
-  <div class="utility">
-   <div class="wrap">
-    <span>
-     Commercial roofing &amp; construction · Greater Houston
-    </span>
-    <a href="tel:+12813976614">
-     <span aria-hidden="true" class="status-dot">
-     </span>
-     24/7 emergency service
-     <b>
-      (281) 397-6614
-     </b>
-    </a>
-   </div>
-  </div>
-  <header class="site-header">
+ <body class="site-page roofing-page roof-repair-page service-theme-page" data-page="services/commercial-roofing/emergency-roof-repair.html">
+  <header class="site-header" id="home-navigation">
    <div class="wrap header-inner">
     <a aria-label="All-Type home" class="brand" href="/index.html">
      <img alt="All-Type Roofing &amp; Construction" height="78" src="/images/optimized/alltype-logo.webp" width="214"/>
@@ -1189,77 +1178,21 @@
      <a href="/about.html">
       About
      </a>
-     <a aria-label="Call All-Type at (281) 397-6614" class="button small nav-call" href="tel:+12813976614">
-      <svg aria-hidden="true" class="nav-phone-icon" fill="currentColor" focusable="false" viewbox="0 0 24 24">
-       <path d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.01-.24 11.47 11.47 0 003.59.57 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1 11.47 11.47 0 00.57 3.59 1 1 0 01-.25 1.01l-2.2 2.19z">
-       </path>
-      </svg>
-      CALL
-     </a>
+     <a class="button small nav-contact" href="/contact.html"><span class="nav-quote-label">Get a Free Quote</span><span class="nav-mobile-contact-label">Contact</span></a>
     </nav>
    </div>
   </header>
   <main id="main-content">
-   <nav aria-label="Breadcrumb" class="seo-breadcrumbs container">
-    <a href="/index.html">
-     Home
-    </a>
-    <span aria-hidden="true">
-     /
-    </span>
-    <a href="/services.html">
-     Services
-    </a>
-    <span aria-hidden="true">
-     /
-    </span>
-    <a href="/services/commercial-roofing.html">
-     Commercial Roofing
-    </a>
-    <span aria-hidden="true">
-     /
-    </span>
-    <span aria-current="page">
-     Emergency Commercial Roof Repair in Houston
-    </span>
-   </nav>
-   <!-- ══════════ HERO ══════════ -->
-   <section class="about-hero page-hero page-section photo-page-hero">
-    <div class="hero-image-wrap page-hero-backdrop">
-     <img alt="Aerial view of a flat high-rise roof with rows of rooftop mechanical equipment" src="/images/commercial_roof.png"/>
-    </div>
-    <div class="container about-hero-inner">
-     <div class="hero-top-row">
-      <div class="hero-heading-wrap">
-       <span class="hero-eyebrow">
-        24/7 Emergency Services
-       </span>
-       <h1 class="hero-title">
-        <span>
-         Emergency Commercial
-        </span>
-        Roof Repair in Houston
-       </h1>
-      </div>
-     </div>
-     <div class="hero-bottom-row">
-      <div class="hero-copy">
-       <p>
-        A commercial roof failure doesn't wait for business hours. All-Type Roofing and Construction provides 24/7 emergency commercial roof repair for active leaks, storm damage, and sudden roof failures across the greater Houston area.
-       </p>
-       <p>
-        We respond to warehouses, retail centers, offices, and industrial facilities. Our first priority is to contain water intrusion and protect the building; after assessing the damage, we explain the repair options and next steps.
-       </p>
-       <div class="hero-phone-block">
-        <span class="hero-phone-label">
-         Emergency Line — Available 24/7
-        </span>
-        <a class="hero-phone-num" href="tel:+12813976614">
+<!-- ══════════ HERO ══════════ -->
+   <section class="hero roofing-hero">
+    <img class="hero-backdrop" src="/images/commercial_roof.png" alt="" fetchpriority="high" />
+    <div class="wrap hero-content">
+     <h1>Emergency Commercial Roof Repair in Houston</h1>
+     <p class="hero-description">A commercial roof failure doesn't wait for business hours. All-Type Roofing and Construction provides 24/7 emergency commercial roof repair for active leaks, storm damage, and sudden roof failures across the greater Houston area.</p>
+<p class="hero-description">We respond to warehouses, retail centers, offices, and industrial facilities. Our first priority is to contain water intrusion and protect the building; after assessing the damage, we explain the repair options and next steps.</p>
+     <div class="service-hero-actions"><a class="hero-estimate-link" href="tel:+12813976614">
          (281) 397-6614
-        </a>
-       </div>
-      </div>
-     </div>
+        </a></div>
     </div>
    </section>
    <section class="property-services page-section">
@@ -1445,165 +1378,12 @@
     </div>
    </section>
    <!-- ══════════ RESPONSE PROCESS ══════════ -->
-   <section class="process-section page-section">
-    <div class="container">
-     <div class="process-head">
-      <div>
-       <div class="process-eyebrow">
-        What Happens When You Call
-       </div>
-       <h2 class="process-title">
-        Our Emergency
-        <br/>
-        Response Process
-       </h2>
-      </div>
-      <p class="process-intro">
-       From the moment you call, we move with urgency. Our emergency response is designed to get a crew on your roof as fast as possible — day, night, weekend, or holiday.
-      </p>
-     </div>
-     <div class="process-steps">
-      <div class="process-step">
-       <div class="process-step-bar">
-       </div>
-       <div class="process-step-num">
-        Step 01
-       </div>
-       <h3>
-        You Call — We Answer
-       </h3>
-       <p>
-        Our emergency line is live 24/7. A real team member takes your call, gets the details, and dispatches a crew. No voicemail, no callback queue.
-       </p>
-      </div>
-      <div class="process-step">
-       <div class="process-step-bar">
-       </div>
-       <div class="process-step-num">
-        Step 02
-       </div>
-       <h3>
-        Rapid On-Site Arrival
-       </h3>
-       <p>
-        We mobilize fast. Our crews are equipped and ready to respond across the greater Houston area — arriving with the materials needed to stabilize your roof immediately.
-       </p>
-      </div>
-      <div class="process-step">
-       <div class="process-step-bar">
-       </div>
-       <div class="process-step-num">
-        Step 03
-       </div>
-       <h3>
-        Stabilization &amp; Containment
-       </h3>
-       <p>
-        We stop the damage first. This may include emergency tarping, temporary patching, or sealing open areas — whatever it takes to protect your building and its contents right now.
-       </p>
-      </div>
-      <div class="process-step">
-       <div class="process-step-bar">
-       </div>
-       <div class="process-step-num">
-        Step 04
-       </div>
-       <h3>
-        Assessment &amp; Repair Plan
-       </h3>
-       <p>
-        Once stabilized, we assess the full extent of the damage and walk you through your options — including documentation and photos for insurance purposes.
-       </p>
-      </div>
-     </div>
-    </div>
-   </section>
+   <section class="repair-spread repair-process"><header><h2>Our Emergency Response Process</h2><img class="diagnostic-photo" src="/images/commercial_roof.png" alt="" loading="lazy"></header><div class="repair-steps"><article><small>Step 01</small><h3>You Call — We Answer</h3><p>Our emergency line is live 24/7. A real team member takes your call, gets the details, and dispatches a crew. No voicemail, no callback queue.</p></article>
+<article><small>Step 02</small><h3>Rapid On-Site Arrival</h3><p>We mobilize fast. Our crews are equipped and ready to respond across the greater Houston area — arriving with the materials needed to stabilize your roof immediately.</p></article>
+<article><small>Step 03</small><h3>Stabilization &amp; Containment</h3><p>We stop the damage first. This may include emergency tarping, temporary patching, or sealing open areas — whatever it takes to protect your building and its contents right now.</p></article>
+<article><small>Step 04</small><h3>Assessment &amp; Repair Plan</h3><p>Once stabilized, we assess the full extent of the damage and walk you through your options — including documentation and photos for insurance purposes.</p></article></div></section>
    <!-- ══════════ SERVICES ══════════ -->
-   <section class="services-section page-section">
-    <div class="container">
-     <div class="services-head">
-      <div>
-       <div class="services-eyebrow">
-        What We Handle
-       </div>
-       <h2 class="services-title">
-        Emergency
-        <br/>
-        Services
-       </h2>
-      </div>
-      <p class="services-intro">
-       Our emergency commercial roof repair covers active leaks, damaged membranes, flashing failures, and storm damage — from temporary containment through a permanent repair plan.
-      </p>
-     </div>
-     <div class="services-grid">
-      <div class="service-item">
-       <span class="service-num">
-        01
-       </span>
-       <span class="service-text">
-        Emergency Leak Containment &amp; Repair
-       </span>
-      </div>
-      <div class="service-item">
-       <span class="service-num">
-        02
-       </span>
-       <span class="service-text">
-        Temporary Roof Tarping &amp; Cover
-       </span>
-      </div>
-      <div class="service-item">
-       <span class="service-num">
-        03
-       </span>
-       <span class="service-text">
-        Storm &amp; Hail Damage Response
-       </span>
-      </div>
-      <div class="service-item">
-       <span class="service-num">
-        04
-       </span>
-       <span class="service-text">
-        Wind Uplift &amp; Blow-Off Repair
-       </span>
-      </div>
-      <div class="service-item">
-       <span class="service-num">
-        05
-       </span>
-       <span class="service-text">
-        Emergency Flashing &amp; Seam Repair
-       </span>
-      </div>
-      <div class="service-item">
-       <span class="service-num">
-        06
-       </span>
-       <span class="service-text">
-        Roof Collapse Risk Assessment
-       </span>
-      </div>
-      <div class="service-item">
-       <span class="service-num">
-        07
-       </span>
-       <span class="service-text">
-        Insurance Documentation &amp; Photo Reports
-       </span>
-      </div>
-      <div class="service-item">
-       <span class="service-num">
-        08
-       </span>
-       <span class="service-text">
-        Post-Storm Full Roof Inspections
-       </span>
-      </div>
-     </div>
-    </div>
-   </section>
+   <section class="repair-spread repair-split"><div><h2>Emergency Services</h2><p>Our emergency commercial roof repair covers active leaks, damaged membranes, flashing failures, and storm damage — from temporary containment through a permanent repair plan.</p><img src="/images/commercial_roof.png" alt="" loading="lazy"></div><ul class="service-theme-list"><li>Emergency Leak Containment &amp; Repair</li><li>Temporary Roof Tarping &amp; Cover</li><li>Storm &amp; Hail Damage Response</li><li>Wind Uplift &amp; Blow-Off Repair</li><li>Emergency Flashing &amp; Seam Repair</li><li>Roof Collapse Risk Assessment</li><li>Insurance Documentation &amp; Photo Reports</li><li>Post-Storm Full Roof Inspections</li></ul></section>
    <!-- ══════════ STORM CALLOUT ══════════ -->
    <div class="storm-banner">
     <div class="container storm-inner">
@@ -1637,9 +1417,6 @@
     <div class="container">
      <div class="why-grid">
       <div class="why-left">
-       <div class="why-eyebrow">
-        All-Type Roofing &amp; Construction
-       </div>
        <h2 class="why-title">
         Why Choose
         <br/>
@@ -1707,9 +1484,6 @@
     <div class="container">
      <div class="area-grid">
       <div class="area-left">
-       <div class="area-eyebrow">
-        Service Area
-       </div>
        <h2 class="area-title">
         Houston &amp;
         <br/>
@@ -1767,9 +1541,6 @@
      <iframe allowfullscreen="" id="googleMap" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=13625%20Chrisman%20Rd%2C%20Houston%2C%20TX%2077039&amp;z=15&amp;output=embed" style="border:0" title="Google Map showing All-Type Roofing &amp; Construction at 13625 Chrisman Rd, Houston, TX 77039">
      </iframe>
      <div class="map-card">
-      <div class="map-eyebrow">
-       Corporate Office
-      </div>
       <h3>
        All-Type Roofing &amp; Construction
       </h3>
@@ -1785,28 +1556,7 @@
     </div>
    </section>
    <!-- ══════════ CTA ══════════ -->
-   <section class="cta-section page-section">
-    <div class="container cta-inner">
-     <div>
-      <h2 class="cta-title">
-       Roof Emergency?
-       <br/>
-       Call Now.
-      </h2>
-      <p class="cta-sub">
-       All-Type Roofing and Construction is available 24 hours a day, 7 days a week — including weekends and holidays. Don't let damage compound overnight.
-      </p>
-     </div>
-     <div class="cta-actions">
-      <a class="cta-btn solid" href="tel:+12813976614">
-       Call (281) 397-6614
-      </a>
-      <a class="cta-btn" href="/contact.html">
-       Submit an Emergency Request
-      </a>
-     </div>
-    </div>
-   </section>
+   <aside class="repair-call"><h2>Roof Emergency? Call Now.</h2><span class="repair-call-label">Call our Houston team</span><a href="tel:+12813976614">(281) 397-6614</a><p>All-Type Roofing and Construction is available 24 hours a day, 7 days a week — including weekends and holidays. Don't let damage compound overnight. <a class="service-call-link" href="/contact.html">Submit an Emergency Request</a></p></aside>
    <section class="property-services page-section" id="planning-your-service">
     <div class="container">
      <h2>
@@ -1863,7 +1613,7 @@
         <div class="wrap">
           <div>
             <p class="eyebrow">Put All-Type on your team</p>
-            <h2>What's next for<br />your property?</h2>
+            <h2>Discuss your<br />project with All-Type</h2>
           </div>
           <div class="cta-actions">
             <p>
@@ -1895,86 +1645,45 @@
   </script>
   <script src="https://unpkg.com/gsap@3/dist/gsap.min.js">
   </script>
-  <footer class="unified-footer">
-   <div class="wrap footer-grid">
-    <div>
-     <a class="brand" href="/index.html">
-      <img alt="All-Type Roofing &amp; Construction" height="224" loading="lazy" src="/images/Alltype%20Logo%202.png" width="615"/>
-     </a>
-     <p>
-      Commercial roofing, construction,
-      <br/>
-      and property maintenance.
-     </p>
-    </div>
-    <div>
-     <h2>
-      Services
-     </h2>
-     <a href="/services/commercial-roofing.html">
-      Roofing
-     </a>
-     <a href="/services/commercial-construction.html">
-      Construction
-     </a>
-     <a href="/services/commercial-property-maintenance-repairs.html">
-      Property maintenance
-     </a>
-     <a href="/services/commercial-painting.html">
-      Painting
-     </a>
-     <a href="/services/commercial-waterproofing.html">
-      Waterproofing
-     </a>
-    </div>
-    <div>
-     <h2>
-      Company
-     </h2>
-     <a href="/about.html">
-      About All-Type
-     </a>
-     <a href="/projects.html">
-      Projects
-     </a>
-     <a href="/properties-we-serve.html">
-      Properties we serve
-     </a>
-     <a href="/locations.html">
-      Service areas
-     </a>
-     <a href="/contact.html">
-      Contact
-     </a>
-    </div>
-    <div>
-     <h2>
-      Houston office
-     </h2>
-     <p>
-      13625 Chrisman Rd
-      <br/>
-      Houston, TX 77039
-     </p>
-     <a href="tel:+12813976614">
-      (281) 397-6614
-     </a>
-     <p>
-      Serving Greater Houston
-      <br/>
-      and surrounding communities.
-     </p>
-    </div>
-   </div>
-   <div class="wrap footer-bottom">
-    <span>
-     © 2026 Alltype Construction Inc.
-    </span>
-    <span>
-     Roofing. Construction. Long-term care.
-    </span>
-   </div>
-  </footer>
+  <footer class="site-footer">
+      <div class="wrap footer-grid">
+        <div>
+          <a class="brand" href="/index.html"
+            ><img
+              src="/images/optimized/alltype-logo.webp"
+              alt="All-Type Roofing &amp; Construction"
+              width="214"
+              height="78"
+              loading="lazy"
+          /></a>
+          <p>Commercial roofing, construction,<br />and property maintenance.</p>
+        </div>
+        <div>
+          <h2>Services</h2>
+          <a href="/services/commercial-roofing.html">Roofing</a
+          ><a href="/services/commercial-construction.html">Construction</a
+          ><a href="/services/commercial-property-maintenance-repairs.html">Property maintenance</a
+          ><a href="/services/commercial-painting.html">Painting</a
+          ><a href="/services/commercial-waterproofing.html">Waterproofing</a>
+        </div>
+        <div>
+          <h2>Company</h2>
+          <a href="/about.html">About All-Type</a><a href="/projects.html">Projects</a
+          ><a href="/properties-we-serve.html">Explore property types</a
+          ><a href="/locations.html">Service areas</a><a href="/contact.html">Contact</a>
+        </div>
+        <div>
+          <h2>Houston office</h2>
+          <p>13625 Chrisman Rd<br />Houston, TX 77039</p>
+          <a href="tel:+12813976614">(281) 397-6614</a>
+          <p>Serving Greater Houston<br />and surrounding communities.</p>
+        </div>
+      </div>
+      <div class="wrap footer-bottom">
+        <span>© 2026 Alltype Construction Inc.</span
+        ><span>Roofing. Construction. Long-term care.</span>
+      </div>
+    </footer>
   <script defer="" src="/vendor/lenis.min.js">
   </script>
   <script defer="" src="/homepage.js?v=20261115-site-theme">

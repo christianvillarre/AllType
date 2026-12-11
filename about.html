@@ -149,25 +149,14 @@
   <link href="/vendor/lenis.css" rel="stylesheet"/>
   <link href="/homepage.css?v=20261115-site-theme" rel="stylesheet"/>
   <link href="/site-theme.css?v=20261115-sticky-header" rel="stylesheet"/>
- <link rel="stylesheet" href="/about.css?v=20261116-redesign">
- </head>
- <body class="site-page about-page" data-page="about.html">
-  <div class="utility">
-   <div class="wrap">
-    <span>
-     Commercial roofing &amp; construction · Greater Houston
-    </span>
-    <a href="tel:+12813976614">
-     <span aria-hidden="true" class="status-dot">
-     </span>
-     24/7 emergency service
-     <b>
-      (281) 397-6614
-     </b>
-    </a>
-   </div>
-  </div>
-  <header class="site-header">
+ <link rel="stylesheet" href="/about.css?v=20261210-home-layout">
+   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@400;500;600&amp;family=Inter:wght@400;500;600&amp;display=swap" />
+  <link rel="stylesheet" href="/index-layout.css?v=20261210-site-footer" />
+  <link rel="stylesheet" href="/commercial-roofing-theme.css?v=19" />
+  <link rel="stylesheet" href="/interior-layout.css?v=3" />
+</head>
+ <body class="site-page unified-page about-page" data-page="about.html">
+  <header class="site-header" id="home-navigation">
    <div class="wrap header-inner">
     <a aria-label="All-Type home" class="brand" href="/index.html">
      <img alt="All-Type Roofing &amp; Construction" height="78" src="/images/optimized/alltype-logo.webp" width="214"/>
@@ -256,56 +245,47 @@
      <a href="/about.html">
       About
      </a>
-     <a aria-label="Call All-Type at (281) 397-6614" class="button small nav-call" href="tel:+12813976614">
-      <svg aria-hidden="true" class="nav-phone-icon" fill="currentColor" focusable="false" viewbox="0 0 24 24">
-       <path d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.01-.24 11.47 11.47 0 003.59.57 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1 11.47 11.47 0 00.57 3.59 1 1 0 01-.25 1.01l-2.2 2.19z">
-       </path>
-      </svg>
-      CALL
-     </a>
+     <a class="button small nav-contact" href="/contact.html"><span class="nav-quote-label">Get a Free Quote</span><span class="nav-mobile-contact-label">Contact</span></a>
     </nav>
    </div>
   </header>
   <main id="main-content" class="about-main">
-<section class="about-intro">
- <div class="wrap about-intro-grid">
-  <div class="about-intro-copy">
-   <p class="eyebrow">About All-Type / Houston, Texas</p>
-   <h1>Built for the jobs<br>others walk<br><em>away from.</em></h1>
-   <p class="about-lead">Local roots. Decades of experience. A team that sees the job through.</p>
-   <a class="button" href="/contact.html">Put All-Type on your team <span aria-hidden="true">&#8599;</span></a>
+<section class="hero homepage-hero about-photo-hero" aria-labelledby="about-title">
+  <img class="hero-backdrop" src="/images/alltype-truck.png" alt="All-Type company truck" fetchpriority="high">
+  <div class="wrap hero-content">
+    <h1 id="about-title">About All-Type Roofing &amp; Construction</h1>
+    <p class="hero-description">Family-owned in Houston. Commercial roofing and construction across Texas and the Southeast.</p>
+    <a class="hero-estimate-link" href="/contact.html">Put All-Type on your team</a>
   </div>
-  <figure class="about-intro-photo"><img src="/images/alltype-truck.png" alt="All-Type company truck" fetchpriority="high"><figcaption>Roofing. Construction. Long-term care.</figcaption></figure>
- </div>
 </section>
-<section class="about-proof" aria-label="Our experience"><div class="wrap about-proof-grid">
- <div><strong>100+</strong><span>Years of combined<br>industry experience</span></div>
- <div><strong>20+</strong><span>Years building<br>long-term relationships</span></div>
- <div><strong>Family owned</strong><span>Houston based.<br>Personally invested.</span></div>
-</div></section>
 <section class="about-story section"><div class="wrap about-story-grid">
  <div><p class="eyebrow">What drives us</p><h2>Good work builds<br>lasting relationships.</h2></div>
  <div class="about-story-copy"><p class="about-lead">All-Type Roofing and All-Type Construction are Houston-based teams delivering commercial roofing and construction solutions across Texas and the Southeast.</p>
  <p>With over 100 years of combined industry experience, we bring proven expertise, fast response, and reliable execution to every project.</p>
  <p>For over two decades, we have built long-term relationships through consistent, high-quality work and responsive service. Our team has been recognized by the Better Business Bureau with a Gold Star Certificate for outstanding customer relations.</p>
  <p>We work directly with property owners, engineers, and managers to solve real-world roofing and construction challenges. From small repairs to large-scale projects, our focus is practical solutions, clear communication, and results that last.</p>
- <a class="text-link" href="/projects.html">See our work <span aria-hidden="true">&#8599;</span></a></div>
-</div></section>
-<section class="about-roots"><div class="about-roots-photo"><img src="/images/services/roof-coating-2.webp" alt="Commercial roofing project with a white protective coating" loading="lazy"></div>
- <div class="about-roots-copy"><p class="eyebrow">Family owned &amp; operated</p><h2>Our name.<br>Our city.<br>Our responsibility.</h2>
+ <a class="text-link" href="/projects.html">See our work <span aria-hidden="true"><svg class="brand-arrow" viewBox="0 0 600 378" aria-hidden="true" focusable="false" > <g transform="translate(0,378) scale(0.05,-0.05)" fill="currentColor"> <path d="M5465 6827 l5 -716 280 -162 c154 -89 429 -247 610 -352 462 -268 1778 -1026 1970 -1136 l160 -91 -4240 -10 -4240 -10 -5 -615 -6 -615 4172 0 c2294 0 4167 -7 4161 -16 -5 -9 -112 -76 -236 -148 -680 -394 -1274 -737 -1656 -956 -236 -135 -502 -288 -590 -340 -88 -52 -212 -123 -275 -158 l-115 -65 0 -708 c0 -390 4 -709 8 -709 11 0 602 340 3252 1870 138 79 462 266 720 415 259 149 578 333 710 410 577 333 788 455 1240 715 264 152 505 292 537 311 l56 35 -106 63 c-109 66 -549 320 -1317 760 -236 136 -479 277 -540 313 -141 83 -1887 1091 -2060 1188 -71 40 -251 143 -400 230 -148 86 -436 253 -640 370 -203 117 -523 302 -710 410 -187 108 -403 232 -480 276 -77 43 -169 96 -205 118 l-66 40 6 -717z" /> </g></svg></span></a></div>
+</div></section><section class="experience-section" aria-label="Our experience">
+        <dl class="experience-stats">
+          <div><dt>Years of experience</dt><dd>30+</dd></div>
+          <div><dt>Customers</dt><dd>10,000+</dd></div>
+          <div><dt>Projects</dt><dd>10,000+</dd></div>
+        </dl>
+      </section>
+<section class="home-about wrap section">
+  <div class="home-about-text-column"><div class="home-about-copy"><h2>Family owned in Houston</h2>
  <p>As a Houston-based company, we take pride in improving buildings throughout the city and surrounding areas. Our leadership is rooted here, and we understand the demands of maintaining and protecting commercial properties in this region.</p>
- <a class="text-link" href="/properties-we-serve.html">Properties we serve <span aria-hidden="true">&#8599;</span></a></div>
+ <a class="text-link" href="/properties-we-serve.html">Properties we serve <span aria-hidden="true"><svg class="brand-arrow" viewBox="0 0 600 378" aria-hidden="true" focusable="false" > <g transform="translate(0,378) scale(0.05,-0.05)" fill="currentColor"> <path d="M5465 6827 l5 -716 280 -162 c154 -89 429 -247 610 -352 462 -268 1778 -1026 1970 -1136 l160 -91 -4240 -10 -4240 -10 -5 -615 -6 -615 4172 0 c2294 0 4167 -7 4161 -16 -5 -9 -112 -76 -236 -148 -680 -394 -1274 -737 -1656 -956 -236 -135 -502 -288 -590 -340 -88 -52 -212 -123 -275 -158 l-115 -65 0 -708 c0 -390 4 -709 8 -709 11 0 602 340 3252 1870 138 79 462 266 720 415 259 149 578 333 710 410 577 333 788 455 1240 715 264 152 505 292 537 311 l56 35 -106 63 c-109 66 -549 320 -1317 760 -236 136 -479 277 -540 313 -141 83 -1887 1091 -2060 1188 -71 40 -251 143 -400 230 -148 86 -436 253 -640 370 -203 117 -523 302 -710 410 -187 108 -403 232 -480 276 -77 43 -169 96 -205 118 l-66 40 6 -717z" /> </g></svg></span></a></div></div>
+  <img src="/images/alltype-contractor%20(4).png" alt="All-Type’s Houston office" loading="lazy">
 </section>
 <section class="about-approach section"><div class="wrap">
  <div class="about-section-head"><p class="eyebrow">How we work</p><h2>A clear scope.<br>A team you can count on.</h2></div>
  <div class="about-steps">
- <article><span class="about-step-number">01 / Plan</span><h3>Start with clarity.</h3><p>Every project begins with a free estimate and a clearly defined scope of work, aligned with your property and your specific needs.</p></article>
- <article><span class="about-step-number">02 / Deliver</span><h3>Stay connected.</h3><p>Our team stays responsive, on schedule, and aligned with each client from start to finish. You get clear communication throughout the job.</p></article>
- <article><span class="about-step-number">03 / Protect</span><h3>Put safety first.</h3><p>Safety is a priority on every job. We strictly follow OSHA guidelines to complete projects safely, efficiently, and without compromise.</p></article>
+ <article class="approach-photo"><img loading="lazy" src="/images/services/roof-repair-1.webp" alt=""><span class="about-step-number">01 / Plan</span><h3>Start with clarity.</h3><p>Every project begins with a free estimate and a clearly defined scope of work, aligned with your property and your specific needs.</p></article>
+ <article class="approach-photo"><img loading="lazy" src="/images/construction1.png" alt=""><span class="about-step-number">02 / Deliver</span><h3>Stay connected.</h3><p>Our team stays responsive, on schedule, and aligned with each client from start to finish. You get clear communication throughout the job.</p></article>
+ <article class="approach-photo"><img loading="lazy" src="/images/commercial-roof-repair-houston-workers.png" alt=""><span class="about-step-number">03 / Protect</span><h3>Put safety first.</h3><p>Safety is a priority on every job. We strictly follow OSHA guidelines to complete projects safely, efficiently, and without compromise.</p></article>
  </div>
-</div></section>
-<section class="about-office section"><div class="wrap about-office-grid"><div><p class="eyebrow">Our Houston office</p><h2>Rooted here.<br>Ready to help.</h2><p>13625 Chrisman Rd<br>Houston, TX 77039</p><a class="text-link" href="https://maps.google.com/?q=13625+Chrisman+Rd+Houston+TX+77039" target="_blank" rel="noopener">Get directions <span aria-hidden="true">&#8599;</span></a></div><div class="about-office-detail"><p>From complex roofing work to emergency restoration and commercial construction, we’re ready to step in and get it done.</p><a href="tel:+12813976614">(281) 397-6614</a><a class="text-link" href="/locations.html">Explore our service areas <span aria-hidden="true">&#8599;</span></a></div></div></section>
-<section class="contact-cta" id="contact-section">
+</div></section><section class="about-office section"><div class="wrap about-office-grid"><div><p class="eyebrow">Our Houston office</p><h2>Rooted here.<br>Ready to help.</h2><p>13625 Chrisman Rd<br>Houston, TX 77039</p><a class="text-link" href="https://maps.google.com/?q=13625+Chrisman+Rd+Houston+TX+77039" target="_blank" rel="noopener">Get directions <span aria-hidden="true"><svg class="brand-arrow" viewBox="0 0 600 378" aria-hidden="true" focusable="false" > <g transform="translate(0,378) scale(0.05,-0.05)" fill="currentColor"> <path d="M5465 6827 l5 -716 280 -162 c154 -89 429 -247 610 -352 462 -268 1778 -1026 1970 -1136 l160 -91 -4240 -10 -4240 -10 -5 -615 -6 -615 4172 0 c2294 0 4167 -7 4161 -16 -5 -9 -112 -76 -236 -148 -680 -394 -1274 -737 -1656 -956 -236 -135 -502 -288 -590 -340 -88 -52 -212 -123 -275 -158 l-115 -65 0 -708 c0 -390 4 -709 8 -709 11 0 602 340 3252 1870 138 79 462 266 720 415 259 149 578 333 710 410 577 333 788 455 1240 715 264 152 505 292 537 311 l56 35 -106 63 c-109 66 -549 320 -1317 760 -236 136 -479 277 -540 313 -141 83 -1887 1091 -2060 1188 -71 40 -251 143 -400 230 -148 86 -436 253 -640 370 -203 117 -523 302 -710 410 -187 108 -403 232 -480 276 -77 43 -169 96 -205 118 l-66 40 6 -717z" /> </g></svg></span></a></div><div class="about-office-detail"><p>From complex roofing work to emergency restoration and commercial construction, we’re ready to step in and get it done.</p><a href="tel:+12813976614">(281) 397-6614</a><a class="text-link" href="/locations.html">Explore our service areas <span aria-hidden="true"><svg class="brand-arrow" viewBox="0 0 600 378" aria-hidden="true" focusable="false" > <g transform="translate(0,378) scale(0.05,-0.05)" fill="currentColor"> <path d="M5465 6827 l5 -716 280 -162 c154 -89 429 -247 610 -352 462 -268 1778 -1026 1970 -1136 l160 -91 -4240 -10 -4240 -10 -5 -615 -6 -615 4172 0 c2294 0 4167 -7 4161 -16 -5 -9 -112 -76 -236 -148 -680 -394 -1274 -737 -1656 -956 -236 -135 -502 -288 -590 -340 -88 -52 -212 -123 -275 -158 l-115 -65 0 -708 c0 -390 4 -709 8 -709 11 0 602 340 3252 1870 138 79 462 266 720 415 259 149 578 333 710 410 577 333 788 455 1240 715 264 152 505 292 537 311 l56 35 -106 63 c-109 66 -549 320 -1317 760 -236 136 -479 277 -540 313 -141 83 -1887 1091 -2060 1188 -71 40 -251 143 -400 230 -148 86 -436 253 -640 370 -203 117 -523 302 -710 410 -187 108 -403 232 -480 276 -77 43 -169 96 -205 118 l-66 40 6 -717z" /> </g></svg></span></a></div></div></section><section class="contact-cta" id="contact-section">
         <div class="wrap">
           <div>
             <p class="eyebrow">Put All-Type on your team</p>
@@ -337,86 +317,45 @@
 </main>
   <!-- BEGIN SHARED FOOTER -->
   <!-- END SHARED FOOTER -->
-  <footer class="unified-footer">
-   <div class="wrap footer-grid">
-    <div>
-     <a class="brand" href="/index.html">
-      <img alt="All-Type Roofing &amp; Construction" height="224" loading="lazy" src="/images/Alltype%20Logo%202.png" width="615"/>
-     </a>
-     <p>
-      Commercial roofing, construction,
-      <br/>
-      and property maintenance.
-     </p>
-    </div>
-    <div>
-     <h2>
-      Services
-     </h2>
-     <a href="/services/commercial-roofing.html">
-      Roofing
-     </a>
-     <a href="/services/commercial-construction.html">
-      Construction
-     </a>
-     <a href="/services/commercial-property-maintenance-repairs.html">
-      Property maintenance
-     </a>
-     <a href="/services/commercial-painting.html">
-      Painting
-     </a>
-     <a href="/services/commercial-waterproofing.html">
-      Waterproofing
-     </a>
-    </div>
-    <div>
-     <h2>
-      Company
-     </h2>
-     <a href="/about.html">
-      About All-Type
-     </a>
-     <a href="/projects.html">
-      Projects
-     </a>
-     <a href="/properties-we-serve.html">
-      Properties we serve
-     </a>
-     <a href="/locations.html">
-      Service areas
-     </a>
-     <a href="/contact.html">
-      Contact
-     </a>
-    </div>
-    <div>
-     <h2>
-      Houston office
-     </h2>
-     <p>
-      13625 Chrisman Rd
-      <br/>
-      Houston, TX 77039
-     </p>
-     <a href="tel:+12813976614">
-      (281) 397-6614
-     </a>
-     <p>
-      Serving Greater Houston
-      <br/>
-      and surrounding communities.
-     </p>
-    </div>
-   </div>
-   <div class="wrap footer-bottom">
-    <span>
-     © 2026 Alltype Construction Inc.
-    </span>
-    <span>
-     Roofing. Construction. Long-term care.
-    </span>
-   </div>
-  </footer>
+  <footer class="site-footer">
+      <div class="wrap footer-grid">
+        <div>
+          <a class="brand" href="/index.html"
+            ><img
+              src="/images/optimized/alltype-logo.webp"
+              alt="All-Type Roofing &amp; Construction"
+              width="214"
+              height="78"
+              loading="lazy"
+          /></a>
+          <p>Commercial roofing, construction,<br />and property maintenance.</p>
+        </div>
+        <div>
+          <h2>Services</h2>
+          <a href="/services/commercial-roofing.html">Roofing</a
+          ><a href="/services/commercial-construction.html">Construction</a
+          ><a href="/services/commercial-property-maintenance-repairs.html">Property maintenance</a
+          ><a href="/services/commercial-painting.html">Painting</a
+          ><a href="/services/commercial-waterproofing.html">Waterproofing</a>
+        </div>
+        <div>
+          <h2>Company</h2>
+          <a href="/about.html">About All-Type</a><a href="/projects.html">Projects</a
+          ><a href="/properties-we-serve.html">Explore property types</a
+          ><a href="/locations.html">Service areas</a><a href="/contact.html">Contact</a>
+        </div>
+        <div>
+          <h2>Houston office</h2>
+          <p>13625 Chrisman Rd<br />Houston, TX 77039</p>
+          <a href="tel:+12813976614">(281) 397-6614</a>
+          <p>Serving Greater Houston<br />and surrounding communities.</p>
+        </div>
+      </div>
+      <div class="wrap footer-bottom">
+        <span>© 2026 Alltype Construction Inc.</span
+        ><span>Roofing. Construction. Long-term care.</span>
+      </div>
+    </footer>
   <script defer="" src="/vendor/lenis.min.js">
   </script>
   <script defer="" src="/homepage.js?v=20261115-site-theme">

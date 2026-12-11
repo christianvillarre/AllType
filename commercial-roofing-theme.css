@@ -1,0 +1,679 @@
+
+body.site-page.roofing-page {
+  --bg: #fff;
+  --ink: #161d24;
+  --red: #b51424;
+  --accent: var(--red);
+  --cream: #fff;
+  --beige: #f4f6f8;
+  --muted: #515d68;
+  --line: #dee3e8;
+  --slab: "Barlow Semi Condensed", "Arial Narrow", Arial, sans-serif;
+  --section-title-size: clamp(2.45rem, 5.8vw, 5.1rem);
+  font-family: var(--page-font);
+}
+
+.roofing-page #home-navigation {
+  margin-bottom: -76px;
+}
+
+.roofing-page main .roofing-hero {
+  position: relative;
+  display: flex;
+  flex-direction: row;
+  align-items: flex-end;
+  min-height: max(560px, 83svh);
+  padding: 0;
+  background: #172634;
+  color: #fff;
+}
+
+.roofing-page .roofing-hero::before {
+  content: none;
+}
+
+.roofing-page .roofing-hero::after {
+  content: "";
+  background: linear-gradient(to top, rgb(12 20 30 / 85%), rgb(12 20 30 / 20%) 75%);
+}
+
+.roofing-page .roofing-hero .hero-content {
+  width: 100%;
+  max-width: none;
+  padding: 112px clamp(20px, 4vw, 64px) clamp(34px, 6vw, 88px);
+}
+
+.roofing-page main .roofing-hero h1 {
+  max-width: 19ch !important;
+  margin: 0;
+  font-size: clamp(2.25rem, 4.5vw, 4.45rem) !important;
+  line-height: 1.02 !important;
+  text-wrap: balance;
+  white-space: normal;
+}
+
+.roofing-page main .roofing-hero .hero-description {
+  max-width: 70ch;
+  margin: 16px 0 20px;
+  color: #fff;
+  font-size: clamp(1rem, 1.4vw, 1.125rem);
+  line-height: 1.55;
+}
+
+.roofing-page main :is(p, li, .section-body) {
+  font-family: var(--page-font);
+}
+
+.roofing-page.site-page main :is(h2, h3, h4) {
+  text-transform: uppercase !important;
+  letter-spacing: -.015em !important;
+}
+
+.roofing-page.site-page main h2 {
+  font-weight: 400 !important;
+  line-height: 1.04 !important;
+}
+
+.roofing-page.site-page main .services-section {
+  background: var(--paper);
+}
+
+.roofing-page.site-page main :is(.systems-section, .area-section, .property-services, .roofing-photo-section) {
+  background: var(--surface);
+}
+
+.roofing-page.site-page main :is(.property-service-card, .system-box) {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 0;
+  box-shadow: none;
+}
+
+.roofing-page.site-page main .property-service-card:hover {
+  background: var(--surface);
+}
+
+.roofing-page.site-page main .system-box-num {
+  display: none;
+}
+
+.roofing-page.site-page main .why-section {
+  background: #b51424;
+  border-radius: 18px;
+  margin-inline: clamp(12px, 2.5vw, 40px);
+}
+
+.roofing-page.site-page main .why-section :is(h2, h3, p, li, .why-item-num, .why-eyebrow) {
+  color: #fff;
+}
+
+@media (max-width: 800px) {
+  .roofing-page #home-navigation {
+    margin-bottom: -84px;
+  }
+
+  .roofing-page .roofing-hero .hero-backdrop {
+    inset: 0;
+    height: 100%;
+    object-position: center;
+    mask-image: none;
+  }
+
+  .roofing-page.site-page main .roofing-hero h1 {
+    font-size: clamp(2rem, 6.5vw, 3rem) !important;
+  }
+}
+
+
+.roofing-page.site-page main :is(.services-section, .systems-section, .area-section, .roofing-photo-section) > .container {
+  width: calc(100% - 2 * clamp(18px, 3vw, 56px));
+  max-width: none;
+}
+
+.roofing-page.site-page main :is(.services-section .property-service-grid, .systems-section .systems-grid, .roofing-photo-grid, #planning-your-service .property-service-grid) {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.roofing-page.site-page main .systems-section::before,
+.roofing-page.site-page main .area-section::before,
+.roofing-page.site-page main .why-item-num {
+  display: none;
+}
+
+.roofing-page.site-page main .system-box {
+  display: flex;
+  align-items: center;
+  min-height: 100px;
+  padding: clamp(16px, 2.4vw, 36px);
+  border: 0;
+  border-top: 3px solid var(--red);
+}
+
+.roofing-page.site-page main .system-box h3 {
+  margin: 0;
+  font-size: clamp(1.2rem, 2.1vw, 1.8rem) !important;
+}
+
+.roofing-page.site-page main .why-grid,
+.roofing-page.site-page main .area-grid {
+  gap: clamp(24px, 5vw, 80px);
+}
+
+.roofing-page.site-page main .why-item {
+  border-color: rgb(255 255 255 / 40%);
+}
+
+.roofing-page.site-page main .area-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0 18px;
+  padding: 0;
+  background: transparent;
+  border: 0;
+}
+
+.roofing-page.site-page main .area-item {
+  padding: 12px 0;
+  border: 0;
+  border-top: 1px solid var(--line);
+  color: var(--ink);
+  background: transparent;
+  font: 500 clamp(1.25rem, 2.4vw, 2.4rem)/1.1 var(--slab);
+}
+
+.roofing-page.site-page main .map-section {
+  padding: 0;
+  background: var(--paper);
+}
+
+.roofing-page.site-page main .map-shell {
+  width: 100%;
+  border: 0;
+}
+
+.roofing-page.site-page main #googleMap {
+  filter: none;
+}
+
+.roofing-page.site-page main .map-card {
+  left: clamp(18px, 4vw, 64px);
+  bottom: clamp(18px, 4vw, 56px);
+  width: min(21rem, calc(100% - 36px));
+  padding: 20px 24px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+.roofing-page.site-page main .map-card h3 {
+  margin-bottom: 6px;
+  color: var(--ink) !important;
+}
+
+.roofing-page.site-page main .map-card p {
+  margin-bottom: 10px;
+  color: var(--muted) !important;
+}
+
+.roofing-page.site-page main .map-card a {
+  color: var(--red) !important;
+  letter-spacing: normal;
+}
+
+.roofing-page.site-page main #planning-your-service {
+  margin: clamp(48px, 6vw, 88px) clamp(12px, 2.5vw, 40px) 0;
+  padding: clamp(24px, 4vw, 64px);
+  background: #172634;
+  color: #fff;
+  border-radius: 18px;
+}
+
+.roofing-page.site-page main #planning-your-service > .container {
+  width: 100%;
+  max-width: none;
+}
+
+.roofing-page.site-page main #planning-your-service :is(h2, h3) {
+  color: #fff;
+}
+
+.roofing-page.site-page main #planning-your-service .property-service-grid {
+  gap: 2px;
+}
+
+.roofing-page.site-page main #planning-your-service .property-service-card {
+  padding: clamp(16px, 2vw, 28px);
+  border: 0;
+  border-top: 2px solid #e76d77;
+  background: #263746;
+}
+
+.roofing-page.site-page main #planning-your-service .property-service-card p {
+  margin-bottom: 0;
+  color: #e1e7ed;
+}
+
+.roofing-page.site-page main .roofing-photo-section {
+  background: var(--paper);
+}
+
+.roofing-page.site-page main .roofing-photo-grid {
+  gap: 18px 2px;
+}
+
+.roofing-page.site-page main .roofing-photo-grid img {
+  aspect-ratio: 16 / 10;
+}
+
+.roofing-page.site-page main .roofing-photo-grid figcaption {
+  padding-inline: 10px;
+  color: var(--muted);
+}
+
+@media (max-width: 1050px) {
+  .roofing-page.site-page main :is(.services-section .property-service-grid, .systems-section .systems-grid, #planning-your-service .property-service-grid, .roofing-photo-grid) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 580px) {
+  .roofing-page.site-page main :is(.services-section .property-service-grid, #planning-your-service .property-service-grid) {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .roofing-page.site-page main .map-shell {
+    min-height: 0;
+  }
+
+  .roofing-page.site-page main #googleMap {
+    height: 380px;
+  }
+
+  .roofing-page.site-page main .map-card {
+    position: relative;
+    left: auto;
+    bottom: auto;
+    width: auto;
+    margin: 12px 18px 0;
+  }
+}
+
+.roofing-page.site-page main .systems-section .system-box {
+  display: grid;
+  align-content: start;
+  padding: 0;
+  overflow: hidden;
+  border-top: 0;
+  border-bottom: 2px solid var(--red);
+}
+
+.roofing-page .system-material-photo {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+}
+
+.roofing-page.site-page main .systems-section .system-box h3 {
+  padding: clamp(12px, 1.7vw, 24px);
+}
+
+.roofing-page.site-page main #planning-your-service .property-service-card h3 {
+  color: #fff !important;
+}
+
+.roofing-page.site-page main #planning-your-service .property-service-card p {
+  color: #e8eef4 !important;
+}
+
+
+.roofing-page.site-page main .why-item {
+  display: grid;
+  grid-template-columns: 3ch minmax(0, 1fr);
+  gap: clamp(12px, 2vw, 24px);
+  align-items: baseline;
+  padding: clamp(12px, 1.3vw, 20px) 0;
+  background: transparent;
+}
+
+.roofing-page.site-page main .why-item-num {
+  display: block;
+  color: #ffdbde;
+  font: 500 1.15rem/1 var(--slab);
+  font-variant-numeric: tabular-nums;
+}
+
+.roofing-page.site-page main .why-item-text {
+  padding: 0;
+  color: #fff;
+  font-size: clamp(1rem, 1.6vw, 1.3rem);
+  font-weight: 500;
+  line-height: 1.35;
+  letter-spacing: 0;
+}
+
+.roofing-page.site-page main .roofing-service-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(12px, 1.5vw, 24px);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.roofing-page .roofing-service-item {
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  align-items: end;
+  overflow: hidden;
+  min-height: clamp(250px, 28vw, 420px);
+  background: #172634;
+  color: #fff;
+}
+
+.roofing-page .roofing-service-item img {
+  position: absolute;
+  z-index: -2;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.roofing-page .roofing-service-item::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  background: linear-gradient(to top, rgb(10 17 24 / 92%), rgb(10 17 24 / 55%) 45%, transparent 78%);
+}
+
+.roofing-page .roofing-service-copy {
+  padding: 64px clamp(18px, 3vw, 44px) clamp(18px, 3vw, 38px);
+}
+
+.roofing-page.site-page main .roofing-service-copy h3 {
+  margin: 0 0 8px;
+  color: #fff;
+  font-size: clamp(1.65rem, 3.3vw, 3rem) !important;
+  line-height: 1.04 !important;
+}
+
+.roofing-page.site-page main .roofing-service-copy p {
+  max-width: 54ch;
+  margin: 0;
+  color: #fff;
+  line-height: 1.45;
+}
+
+.roofing-page .roofing-service-arrow {
+  position: absolute;
+  inset: 0 0 auto auto;
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  background: #fff;
+  color: var(--ink);
+  font-size: 1.45rem;
+}
+
+.roofing-page .roofing-service-item:is(:hover, :focus-visible) .roofing-service-arrow {
+  background: var(--red);
+  color: #fff;
+}
+
+@media (max-width: 740px) {
+  .roofing-page.site-page main .roofing-service-list {
+    grid-template-columns: 1fr;
+  }
+}
+
+.roofing-page .roofing-service-arrow .brand-arrow {
+  width: 24px;
+  height: auto;
+}
+
+.roofing-page.site-page main .systems-section .systems-grid {
+  gap: clamp(22px, 3vw, 44px) clamp(12px, 2vw, 28px);
+}
+
+.roofing-page.site-page main .systems-section .system-box,
+.roofing-page.site-page main .systems-section .system-box:hover {
+  grid-template-rows: auto 1fr;
+  align-items: start;
+  min-height: 0;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+  background: transparent;
+}
+
+.roofing-page .system-material-photo {
+  aspect-ratio: 3 / 2;
+  border-radius: 8px;
+}
+
+.roofing-page.site-page main .systems-section .system-box h3 {
+  min-height: 0;
+  padding: 11px 0 0;
+  font-weight: 500 !important;
+  line-height: 1.1 !important;
+  text-align: left;
+}
+
+.roofing-page.site-page main .systems-section .system-box {
+  position: relative;
+  isolation: isolate;
+  border-radius: 8px;
+}
+
+.roofing-page.site-page main .systems-section .system-box h3 {
+  position: absolute;
+  inset: auto 0 0;
+  padding: 24px clamp(10px, 1.5vw, 20px) 12px;
+  background: linear-gradient(to top, rgb(9 17 24 / 88%), transparent);
+  color: #fff !important;
+}
+
+.roofing-page.site-page main .why-section .why-body {
+  max-width: 42ch;
+  font-size: clamp(1rem, 1.55vw, 1.25rem);
+  line-height: 1.55;
+}
+
+.roofing-page.site-page main .why-section .why-item {
+  grid-template-columns: 2.75rem minmax(0, 1fr);
+  align-items: start;
+  column-gap: clamp(12px, 1.6vw, 26px);
+  padding-block: clamp(13px, 1.65vw, 24px);
+}
+
+.roofing-page.site-page main .why-section .why-item-num {
+  padding-top: .16em;
+  color: #ffe1e4;
+  font: 500 clamp(1rem, 1.4vw, 1.25rem)/1.1 var(--slab);
+  letter-spacing: .05em;
+}
+
+.roofing-page.site-page main .why-section .why-item-text {
+  font: 500 clamp(1.3rem, 2.35vw, 2.05rem)/1.12 var(--slab);
+  letter-spacing: -.01em;
+}
+
+.roofing-page.site-page main .area-section .area-copy {
+  font-size: clamp(1.0625rem, 1.55vw, 1.25rem);
+  line-height: 1.6;
+}
+
+.roofing-page.site-page main #planning-your-service .property-service-grid {
+  display: block;
+  counter-reset: planning-topic;
+  border-bottom: 1px solid #526474;
+}
+
+.roofing-page.site-page main #planning-your-service .property-service-card {
+  counter-increment: planning-topic;
+  display: grid;
+  grid-template-columns: 3rem minmax(0, 1fr) minmax(0, 1.65fr);
+  align-items: baseline;
+  gap: clamp(12px, 2vw, 30px);
+  padding: clamp(18px, 2.6vw, 36px) 0;
+  border: 0;
+  border-top: 1px solid #526474;
+  background: transparent;
+}
+
+.roofing-page.site-page main #planning-your-service .property-service-card::before {
+  content: counter(planning-topic, decimal-leading-zero);
+  color: #ffc4cb;
+  font: 500 1.25rem/1 var(--slab);
+}
+
+.roofing-page.site-page main #planning-your-service .property-service-card h3 {
+  margin: 0;
+  font-size: clamp(1.45rem, 2.5vw, 2.3rem) !important;
+  line-height: 1.08 !important;
+}
+
+.roofing-page.site-page main #planning-your-service .property-service-card p {
+  margin: 0;
+  font-size: clamp(.975rem, 1.25vw, 1.1rem);
+  line-height: 1.6;
+}
+
+@media (max-width: 680px) {
+  .roofing-page.site-page main #planning-your-service .property-service-card {
+    grid-template-columns: 2rem minmax(0, 1fr);
+  }
+
+  .roofing-page.site-page main #planning-your-service .property-service-card p {
+    grid-column: 2;
+  }
+}
+
+.roofing-page.site-page main #planning-your-service h2 {
+  margin-bottom: clamp(22px, 3.5vw, 48px);
+}
+
+.roofing-page.site-page main #planning-your-service :is(.property-service-grid, .property-service-card) {
+  border-color: rgb(218 229 238 / 22%);
+}
+
+.roofing-page.site-page main #planning-your-service .property-service-card {
+  grid-template-columns: 2.5rem minmax(0, 1fr) minmax(0, 1.65fr);
+  align-items: start;
+}
+
+.roofing-page.site-page main #planning-your-service .property-service-card::before {
+  display: grid;
+  place-items: center;
+  width: 2.25rem;
+  height: 2.25rem;
+  border: 1px solid rgb(255 196 203 / 32%);
+  border-radius: 50%;
+  background: rgb(255 196 203 / 8%);
+  font-size: .95rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.roofing-page.site-page main #planning-your-service .property-service-card h3 {
+  margin-top: .14em;
+}
+
+.roofing-page.site-page main #planning-your-service .property-service-card p {
+  max-width: 60ch;
+  margin-top: .14em;
+}
+
+@media (max-width: 680px) {
+  .roofing-page.site-page main #planning-your-service .property-service-card {
+    grid-template-columns: 2.25rem minmax(0, 1fr);
+    column-gap: 12px;
+    row-gap: 5px;
+  }
+}
+
+.roof-repair-page.site-page main :is(.process-section, .causes-section) {
+  background: var(--paper);
+}
+
+.roof-repair-page.site-page main :is(.process-section, .services-section, .service-comparison-section) > .container {
+  width: calc(100% - 2 * clamp(18px, 3vw, 56px));
+  max-width: none;
+}
+
+.roof-repair-page.site-page main .roofing-repair-intro p {
+  max-width: 72ch;
+  font-size: clamp(1rem, 1.45vw, 1.2rem);
+  color: var(--muted);
+}
+
+.roof-repair-page.site-page main .service-comparison-section {
+  background: var(--surface);
+}
+
+.roof-repair-page.site-page main .service-comparison-photo img {
+  aspect-ratio: 16 / 10;
+  border-radius: 10px;
+}
+
+.roof-repair-page.site-page main .process-step {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+}
+
+.roof-repair-page.site-page main .services-section .service-item {
+  grid-template-columns: 3ch minmax(0, 1fr);
+  gap: 14px;
+  border-color: var(--line);
+}
+
+.roof-repair-page.site-page main .services-section .service-text {
+  font: 500 clamp(1.15rem, 2vw, 1.7rem)/1.2 var(--slab);
+}
+
+.roof-repair-page.site-page main .causes-section .cause-item {
+  border-color: var(--line);
+}
+
+.roof-repair-page.site-page main .cta-section {
+  background: var(--surface);
+  color: var(--ink);
+}
+
+.roof-repair-page.site-page main .cta-section :is(h2, p) {
+  color: var(--ink);
+}
+
+.roof-repair-page.site-page main .cta-section .cta-btn {
+  border-color: var(--ink);
+  border-radius: 6px;
+  color: var(--ink);
+}
+
+.roof-repair-page.site-page main .cta-section .cta-btn.solid {
+  border-color: var(--red);
+  background: var(--red);
+  color: #fff;
+}
+
+@media (max-width: 800px) {
+  .roofing-page.site-page main .installed-systems > .container {
+    width: calc(100% - 36px);
+    max-width: none;
+  }
+  .roofing-page.site-page main .installed-systems .systems-grid {
+    grid-template-columns: minmax(0, 1fr) !important;
+  }
+  .roofing-page.site-page main .installed-systems .systems-title {
+    font-size: clamp(2.75rem, 10vw, 4rem) !important;
+  }
+  .roofing-page.site-page main .installed-systems .system-box h3 {
+    font-size: clamp(1.65rem, 6vw, 2.35rem) !important;
+  }
+}

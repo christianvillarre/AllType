@@ -1,0 +1,101 @@
+body.site-page.unified-page {
+  --slab: "Barlow Semi Condensed", Arial, sans-serif;
+  --bg: #fff;
+  --cream: #fff;
+  --beige: #f4f6f8;
+  --muted: #515d68;
+  --ink: #161d24;
+  --line: #dee3e8;
+  --red: #b51424;
+  --accent: var(--red);
+  --section-title-size: clamp(2.45rem, 5.8vw, 5.1rem);
+  font-family: Inter, Arial, sans-serif;
+}
+.unified-page.site-page main :is(h1,h2,h3,h4) {
+  font-family: var(--slab);
+  font-weight: 500;
+  letter-spacing: -.025em;
+  text-wrap: balance;
+}
+.unified-page.site-page main :is(h2, h3, h4) {
+  text-transform: uppercase !important;
+  letter-spacing: -.015em !important;
+}
+.unified-page.site-page main :is(p, li, .section-body) {
+  font-family: var(--page-font, Inter, Arial, sans-serif);
+}
+.unified-page.site-page main :is(.page-hero, .interior-photo-hero, .about-photo-hero) h1 {
+  max-width: 19ch !important;
+  font-size: clamp(2.25rem, 4.5vw, 4.45rem) !important;
+  line-height: 1.02 !important;
+  white-space: normal;
+}
+@media (max-width: 800px) {
+  .unified-page.site-page main :is(.page-hero, .interior-photo-hero, .about-photo-hero) h1 {
+    font-size: clamp(2rem, 6.5vw, 3rem) !important;
+  }
+}
+.unified-page.site-page main :is(.systems-section, .area-section, .property-services) {
+  background: var(--beige);
+}
+.unified-page.site-page main :is(.system-box, .property-service-card) {
+  background: var(--paper, white);
+  border: 1px solid var(--line);
+  border-radius: 0;
+  box-shadow: none;
+}
+.unified-page.site-page main .page-section > .container {
+  width: calc(100% - 2 * clamp(20px,4vw,70px));
+  max-width: none;
+}
+.unified-page.site-page main .property-service-card {
+  border-radius: 0;
+  box-shadow: none;
+  padding: clamp(20px,2.5vw,40px);
+}
+.unified-page.site-page main .service-comparison-jumps { gap: 10px; }
+.unified-page.site-page main .service-comparison-jumps a {
+  border: 0; border-radius: 999px; background: #f1f1eb; color: #202930;
+  padding: 12px 18px; font-weight: 600;
+}
+.unified-page.site-page main .service-comparison-images {
+  display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 6px;
+}
+.unified-page.site-page main .service-comparison-photo { position: relative; margin: 0; }
+.unified-page.site-page main .service-comparison-photo img { width: 100%; aspect-ratio: 4/3; height: auto; object-fit: cover; }
+.unified-page.site-page main .service-comparison-photo figcaption {
+  position: absolute; z-index: 1; inset: auto auto 12px 12px; background: #162029;
+  color: white; padding: 5px 11px;
+}
+.unified-page.site-page main #planning-your-service { background: #172634; color: white; }
+.unified-page.site-page main #planning-your-service :is(h2,h3,p,a) { color: inherit; }
+.unified-page.site-page main #planning-your-service .property-service-card {
+  background: transparent; color: white; border: 0; border-top: 1px solid #65717a;
+}
+.unified-page #home-navigation { margin-bottom: 0; background: rgba(255,255,255,.96); }
+.unified-page #home-navigation .primary-nav > :is(a,details) { color: #161d24; }
+
+.unified-page main .interior-photo-hero {
+  position: relative; isolation: isolate; display: flex; align-items: end;
+  min-height: clamp(490px,78svh,850px); padding: clamp(28px,5vw,86px);
+  background: #172634; color: white;
+}
+.interior-photo-hero .interior-backdrop { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: -2; }
+.interior-photo-hero::before { content: ""; position: absolute; inset: 0; background: linear-gradient(0deg,#09131ef0,#09131e78 58%,transparent); z-index: -1; }
+.unified-page main .interior-photo-hero h1 { font: 500 clamp(2.65rem,5.2vw,5.75rem)/1 "Barlow Semi Condensed",sans-serif; max-width: 24ch; color: white; }
+.unified-page main .interior-hero-copy p { max-width: 74ch; margin: 14px 0 0; font: 400 clamp(1rem,1.25vw,1.2rem)/1.5 Inter,sans-serif; color: white; }
+.interior-actions { display: flex; flex-wrap: wrap; gap: 20px; margin-top: 24px; }
+.interior-actions a { color: white; }
+.interior-comparison { display:grid; gap:8px; grid-template-columns:repeat(3,minmax(0,1fr)); }
+.unified-page main .interior-comparison figure { position:relative; min-height:240px; margin:0; }
+.unified-page main .interior-comparison figure img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
+.unified-page main .interior-comparison figcaption { z-index:1; }
+.interior-scope { padding:clamp(18px,2.5vw,42px); background:#f1f1eb; color:#202930; }
+.interior-scope h4 { margin:0 0 14px; font-size:1.65rem; }
+.unified-page .estimate-page-grid .estimate-intro { padding: clamp(24px,4vw,64px); background:#172634; color:white; border-radius:12px; align-self:start; }
+.unified-page .estimate-page-grid .estimate-intro :is(h1,p) { color:white; }
+@media(max-width:800px) {
+ .interior-comparison { grid-template-columns:repeat(2,minmax(0,1fr)); }
+ .unified-page main .interior-comparison figure { min-height:0; aspect-ratio:1.15; }
+ .interior-scope { grid-column:1/-1; }
+}

@@ -93,24 +93,13 @@
   <link href="/vendor/lenis.css" rel="stylesheet"/>
   <link href="/homepage.css?v=20261115-site-theme" rel="stylesheet"/>
   <link href="/site-theme.css?v=20261115-sticky-header" rel="stylesheet"/>
- </head>
- <body class="site-page" data-page="services/commercial-construction/tenant-improvements.html">
-  <div class="utility">
-   <div class="wrap">
-    <span>
-     Commercial roofing &amp; construction · Greater Houston
-    </span>
-    <a href="tel:+12813976614">
-     <span aria-hidden="true" class="status-dot">
-     </span>
-     24/7 emergency service
-     <b>
-      (281) 397-6614
-     </b>
-    </a>
-   </div>
-  </div>
-  <header class="site-header">
+   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@400;500;600&amp;family=Inter:wght@400;500;600&amp;display=swap" />
+  <link rel="stylesheet" href="/index-layout.css?v=20261210-site-footer" />
+  <link rel="stylesheet" href="/commercial-roofing-theme.css?v=19" />
+  <link rel="stylesheet" href="/roof-repair-layout.css?v=30" />
+</head>
+ <body class="site-page roofing-page roof-repair-page service-theme-page" data-page="services/commercial-construction/tenant-improvements.html">
+  <header class="site-header" id="home-navigation">
    <div class="wrap header-inner">
     <a aria-label="All-Type home" class="brand" href="/index.html">
      <img alt="All-Type Roofing &amp; Construction" height="78" src="/images/optimized/alltype-logo.webp" width="214"/>
@@ -199,83 +188,33 @@
      <a href="/about.html">
       About
      </a>
-     <a aria-label="Call All-Type at (281) 397-6614" class="button small nav-call" href="tel:+12813976614">
-      <svg aria-hidden="true" class="nav-phone-icon" fill="currentColor" focusable="false" viewbox="0 0 24 24">
-       <path d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.01-.24 11.47 11.47 0 003.59.57 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1 11.47 11.47 0 00.57 3.59 1 1 0 01-.25 1.01l-2.2 2.19z">
-       </path>
-      </svg>
-      CALL
-     </a>
+     <a class="button small nav-contact" href="/contact.html"><span class="nav-quote-label">Get a Free Quote</span><span class="nav-mobile-contact-label">Contact</span></a>
     </nav>
    </div>
   </header>
   <main id="main-content">
-   <nav aria-label="Breadcrumb" class="seo-breadcrumbs container">
-    <a href="/index.html">
-     Home
-    </a>
-    <span aria-hidden="true">
-     /
-    </span>
-    <a href="/services.html">
-     Services
-    </a>
-    <span aria-hidden="true">
-     /
-    </span>
-    <a href="/services/commercial-construction.html">
-     Commercial Construction &amp; Renovation
-    </a>
-    <span aria-hidden="true">
-     /
-    </span>
-    <span aria-current="page">
-     Commercial Tenant Improvements &amp; White Box Work in Houston
-    </span>
-   </nav>
-   <section class="hero service-hierarchy-hero page-hero page-section photo-page-hero">
-    <div class="hero-image-wrap page-hero-backdrop">
-     <img alt="Renovated commercial tenant space" fetchpriority="high" src="/images/services/whitebox-tenant-turnover-2.webp"/>
-    </div>
-    <div class="container hero-inner">
-     <div class="hero-top">
-      <div>
-       <span class="hero-eyebrow">
-        All-Type Roofing &amp; Construction
-       </span>
-       <h1 class="hero-title">
-        Commercial
-        <span>
-         Tenant Improvements &amp; White Box Work
-        </span>
-        in Houston
-       </h1>
-      </div>
-     </div>
-     <div class="hero-copy">
-      <p>
-       Plan commercial tenant-space repairs, improvements, and white box work around the lease requirements, existing conditions, and intended use of the space.
-      </p>
-      <div class="hero-actions">
-       <a class="cta-btn solid" href="/contact.html">
+<section class="hero roofing-hero">
+    <img class="hero-backdrop" src="/images/services/whitebox-tenant-turnover-2.webp" alt="" fetchpriority="high" />
+    <div class="wrap hero-content">
+     <h1>Commercial Tenant Improvements &amp; White Box Work in Houston</h1>
+     <p class="hero-description">Plan commercial tenant-space repairs, improvements, and white box work around the lease requirements, existing conditions, and intended use of the space.</p>
+     <div class="service-hero-actions"><a class="hero-estimate-link" href="/contact.html">
         Request service
        </a>
-       <a class="hero-text-link construction-hero-phone" href="tel:+12813976614">
+<a class="hero-estimate-link" href="tel:+12813976614">
         Call (281) 397-6614
-       </a>
-      </div>
-     </div>
+       </a></div>
     </div>
    </section>
-   <section class="service-comparison-section page-section" id="service-before-after">
-    <div class="container">
+   <section class="repair-spread stucco-projects" id="service-before-after">
+    <div>
      <h2>
       Services: Before &amp; After
      </h2>
      <p class="service-comparison-intro">
       Explore our services and before-and-after project photos below.
      </p>
-     <nav aria-label="Services on this page" class="service-comparison-jumps">
+     <nav aria-label="Services on this page" class="stucco-project-nav">
       <a href="#drywall-ceiling-repair">
        Drywall Ceiling Repair
       </a>
@@ -293,43 +232,40 @@
       <h3>
        Drywall Ceiling Repair
       </h3>
-      <div class="service-comparison-images">
-       <figure class="service-comparison-photo">
+      <div class="repair-pair">
+       <figure>
         <figcaption>
          Before
         </figcaption>
         <img alt="Open drywall ceiling around skylights and ventilation grilles before repair" decoding="async" height="1536" loading="lazy" src="/images/services/drywall-ceiling-repair-1.webp" width="2048"/>
        </figure>
-       <figure class="service-comparison-photo">
+       <figure>
         <figcaption>
          After
         </figcaption>
         <img alt="Finished drywall ceiling around skylights and long ventilation grilles after repair" decoding="async" height="1153" loading="lazy" src="/images/services/drywall-ceiling-repair-2.webp" width="2048"/>
        </figure>
-      </div>
-      <p class="service-comparison-description">
+      <div class="repair-scope-panel"><h4>Repair scope</h4><p class="service-comparison-description">
        Repair of damaged drywall ceilings in occupied commercial spaces and tenant-turnover projects. The scope includes agreed patching, joint finishing, and paint preparation after the source of recurring damage is addressed.
-      </p>
-     </article>
+      </p></div></div></article>
      <article class="service-comparison" id="drywall-sheetrock">
       <h3>
        Sheetrock / Drywall Repair
       </h3>
-      <div class="service-comparison-images">
-       <figure class="service-comparison-photo">
+      <div class="repair-pair">
+       <figure>
         <figcaption>
          Before
         </figcaption>
         <img alt="Removed lower drywall exposing wall cavities before sheetrock repair" decoding="async" height="1536" loading="lazy" src="/images/services/sheetrock-drywall-repair-1.webp" width="2048"/>
        </figure>
-       <figure class="service-comparison-photo">
+       <figure>
         <figcaption>
          After
         </figcaption>
         <img alt="Repaired and finished lower wall with base trim beside electrical conduits" decoding="async" height="1153" loading="lazy" src="/images/services/sheetrock-drywall-repair-2.webp" width="2048"/>
        </figure>
-      </div>
-      <p class="service-comparison-description">
+      <div class="repair-scope-panel"><h4>Repair scope</h4><p class="service-comparison-description">
        Repair of damaged commercial drywall, also called sheetrock, including patches, joint finishing, and paint preparation. Work is coordinated around occupants and any underlying leak or recurring damage.
       </p>
       <details class="service-scope-details">
@@ -342,27 +278,25 @@
        <p>
         We review the source of moisture or recurring damage before closing affected areas. Ceiling access, occupied-space protection, and finish matching are coordinated with the property manager.
        </p>
-      </details>
-     </article>
+      </details></div></div></article>
      <article class="service-comparison" id="tile-repair">
       <h3>
        Tile Repair
       </h3>
-      <div class="service-comparison-images">
-       <figure class="service-comparison-photo">
+      <div class="repair-pair">
+       <figure>
         <figcaption>
          Before
         </figcaption>
         <img alt="Missing wall tiles and exposed backing on an interior column before tile repair" decoding="async" height="1536" loading="lazy" src="/images/services/tile-repair-1.webp" width="2048"/>
        </figure>
-       <figure class="service-comparison-photo">
+       <figure>
         <figcaption>
          After
         </figcaption>
         <img alt="Dark wall tiles installed around an interior column after repair" decoding="async" height="2048" loading="lazy" src="/images/services/tile-repair-2.webp" width="1536"/>
        </figure>
-      </div>
-      <p class="service-comparison-description">
+      <div class="repair-scope-panel"><h4>Repair scope</h4><p class="service-comparison-description">
        Localized commercial tile repair with review of damaged tile, grout, and the underlying surface. The scope identifies removal, preparation, replacement material, and finishing, including whether matching tile is available.
       </p>
       <details class="service-scope-details">
@@ -375,27 +309,25 @@
        <p>
         The scope identifies removal, substrate preparation, replacement tile, and finishing. If matching tile is unavailable or the problem extends beneath the surface, we discuss a broader repair area.
        </p>
-      </details>
-     </article>
+      </details></div></div></article>
      <article class="service-comparison" id="white-box-work">
       <h3>
        White Boxing &amp; Tenant Turnover
       </h3>
-      <div class="service-comparison-images">
-       <figure class="service-comparison-photo">
+      <div class="repair-pair">
+       <figure>
         <figcaption>
          Before
         </figcaption>
         <img alt="Retail interior with existing displays and fixtures before tenant-turnover work" decoding="async" height="2048" loading="lazy" src="/images/services/whitebox-tenant-turnover-1.webp" width="1536"/>
        </figure>
-       <figure class="service-comparison-photo">
+       <figure>
         <figcaption>
          After
         </figcaption>
         <img alt="Vacant tenant space with finished white walls, dark flooring, and illuminated ceiling panels" decoding="async" height="2048" loading="lazy" src="/images/services/whitebox-tenant-turnover-2.webp" width="1536"/>
        </figure>
-      </div>
-      <p class="service-comparison-description">
+      <div class="repair-scope-panel"><h4>Repair scope</h4><p class="service-comparison-description">
        Preparation of a commercial tenant space for an agreed landlord or next-tenant handoff. Included demolition, drywall, ceilings, finishes, fixtures, and trade work are defined in writing because white-box requirements vary by property.
       </p>
       <details class="service-scope-details">
@@ -412,128 +344,38 @@
         </a>
         for those service scopes.
        </p>
-      </details>
-     </article>
+      </details></div></div></article>
     </div>
    </section>
-   <section class="property-services page-section">
-    <div class="container">
-     <h2>
-      Services &amp; Scope
-     </h2>
-     <p class="property-services-intro">
-      Start with the affected building areas and the outcome you need.
-     </p>
-     <div class="property-service-grid">
-      <article class="property-service-card">
-       <h3>
-        Tenant-Space Repairs &amp; Improvements
-       </h3>
-       <p>
-        Review interior repair needs, layout changes, wall and ceiling finishes, and flooring preparation within the proposed scope.
-       </p>
-      </article>
-      <article class="property-service-card">
-       <h3>
-        White Box Scope Planning
-       </h3>
-       <p>
-        Define the intended handoff condition with the owner or property manager. White box requirements vary, so agree on demolition, surfaces, finishes, and included systems in writing.
-       </p>
-      </article>
-      <a class="property-service-card" href="/services/commercial-painting.html">
-       <h3>
-        Painting &amp; Finish Coordination
-       </h3>
-       <p>
-        Coordinate interior painting and finish preparation with the overall space improvement schedule.
-       </p>
-       <svg aria-hidden="true" class="property-card-arrow" focusable="false" viewbox="0 0 600 378">
-        <g fill="currentColor" transform="translate(0,378) scale(0.05,-0.05)">
-         <path d="M5465 6827 l5 -716 280 -162 c154 -89 429 -247 610 -352 462 -268 1778 -1026 1970 -1136 l160 -91 -4240 -10 -4240 -10 -5 -615 -6 -615 4172 0 c2294 0 4167 -7 4161 -16 -5 -9 -112 -76 -236 -148 -680 -394 -1274 -737 -1656 -956 -236 -135 -502 -288 -590 -340 -88 -52 -212 -123 -275 -158 l-115 -65 0 -708 c0 -390 4 -709 8 -709 11 0 602 340 3252 1870 138 79 462 266 720 415 259 149 578 333 710 410 577 333 788 455 1240 715 264 152 505 292 537 311 l56 35 -106 63 c-109 66 -549 320 -1317 760 -236 136 -479 277 -540 313 -141 83 -1887 1091 -2060 1188 -71 40 -251 143 -400 230 -148 86 -436 253 -640 370 -203 117 -523 302 -710 410 -187 108 -403 232 -480 276 -77 43 -169 96 -205 118 l-66 40 6 -717z">
-         </path>
-        </g>
-       </svg>
-      </a>
-     </div>
-    </div>
-   </section>
-   <section class="property-services page-section">
-    <div class="container">
-     <h2>
-      Plan the Work
-     </h2>
-     <p class="property-services-intro">
-      The final scope reflects the property condition, access requirements, and agreed responsibilities.
-     </p>
-     <div class="property-service-grid">
-      <article class="property-service-card">
-       <h3>
-        Review the Handoff Requirements
-       </h3>
-       <p>
-        Share the lease or landlord scope, available drawings, target occupancy, and photos of existing conditions.
-       </p>
-      </article>
-      <article class="property-service-card">
-       <h3>
-        Coordinate Building Operations
-       </h3>
-       <p>
-        Plan access, working hours, deliveries, noise-sensitive activities, and communication with neighboring tenants.
-       </p>
-      </article>
-      <article class="property-service-card">
-       <h3>
-        Confirm Scope Before Scheduling
-       </h3>
-       <p>
-        Identify required design, trade coordination, approvals, and inspections for the proposed work. Confirm responsibilities and completion criteria in the project scope.
-       </p>
-      </article>
-     </div>
-    </div>
-   </section>
-   <section class="property-services page-section">
-    <div class="container">
-     <h2>
-      Related Services
-     </h2>
-     <p class="property-services-intro">
-      Find the right starting point for the rest of your property.
-     </p>
-     <div class="property-service-grid">
-      <a class="property-service-card" href="/services/commercial-construction.html#building-restoration">
-       <h3>
-        Building Restoration &amp; Renovation
-       </h3>
-       <p>
-        Coordinate several repair areas in one renovation plan.
-       </p>
-       <svg aria-hidden="true" class="property-card-arrow" focusable="false" viewbox="0 0 600 378">
-        <g fill="currentColor" transform="translate(0,378) scale(0.05,-0.05)">
-         <path d="M5465 6827 l5 -716 280 -162 c154 -89 429 -247 610 -352 462 -268 1778 -1026 1970 -1136 l160 -91 -4240 -10 -4240 -10 -5 -615 -6 -615 4172 0 c2294 0 4167 -7 4161 -16 -5 -9 -112 -76 -236 -148 -680 -394 -1274 -737 -1656 -956 -236 -135 -502 -288 -590 -340 -88 -52 -212 -123 -275 -158 l-115 -65 0 -708 c0 -390 4 -709 8 -709 11 0 602 340 3252 1870 138 79 462 266 720 415 259 149 578 333 710 410 577 333 788 455 1240 715 264 152 505 292 537 311 l56 35 -106 63 c-109 66 -549 320 -1317 760 -236 136 -479 277 -540 313 -141 83 -1887 1091 -2060 1188 -71 40 -251 143 -400 230 -148 86 -436 253 -640 370 -203 117 -523 302 -710 410 -187 108 -403 232 -480 276 -77 43 -169 96 -205 118 l-66 40 6 -717z">
-         </path>
-        </g>
-       </svg>
-      </a>
-      <a class="property-service-card" href="/services.html">
-       <h3>
-        All Commercial Property Services
-       </h3>
-       <p>
-        Browse roofing, repairs, painting, waterproofing, and emergency services.
-       </p>
-       <svg aria-hidden="true" class="property-card-arrow" focusable="false" viewbox="0 0 600 378">
-        <g fill="currentColor" transform="translate(0,378) scale(0.05,-0.05)">
-         <path d="M5465 6827 l5 -716 280 -162 c154 -89 429 -247 610 -352 462 -268 1778 -1026 1970 -1136 l160 -91 -4240 -10 -4240 -10 -5 -615 -6 -615 4172 0 c2294 0 4167 -7 4161 -16 -5 -9 -112 -76 -236 -148 -680 -394 -1274 -737 -1656 -956 -236 -135 -502 -288 -590 -340 -88 -52 -212 -123 -275 -158 l-115 -65 0 -708 c0 -390 4 -709 8 -709 11 0 602 340 3252 1870 138 79 462 266 720 415 259 149 578 333 710 410 577 333 788 455 1240 715 264 152 505 292 537 311 l56 35 -106 63 c-109 66 -549 320 -1317 760 -236 136 -479 277 -540 313 -141 83 -1887 1091 -2060 1188 -71 40 -251 143 -400 230 -148 86 -436 253 -640 370 -203 117 -523 302 -710 410 -187 108 -403 232 -480 276 -77 43 -169 96 -205 118 l-66 40 6 -717z">
-         </path>
-        </g>
-       </svg>
-      </a>
-     </div>
-    </div>
-   </section>
+   <section class="repair-spread repair-split" id="repair-services"><div><h2>Services &amp; scope</h2><img src="/images/services/whitebox-tenant-turnover-2.webp" alt="" loading="lazy"></div><div class="repair-options"><details name="service-scope"><summary>Tenant-Space Repairs &amp; Improvements</summary><p>Review interior repair needs, layout changes, wall and ceiling finishes, and flooring preparation within the proposed scope.</p></details>
+<details name="service-scope"><summary>White Box Scope Planning</summary><p>Define the intended handoff condition with the owner or property manager. White box requirements vary, so agree on demolition, surfaces, finishes, and included systems in writing.</p></details>
+<details name="service-scope"><summary>Painting &amp; Finish Coordination</summary><p>Coordinate interior painting and finish preparation with the overall space improvement schedule.</p><p><a href="/services/commercial-painting.html">Explore painting &amp; finish coordination</a></p></details>
+<details name="service-scope"><summary>Review the Handoff Requirements</summary><p>Share the lease or landlord scope, available drawings, target occupancy, and photos of existing conditions.</p></details>
+<details name="service-scope"><summary>Coordinate Building Operations</summary><p>Plan access, working hours, deliveries, noise-sensitive activities, and communication with neighboring tenants.</p></details>
+<details name="service-scope"><summary>Confirm Scope Before Scheduling</summary><p>Identify required design, trade coordination, approvals, and inspections for the proposed work. Confirm responsibilities and completion criteria in the project scope.</p></details></div></section>
+
+   <section class="repair-spread related-service-tiles"><header><h2>Related Services</h2></header><div class="work-grid"><a class="work-card" href="/services/commercial-construction.html#building-restoration"><img src="/images/commercial_construction.webp" alt="" loading="lazy"><div><h3>Building Restoration &amp; Renovation</h3><p class="work-description">Coordinate several repair areas in one renovation plan.</p><span class="work-arrow" aria-hidden="true"><svg
+                  class="brand-arrow"
+                  viewBox="0 0 600 378"
+                  aria-hidden="true"
+                  focusable="false"
+                >
+                  <g transform="translate(0,378) scale(0.05,-0.05)" fill="currentColor">
+                    <path
+                      d="M5465 6827 l5 -716 280 -162 c154 -89 429 -247 610 -352 462 -268 1778 -1026 1970 -1136 l160 -91 -4240 -10 -4240 -10 -5 -615 -6 -615 4172 0 c2294 0 4167 -7 4161 -16 -5 -9 -112 -76 -236 -148 -680 -394 -1274 -737 -1656 -956 -236 -135 -502 -288 -590 -340 -88 -52 -212 -123 -275 -158 l-115 -65 0 -708 c0 -390 4 -709 8 -709 11 0 602 340 3252 1870 138 79 462 266 720 415 259 149 578 333 710 410 577 333 788 455 1240 715 264 152 505 292 537 311 l56 35 -106 63 c-109 66 -549 320 -1317 760 -236 136 -479 277 -540 313 -141 83 -1887 1091 -2060 1188 -71 40 -251 143 -400 230 -148 86 -436 253 -640 370 -203 117 -523 302 -710 410 -187 108 -403 232 -480 276 -77 43 -169 96 -205 118 l-66 40 6 -717z"
+                    />
+                  </g></svg></span></div></a>
+<a class="work-card" href="/services.html"><img src="/images/alltype-contractor%20(2).png" alt="" loading="lazy"><div><h3>All Commercial Property Services</h3><p class="work-description">Browse roofing, repairs, painting, waterproofing, and emergency services.</p><span class="work-arrow" aria-hidden="true"><svg
+                  class="brand-arrow"
+                  viewBox="0 0 600 378"
+                  aria-hidden="true"
+                  focusable="false"
+                >
+                  <g transform="translate(0,378) scale(0.05,-0.05)" fill="currentColor">
+                    <path
+                      d="M5465 6827 l5 -716 280 -162 c154 -89 429 -247 610 -352 462 -268 1778 -1026 1970 -1136 l160 -91 -4240 -10 -4240 -10 -5 -615 -6 -615 4172 0 c2294 0 4167 -7 4161 -16 -5 -9 -112 -76 -236 -148 -680 -394 -1274 -737 -1656 -956 -236 -135 -502 -288 -590 -340 -88 -52 -212 -123 -275 -158 l-115 -65 0 -708 c0 -390 4 -709 8 -709 11 0 602 340 3252 1870 138 79 462 266 720 415 259 149 578 333 710 410 577 333 788 455 1240 715 264 152 505 292 537 311 l56 35 -106 63 c-109 66 -549 320 -1317 760 -236 136 -479 277 -540 313 -141 83 -1887 1091 -2060 1188 -71 40 -251 143 -400 230 -148 86 -436 253 -640 370 -203 117 -523 302 -710 410 -187 108 -403 232 -480 276 -77 43 -169 96 -205 118 l-66 40 6 -717z"
+                    />
+                  </g></svg></span></div></a></div></section>
    <section class="property-services page-section" id="planning-your-service">
     <div class="container">
      <h2>
@@ -590,7 +432,7 @@
         <div class="wrap">
           <div>
             <p class="eyebrow">Put All-Type on your team</p>
-            <h2>What's next for<br />your property?</h2>
+            <h2>Discuss your<br />project with All-Type</h2>
           </div>
           <div class="cta-actions">
             <p>
@@ -618,86 +460,45 @@
   </main>
   <!-- BEGIN SHARED FOOTER -->
   <!-- END SHARED FOOTER -->
-  <footer class="unified-footer">
-   <div class="wrap footer-grid">
-    <div>
-     <a class="brand" href="/index.html">
-      <img alt="All-Type Roofing &amp; Construction" height="224" loading="lazy" src="/images/Alltype%20Logo%202.png" width="615"/>
-     </a>
-     <p>
-      Commercial roofing, construction,
-      <br/>
-      and property maintenance.
-     </p>
-    </div>
-    <div>
-     <h2>
-      Services
-     </h2>
-     <a href="/services/commercial-roofing.html">
-      Roofing
-     </a>
-     <a href="/services/commercial-construction.html">
-      Construction
-     </a>
-     <a href="/services/commercial-property-maintenance-repairs.html">
-      Property maintenance
-     </a>
-     <a href="/services/commercial-painting.html">
-      Painting
-     </a>
-     <a href="/services/commercial-waterproofing.html">
-      Waterproofing
-     </a>
-    </div>
-    <div>
-     <h2>
-      Company
-     </h2>
-     <a href="/about.html">
-      About All-Type
-     </a>
-     <a href="/projects.html">
-      Projects
-     </a>
-     <a href="/properties-we-serve.html">
-      Properties we serve
-     </a>
-     <a href="/locations.html">
-      Service areas
-     </a>
-     <a href="/contact.html">
-      Contact
-     </a>
-    </div>
-    <div>
-     <h2>
-      Houston office
-     </h2>
-     <p>
-      13625 Chrisman Rd
-      <br/>
-      Houston, TX 77039
-     </p>
-     <a href="tel:+12813976614">
-      (281) 397-6614
-     </a>
-     <p>
-      Serving Greater Houston
-      <br/>
-      and surrounding communities.
-     </p>
-    </div>
-   </div>
-   <div class="wrap footer-bottom">
-    <span>
-     © 2026 Alltype Construction Inc.
-    </span>
-    <span>
-     Roofing. Construction. Long-term care.
-    </span>
-   </div>
-  </footer>
+  <footer class="site-footer">
+      <div class="wrap footer-grid">
+        <div>
+          <a class="brand" href="/index.html"
+            ><img
+              src="/images/optimized/alltype-logo.webp"
+              alt="All-Type Roofing &amp; Construction"
+              width="214"
+              height="78"
+              loading="lazy"
+          /></a>
+          <p>Commercial roofing, construction,<br />and property maintenance.</p>
+        </div>
+        <div>
+          <h2>Services</h2>
+          <a href="/services/commercial-roofing.html">Roofing</a
+          ><a href="/services/commercial-construction.html">Construction</a
+          ><a href="/services/commercial-property-maintenance-repairs.html">Property maintenance</a
+          ><a href="/services/commercial-painting.html">Painting</a
+          ><a href="/services/commercial-waterproofing.html">Waterproofing</a>
+        </div>
+        <div>
+          <h2>Company</h2>
+          <a href="/about.html">About All-Type</a><a href="/projects.html">Projects</a
+          ><a href="/properties-we-serve.html">Explore property types</a
+          ><a href="/locations.html">Service areas</a><a href="/contact.html">Contact</a>
+        </div>
+        <div>
+          <h2>Houston office</h2>
+          <p>13625 Chrisman Rd<br />Houston, TX 77039</p>
+          <a href="tel:+12813976614">(281) 397-6614</a>
+          <p>Serving Greater Houston<br />and surrounding communities.</p>
+        </div>
+      </div>
+      <div class="wrap footer-bottom">
+        <span>© 2026 Alltype Construction Inc.</span
+        ><span>Roofing. Construction. Long-term care.</span>
+      </div>
+    </footer>
   <script defer="" src="/vendor/lenis.min.js">
   </script>
   <script defer="" src="/homepage.js?v=20261115-site-theme">

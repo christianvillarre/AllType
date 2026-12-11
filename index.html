@@ -120,20 +120,15 @@
 }
 </script>
 
-    <link
-      rel="preload"
-      as="image"
-      href="/images/services/roof-coating-2.webp"
-      fetchpriority="high"
-    />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@400;500;600;700&amp;display=swap"
+      href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@400;500;600&amp;family=Inter:wght@100..900&amp;display=swap"
       rel="stylesheet"
     />
     <link rel="stylesheet" href="/vendor/lenis.css" />
     <link rel="stylesheet" href="/homepage.css?v=20261115-consistent-type" />
+    <link rel="stylesheet" href="/index-layout.css?v=20261210-site-footer" />
     <!-- Matomo -->
     <script>
   var _paq = window._paq = window._paq || [];
@@ -157,18 +152,9 @@
     })(window, document, "clarity", "script", "ypl49gsy1v");
 </script>
   </head>
-  <body>
+  <body class="home-page">
     <a class="skip-link" href="#main-content">Skip to content</a>
-    <div class="utility">
-      <div class="wrap">
-        <span>Commercial roofing &amp; construction · Greater Houston</span
-        ><a href="tel:+12813976614"
-          ><span class="status-dot" aria-hidden="true"></span>24/7 emergency service
-          <b>(281) 397-6614</b></a
-        >
-      </div>
-    </div>
-    <header class="site-header">
+    <header class="site-header" id="home-navigation">
       <div class="wrap header-inner">
         <a class="brand" href="/index.html" aria-label="All-Type home"
           ><img
@@ -234,338 +220,90 @@
             </div>
           </details>
           <a href="/projects.html">Projects</a><a href="/about.html">About</a
-          ><a class="button small nav-call" href="tel:+12813976614" aria-label="Call All-Type at (281) 397-6614">
-            <svg class="nav-phone-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false">
-              <path d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.01-.24 11.47 11.47 0 003.59.57 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1 11.47 11.47 0 00.57 3.59 1 1 0 01-.25 1.01l-2.2 2.19z" />
-            </svg>
-            CALL
-          </a>
+          ><a class="button small nav-contact" href="/contact.html"><span class="nav-quote-label">Get a Free Quote</span><span class="nav-mobile-contact-label">Contact</span></a>
         </nav>
       </div>
     </header>
     <main id="main-content">
-      <section class="hero" aria-labelledby="hero-title">
+      <section class="hero homepage-hero" aria-labelledby="hero-title">
         <img
           class="hero-backdrop"
-          src="/images/services/roof-coating-2.webp"
-          alt="Commercial roof with a completed protective white coating"
-          width="2048"
-          height="1536"
+          src="/images/optimized/roofer-silhouette-wide.webp"
+          srcset="/images/optimized/roofer-silhouette-small.webp 960w, /images/optimized/roofer-silhouette-wide.webp 1938w"
+          sizes="100vw"
+          alt="Silhouette of a roofer holding a ladder against a blue sky"
+          width="1938"
+          height="812"
           fetchpriority="high"
         />
-        <video
-          class="hero-video"
-          autoplay
-          muted
-          loop
-          playsinline
-          webkit-playsinline
-          preload="auto"
-          poster="/images/services/roof-coating-2.webp"
-          aria-hidden="true"
-          tabindex="-1"
-        >
-          <source
-            src="https://pub-8ad7c216262d47949e23e21b73c678fc.r2.dev/hero-video-alltype.mp4"
-            type="video/mp4"
-          />
+        <video class="hero-video" aria-hidden="true" autoplay muted loop playsinline preload="auto">
+          <source src="https://pub-8ad7c216262d47949e23e21b73c678fc.r2.dev/hero-video-alltype.mp4" type="video/mp4" />
         </video>
         <div class="wrap hero-content">
-          <p class="eyebrow">All-Type Roofing &amp; Construction</p>
-          <h1 id="hero-title">Houston Commercial<br />Roofing &amp; Construction</h1>
-          <p class="hero-tagline">Built for the tough jobs.</p>
-          <div class="hero-bottom">
-            <p>
-              Roof repairs, replacements, renovations, and property maintenance for Houston
-              businesses. We work with owners and property managers to protect their buildings and
-              keep operations moving.
-            </p>
-            <a class="button" href="/contact.html"
-              >Tell us what you need
-              <span aria-hidden="true"
-                ><svg
-                  class="brand-arrow"
-                  viewBox="0 0 600 378"
-                  aria-hidden="true"
-                  focusable="false"
-                >
-                  <g transform="translate(0,378) scale(0.05,-0.05)" fill="currentColor">
-                    <path
-                      d="M5465 6827 l5 -716 280 -162 c154 -89 429 -247 610 -352 462 -268 1778 -1026 1970 -1136 l160 -91 -4240 -10 -4240 -10 -5 -615 -6 -615 4172 0 c2294 0 4167 -7 4161 -16 -5 -9 -112 -76 -236 -148 -680 -394 -1274 -737 -1656 -956 -236 -135 -502 -288 -590 -340 -88 -52 -212 -123 -275 -158 l-115 -65 0 -708 c0 -390 4 -709 8 -709 11 0 602 340 3252 1870 138 79 462 266 720 415 259 149 578 333 710 410 577 333 788 455 1240 715 264 152 505 292 537 311 l56 35 -106 63 c-109 66 -549 320 -1317 760 -236 136 -479 277 -540 313 -141 83 -1887 1091 -2060 1188 -71 40 -251 143 -400 230 -148 86 -436 253 -640 370 -203 117 -523 302 -710 410 -187 108 -403 232 -480 276 -77 43 -169 96 -205 118 l-66 40 6 -717z"
-                    />
-                  </g></svg></span
-            ></a>
-          </div>
-        </div>
-        <div class="hero-index" aria-hidden="true">ROOFING / CONSTRUCTION / PROPERTY CARE</div>
-      </section>
-      <section class="service-dock wrap" aria-label="Explore our services">
-        <a href="#roofing"
-          ><div>
-            <h2>Roofing</h2>
-            <p class="dock-services">
-              Roof repairs &amp; leak detection, roof replacement, coatings &amp; restoration, and
-              maintenance &amp; inspections.
-            </p>
-          </div>
-          <span class="dock-arrow" aria-hidden="true"
-            ><svg class="brand-arrow" viewBox="0 0 600 378" aria-hidden="true" focusable="false">
-              <g transform="translate(0,378) scale(0.05,-0.05)" fill="currentColor">
-                <path
-                  d="M5465 6827 l5 -716 280 -162 c154 -89 429 -247 610 -352 462 -268 1778 -1026 1970 -1136 l160 -91 -4240 -10 -4240 -10 -5 -615 -6 -615 4172 0 c2294 0 4167 -7 4161 -16 -5 -9 -112 -76 -236 -148 -680 -394 -1274 -737 -1656 -956 -236 -135 -502 -288 -590 -340 -88 -52 -212 -123 -275 -158 l-115 -65 0 -708 c0 -390 4 -709 8 -709 11 0 602 340 3252 1870 138 79 462 266 720 415 259 149 578 333 710 410 577 333 788 455 1240 715 264 152 505 292 537 311 l56 35 -106 63 c-109 66 -549 320 -1317 760 -236 136 -479 277 -540 313 -141 83 -1887 1091 -2060 1188 -71 40 -251 143 -400 230 -148 86 -436 253 -640 370 -203 117 -523 302 -710 410 -187 108 -403 232 -480 276 -77 43 -169 96 -205 118 l-66 40 6 -717z"
-                />
-              </g></svg></span></a
-        ><a href="#construction"
-          ><div>
-            <h2>Construction</h2>
-            <p class="dock-services">
-              Property repairs &amp; maintenance, tenant improvements, commercial painting, and
-              waterproofing.
-            </p>
-          </div>
-          <span class="dock-arrow" aria-hidden="true"
-            ><svg class="brand-arrow" viewBox="0 0 600 378" aria-hidden="true" focusable="false">
-              <g transform="translate(0,378) scale(0.05,-0.05)" fill="currentColor">
-                <path
-                  d="M5465 6827 l5 -716 280 -162 c154 -89 429 -247 610 -352 462 -268 1778 -1026 1970 -1136 l160 -91 -4240 -10 -4240 -10 -5 -615 -6 -615 4172 0 c2294 0 4167 -7 4161 -16 -5 -9 -112 -76 -236 -148 -680 -394 -1274 -737 -1656 -956 -236 -135 -502 -288 -590 -340 -88 -52 -212 -123 -275 -158 l-115 -65 0 -708 c0 -390 4 -709 8 -709 11 0 602 340 3252 1870 138 79 462 266 720 415 259 149 578 333 710 410 577 333 788 455 1240 715 264 152 505 292 537 311 l56 35 -106 63 c-109 66 -549 320 -1317 760 -236 136 -479 277 -540 313 -141 83 -1887 1091 -2060 1188 -71 40 -251 143 -400 230 -148 86 -436 253 -640 370 -203 117 -523 302 -710 410 -187 108 -403 232 -480 276 -77 43 -169 96 -205 118 l-66 40 6 -717z"
-                />
-              </g></svg></span></a
-        ><a class="dock-emergency" href="tel:+12813976614"
-          >
-          <div>
-            <h2>Need help now?</h2>
-            <p class="emergency-label">Emergency service</p>
-            <p class="emergency-phone">(281) 397-6614</p>
-          </div>
-          <span class="dock-arrow" aria-hidden="true"
-            ><svg class="brand-arrow" viewBox="0 0 600 378" aria-hidden="true" focusable="false">
-              <g transform="translate(0,378) scale(0.05,-0.05)" fill="currentColor">
-                <path
-                  d="M5465 6827 l5 -716 280 -162 c154 -89 429 -247 610 -352 462 -268 1778 -1026 1970 -1136 l160 -91 -4240 -10 -4240 -10 -5 -615 -6 -615 4172 0 c2294 0 4167 -7 4161 -16 -5 -9 -112 -76 -236 -148 -680 -394 -1274 -737 -1656 -956 -236 -135 -502 -288 -590 -340 -88 -52 -212 -123 -275 -158 l-115 -65 0 -708 c0 -390 4 -709 8 -709 11 0 602 340 3252 1870 138 79 462 266 720 415 259 149 578 333 710 410 577 333 788 455 1240 715 264 152 505 292 537 311 l56 35 -106 63 c-109 66 -549 320 -1317 760 -236 136 -479 277 -540 313 -141 83 -1887 1091 -2060 1188 -71 40 -251 143 -400 230 -148 86 -436 253 -640 370 -203 117 -523 302 -710 410 -187 108 -403 232 -480 276 -77 43 -169 96 -205 118 l-66 40 6 -717z"
-                />
-              </g></svg></span
-        ></a>
-      </section>
-      <section class="intro wrap section">
-        <!--<p class="eyebrow">A complete view of your property</p>-->
-        <div class="intro-grid">
-          <h2>All-Type: Where a Handshake Still Means Something.</h2>
-          <div>
-            <p>
-              For over three decades, All-Type has provided roofing and construction services across Houston.
-            </p>
-            <p>
-              As a family-owned business led by a father and son, we believe good business starts with a phone call, an honest conversation, and a handshake.
-              Those principles guide every project: do what you say, stand behind your work, and treat people right.
-            </p>
-            <a class="text-link" href="/about.html"
-              >Meet All-Type
-              <span aria-hidden="true"
-                ><svg
-                  class="brand-arrow"
-                  viewBox="0 0 600 378"
-                  aria-hidden="true"
-                  focusable="false"
-                >
-                  <g transform="translate(0,378) scale(0.05,-0.05)" fill="currentColor">
-                    <path
-                      d="M5465 6827 l5 -716 280 -162 c154 -89 429 -247 610 -352 462 -268 1778 -1026 1970 -1136 l160 -91 -4240 -10 -4240 -10 -5 -615 -6 -615 4172 0 c2294 0 4167 -7 4161 -16 -5 -9 -112 -76 -236 -148 -680 -394 -1274 -737 -1656 -956 -236 -135 -502 -288 -590 -340 -88 -52 -212 -123 -275 -158 l-115 -65 0 -708 c0 -390 4 -709 8 -709 11 0 602 340 3252 1870 138 79 462 266 720 415 259 149 578 333 710 410 577 333 788 455 1240 715 264 152 505 292 537 311 l56 35 -106 63 c-109 66 -549 320 -1317 760 -236 136 -479 277 -540 313 -141 83 -1887 1091 -2060 1188 -71 40 -251 143 -400 230 -148 86 -436 253 -640 370 -203 117 -523 302 -710 410 -187 108 -403 232 -480 276 -77 43 -169 96 -205 118 l-66 40 6 -717z"
-                    />
-                  </g></svg></span
-            ></a>
-          </div>
-        </div>
-        <div class="proof-row">
-          <div>
-            <strong>1M+</strong><span>Commercial insurance.</span>
-          </div>
-          <div>
-            <strong>24/7</strong><span>Emergency response</span>
-          </div>
-          <div>
-            <strong>30+</strong
-            ><span>Years in Roofing & Construction</span>
-          </div>
+          <h1 id="hero-title">Houston Commercial Roofing &amp; Construction</h1>
+          <p class="hero-description">
+            Roof repairs, replacements, and property improvements for Greater Houston businesses.
+          </p>
+          <a class="hero-estimate-link" href="/contact.html">Request an estimate</a>
         </div>
       </section>
-      <section class="expertise" id="services">
-        <article class="expertise-row" id="roofing">
- <div class="expertise-photo">
-  <img alt="Repaired stucco and EIFS finish on a commercial building exterior" height="1153" loading="lazy" src="/images/services/stucco-patch-paint-2.webp" width="2048"/>
-  <span class="photo-tag">
-   Commercial exterior repairs
-  </span>
- </div>
- <div class="expertise-copy">
-  <p class="eyebrow">
-   Exterior repairs &amp; construction
-  </p>
-  <h2>
-   Affordable repairs for business owners.
-  </h2>
-  <p>
-   Repair cracked stucco, damaged EIFS, concrete, and masonry with a team that understands commercial properties. We address worn surfaces and exterior damage with a practical scope built around your building’s needs.
-  </p>
-  <div class="service-links">
-   <a href="/services/commercial-property-maintenance-repairs/stucco-eifs-repair.html">
-    Stucco &amp; EIFS repair
-    <span aria-hidden="true">
-     <svg aria-hidden="true" class="brand-arrow" focusable="false" viewbox="0 0 600 378">
-      <g fill="currentColor" transform="translate(0,378) scale(0.05,-0.05)">
-       <path d="M5465 6827 l5 -716 280 -162 c154 -89 429 -247 610 -352 462 -268 1778 -1026 1970 -1136 l160 -91 -4240 -10 -4240 -10 -5 -615 -6 -615 4172 0 c2294 0 4167 -7 4161 -16 -5 -9 -112 -76 -236 -148 -680 -394 -1274 -737 -1656 -956 -236 -135 -502 -288 -590 -340 -88 -52 -212 -123 -275 -158 l-115 -65 0 -708 c0 -390 4 -709 8 -709 11 0 602 340 3252 1870 138 79 462 266 720 415 259 149 578 333 710 410 577 333 788 455 1240 715 264 152 505 292 537 311 l56 35 -106 63 c-109 66 -549 320 -1317 760 -236 136 -479 277 -540 313 -141 83 -1887 1091 -2060 1188 -71 40 -251 143 -400 230 -148 86 -436 253 -640 370 -203 117 -523 302 -710 410 -187 108 -403 232 -480 276 -77 43 -169 96 -205 118 l-66 40 6 -717z">
-       </path>
-      </g>
-     </svg>
-    </span>
-   </a>
-   <a href="/services/commercial-property-maintenance-repairs/concrete-masonry-repair.html">
-    Concrete &amp; masonry repair
-    <span aria-hidden="true">
-     <svg aria-hidden="true" class="brand-arrow" focusable="false" viewbox="0 0 600 378">
-      <g fill="currentColor" transform="translate(0,378) scale(0.05,-0.05)">
-       <path d="M5465 6827 l5 -716 280 -162 c154 -89 429 -247 610 -352 462 -268 1778 -1026 1970 -1136 l160 -91 -4240 -10 -4240 -10 -5 -615 -6 -615 4172 0 c2294 0 4167 -7 4161 -16 -5 -9 -112 -76 -236 -148 -680 -394 -1274 -737 -1656 -956 -236 -135 -502 -288 -590 -340 -88 -52 -212 -123 -275 -158 l-115 -65 0 -708 c0 -390 4 -709 8 -709 11 0 602 340 3252 1870 138 79 462 266 720 415 259 149 578 333 710 410 577 333 788 455 1240 715 264 152 505 292 537 311 l56 35 -106 63 c-109 66 -549 320 -1317 760 -236 136 -479 277 -540 313 -141 83 -1887 1091 -2060 1188 -71 40 -251 143 -400 230 -148 86 -436 253 -640 370 -203 117 -523 302 -710 410 -187 108 -403 232 -480 276 -77 43 -169 96 -205 118 l-66 40 6 -717z">
-       </path>
-      </g>
-     </svg>
-    </span>
-   </a>
-   <a href="/services/commercial-property-maintenance-repairs.html">
-    Exterior building repairs
-    <span aria-hidden="true">
-     <svg aria-hidden="true" class="brand-arrow" focusable="false" viewbox="0 0 600 378">
-      <g fill="currentColor" transform="translate(0,378) scale(0.05,-0.05)">
-       <path d="M5465 6827 l5 -716 280 -162 c154 -89 429 -247 610 -352 462 -268 1778 -1026 1970 -1136 l160 -91 -4240 -10 -4240 -10 -5 -615 -6 -615 4172 0 c2294 0 4167 -7 4161 -16 -5 -9 -112 -76 -236 -148 -680 -394 -1274 -737 -1656 -956 -236 -135 -502 -288 -590 -340 -88 -52 -212 -123 -275 -158 l-115 -65 0 -708 c0 -390 4 -709 8 -709 11 0 602 340 3252 1870 138 79 462 266 720 415 259 149 578 333 710 410 577 333 788 455 1240 715 264 152 505 292 537 311 l56 35 -106 63 c-109 66 -549 320 -1317 760 -236 136 -479 277 -540 313 -141 83 -1887 1091 -2060 1188 -71 40 -251 143 -400 230 -148 86 -436 253 -640 370 -203 117 -523 302 -710 410 -187 108 -403 232 -480 276 -77 43 -169 96 -205 118 l-66 40 6 -717z">
-       </path>
-      </g>
-     </svg>
-    </span>
-   </a>
-   <a href="/services/commercial-property-maintenance-repairs.html#site-fixtures">
-    Handrails, bollards &amp; site fixtures
-    <span aria-hidden="true">
-     <svg aria-hidden="true" class="brand-arrow" focusable="false" viewbox="0 0 600 378">
-      <g fill="currentColor" transform="translate(0,378) scale(0.05,-0.05)">
-       <path d="M5465 6827 l5 -716 280 -162 c154 -89 429 -247 610 -352 462 -268 1778 -1026 1970 -1136 l160 -91 -4240 -10 -4240 -10 -5 -615 -6 -615 4172 0 c2294 0 4167 -7 4161 -16 -5 -9 -112 -76 -236 -148 -680 -394 -1274 -737 -1656 -956 -236 -135 -502 -288 -590 -340 -88 -52 -212 -123 -275 -158 l-115 -65 0 -708 c0 -390 4 -709 8 -709 11 0 602 340 3252 1870 138 79 462 266 720 415 259 149 578 333 710 410 577 333 788 455 1240 715 264 152 505 292 537 311 l56 35 -106 63 c-109 66 -549 320 -1317 760 -236 136 -479 277 -540 313 -141 83 -1887 1091 -2060 1188 -71 40 -251 143 -400 230 -148 86 -436 253 -640 370 -203 117 -523 302 -710 410 -187 108 -403 232 -480 276 -77 43 -169 96 -205 118 l-66 40 6 -717z">
-       </path>
-      </g>
-     </svg>
-    </span>
-   </a>
-  </div>
-  <a class="button outline" href="/services/commercial-property-maintenance-repairs.html">
-   Explore property repairs
-   <span aria-hidden="true">
-    <svg aria-hidden="true" class="brand-arrow" focusable="false" viewbox="0 0 600 378">
-     <g fill="currentColor" transform="translate(0,378) scale(0.05,-0.05)">
-      <path d="M5465 6827 l5 -716 280 -162 c154 -89 429 -247 610 -352 462 -268 1778 -1026 1970 -1136 l160 -91 -4240 -10 -4240 -10 -5 -615 -6 -615 4172 0 c2294 0 4167 -7 4161 -16 -5 -9 -112 -76 -236 -148 -680 -394 -1274 -737 -1656 -956 -236 -135 -502 -288 -590 -340 -88 -52 -212 -123 -275 -158 l-115 -65 0 -708 c0 -390 4 -709 8 -709 11 0 602 340 3252 1870 138 79 462 266 720 415 259 149 578 333 710 410 577 333 788 455 1240 715 264 152 505 292 537 311 l56 35 -106 63 c-109 66 -549 320 -1317 760 -236 136 -479 277 -540 313 -141 83 -1887 1091 -2060 1188 -71 40 -251 143 -400 230 -148 86 -436 253 -640 370 -203 117 -523 302 -710 410 -187 108 -403 232 -480 276 -77 43 -169 96 -205 118 l-66 40 6 -717z">
-      </path>
-     </g>
-    </svg>
-   </span>
-  </a>
- </div>
-</article>
-
-        <article class="expertise-row reverse" id="construction">
-          <div class="expertise-photo">
-            <img
-              src="/images/services/fascia-painting-2.webp"
-              alt="Freshly painted commercial building exterior with columns and landscaped grounds"
-              width="2048"
-              height="1153"
-              loading="lazy"
-            /><span class="photo-tag">Property care</span>
+      <section class="service-carousel" aria-label="Services" aria-roledescription="carousel">
+        <div class="service-carousel-heading">
+          <h2 aria-live="polite" aria-atomic="true">Inspections</h2>
+          <div class="service-carousel-controls" hidden>
+            <button type="button" data-step="-1" aria-label="Previous service"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M19 12H5m7-7-7 7 7 7" /></svg></button>
+            <button type="button" data-step="1" aria-label="Next service"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14m-7-7 7 7-7 7" /></svg></button>
           </div>
-          <div class="expertise-copy">
-            <p class="eyebrow">Maintenance &amp; property care</p>
-            <h2>What's next for your property?</h2>
-            <p>
-              Make your property work better for the people inside it. Coordinate renovations,
-              everyday repairs, and exterior improvements with one commercial services team.
-            </p>
-            <div class="service-links">
-              <a href="/services/commercial-property-maintenance-repairs.html"
-                >Property repairs &amp; maintenance
-                <span aria-hidden="true"
-                  ><svg
-                    class="brand-arrow"
-                    viewBox="0 0 600 378"
-                    aria-hidden="true"
-                    focusable="false"
-                  >
-                    <g transform="translate(0,378) scale(0.05,-0.05)" fill="currentColor">
-                      <path
-                        d="M5465 6827 l5 -716 280 -162 c154 -89 429 -247 610 -352 462 -268 1778 -1026 1970 -1136 l160 -91 -4240 -10 -4240 -10 -5 -615 -6 -615 4172 0 c2294 0 4167 -7 4161 -16 -5 -9 -112 -76 -236 -148 -680 -394 -1274 -737 -1656 -956 -236 -135 -502 -288 -590 -340 -88 -52 -212 -123 -275 -158 l-115 -65 0 -708 c0 -390 4 -709 8 -709 11 0 602 340 3252 1870 138 79 462 266 720 415 259 149 578 333 710 410 577 333 788 455 1240 715 264 152 505 292 537 311 l56 35 -106 63 c-109 66 -549 320 -1317 760 -236 136 -479 277 -540 313 -141 83 -1887 1091 -2060 1188 -71 40 -251 143 -400 230 -148 86 -436 253 -640 370 -203 117 -523 302 -710 410 -187 108 -403 232 -480 276 -77 43 -169 96 -205 118 l-66 40 6 -717z"
-                      />
-                    </g></svg></span></a
-              ><a href="/services/commercial-construction/tenant-improvements.html"
-                >Tenant improvements &amp; white box
-                <span aria-hidden="true"
-                  ><svg
-                    class="brand-arrow"
-                    viewBox="0 0 600 378"
-                    aria-hidden="true"
-                    focusable="false"
-                  >
-                    <g transform="translate(0,378) scale(0.05,-0.05)" fill="currentColor">
-                      <path
-                        d="M5465 6827 l5 -716 280 -162 c154 -89 429 -247 610 -352 462 -268 1778 -1026 1970 -1136 l160 -91 -4240 -10 -4240 -10 -5 -615 -6 -615 4172 0 c2294 0 4167 -7 4161 -16 -5 -9 -112 -76 -236 -148 -680 -394 -1274 -737 -1656 -956 -236 -135 -502 -288 -590 -340 -88 -52 -212 -123 -275 -158 l-115 -65 0 -708 c0 -390 4 -709 8 -709 11 0 602 340 3252 1870 138 79 462 266 720 415 259 149 578 333 710 410 577 333 788 455 1240 715 264 152 505 292 537 311 l56 35 -106 63 c-109 66 -549 320 -1317 760 -236 136 -479 277 -540 313 -141 83 -1887 1091 -2060 1188 -71 40 -251 143 -400 230 -148 86 -436 253 -640 370 -203 117 -523 302 -710 410 -187 108 -403 232 -480 276 -77 43 -169 96 -205 118 l-66 40 6 -717z"
-                      />
-                    </g></svg></span></a
-              ><a href="/services/commercial-painting.html"
-                >Commercial painting
-                <span aria-hidden="true"
-                  ><svg
-                    class="brand-arrow"
-                    viewBox="0 0 600 378"
-                    aria-hidden="true"
-                    focusable="false"
-                  >
-                    <g transform="translate(0,378) scale(0.05,-0.05)" fill="currentColor">
-                      <path
-                        d="M5465 6827 l5 -716 280 -162 c154 -89 429 -247 610 -352 462 -268 1778 -1026 1970 -1136 l160 -91 -4240 -10 -4240 -10 -5 -615 -6 -615 4172 0 c2294 0 4167 -7 4161 -16 -5 -9 -112 -76 -236 -148 -680 -394 -1274 -737 -1656 -956 -236 -135 -502 -288 -590 -340 -88 -52 -212 -123 -275 -158 l-115 -65 0 -708 c0 -390 4 -709 8 -709 11 0 602 340 3252 1870 138 79 462 266 720 415 259 149 578 333 710 410 577 333 788 455 1240 715 264 152 505 292 537 311 l56 35 -106 63 c-109 66 -549 320 -1317 760 -236 136 -479 277 -540 313 -141 83 -1887 1091 -2060 1188 -71 40 -251 143 -400 230 -148 86 -436 253 -640 370 -203 117 -523 302 -710 410 -187 108 -403 232 -480 276 -77 43 -169 96 -205 118 l-66 40 6 -717z"
-                      />
-                    </g></svg></span></a
-              ><a href="/services/commercial-waterproofing.html"
-                >Waterproofing
-                <span aria-hidden="true"
-                  ><svg
-                    class="brand-arrow"
-                    viewBox="0 0 600 378"
-                    aria-hidden="true"
-                    focusable="false"
-                  >
-                    <g transform="translate(0,378) scale(0.05,-0.05)" fill="currentColor">
-                      <path
-                        d="M5465 6827 l5 -716 280 -162 c154 -89 429 -247 610 -352 462 -268 1778 -1026 1970 -1136 l160 -91 -4240 -10 -4240 -10 -5 -615 -6 -615 4172 0 c2294 0 4167 -7 4161 -16 -5 -9 -112 -76 -236 -148 -680 -394 -1274 -737 -1656 -956 -236 -135 -502 -288 -590 -340 -88 -52 -212 -123 -275 -158 l-115 -65 0 -708 c0 -390 4 -709 8 -709 11 0 602 340 3252 1870 138 79 462 266 720 415 259 149 578 333 710 410 577 333 788 455 1240 715 264 152 505 292 537 311 l56 35 -106 63 c-109 66 -549 320 -1317 760 -236 136 -479 277 -540 313 -141 83 -1887 1091 -2060 1188 -71 40 -251 143 -400 230 -148 86 -436 253 -640 370 -203 117 -523 302 -710 410 -187 108 -403 232 -480 276 -77 43 -169 96 -205 118 l-66 40 6 -717z"
-                      />
-                    </g></svg></span
-              ></a>
+        </div>
+        <div class="service-carousel-track">
+          <figure class="service-carousel-card" data-title="Inspections">
+            <div class="service-carousel-photo">
+              <img src="/images/alltype-contractor.png" alt="" />
+              <span class="service-carousel-label" aria-hidden="true">Inspections</span>
             </div>
-            <a class="button outline" href="/services/commercial-construction.html"
-              >Explore construction
-              <span aria-hidden="true"
-                ><svg
-                  class="brand-arrow"
-                  viewBox="0 0 600 378"
-                  aria-hidden="true"
-                  focusable="false"
-                >
-                  <g transform="translate(0,378) scale(0.05,-0.05)" fill="currentColor">
-                    <path
-                      d="M5465 6827 l5 -716 280 -162 c154 -89 429 -247 610 -352 462 -268 1778 -1026 1970 -1136 l160 -91 -4240 -10 -4240 -10 -5 -615 -6 -615 4172 0 c2294 0 4167 -7 4161 -16 -5 -9 -112 -76 -236 -148 -680 -394 -1274 -737 -1656 -956 -236 -135 -502 -288 -590 -340 -88 -52 -212 -123 -275 -158 l-115 -65 0 -708 c0 -390 4 -709 8 -709 11 0 602 340 3252 1870 138 79 462 266 720 415 259 149 578 333 710 410 577 333 788 455 1240 715 264 152 505 292 537 311 l56 35 -106 63 c-109 66 -549 320 -1317 760 -236 136 -479 277 -540 313 -141 83 -1887 1091 -2060 1188 -71 40 -251 143 -400 230 -148 86 -436 253 -640 370 -203 117 -523 302 -710 410 -187 108 -403 232 -480 276 -77 43 -169 96 -205 118 l-66 40 6 -717z"
-                    />
-                  </g></svg></span
-            ></a>
-          </div>
-        </article>
+            <figcaption>
+              <a href="/services/commercial-roofing/roof-maintenance-inspections.html">Explore Inspections</a>
+              <p>Commercial roof inspections to identify damage and prioritize repairs.</p>
+            </figcaption>
+          </figure>
+          <figure class="service-carousel-card" data-title="Construction">
+            <div class="service-carousel-photo">
+              <img src="/images/construction1.png" alt="" />
+              <span class="service-carousel-label" aria-hidden="true">Construction</span>
+            </div>
+            <figcaption>
+              <a href="/services/commercial-construction.html">Explore Construction</a>
+              <p>Repairs and improvements for commercial properties.</p>
+            </figcaption>
+          </figure>
+          <figure class="service-carousel-card" data-title="Roofing">
+            <div class="service-carousel-photo">
+              <img src="/images/alltype-contractor%20(2).png" alt="" />
+              <span class="service-carousel-label" aria-hidden="true">Roofing</span>
+            </div>
+            <figcaption>
+              <a href="#roofing">Explore Roofing</a>
+              <p>Commercial roof repairs, replacements, and maintenance.</p>
+            </figcaption>
+          </figure>
+        </div>
       </section>
-      <section class="work-section section">
+      <section class="roof-restoration" aria-labelledby="roof-restoration-title">
+        <div class="roof-restoration-stage">
+          <h2 id="roof-restoration-title">Coating, Repair & Replacement</h2>
+          <canvas role="img" aria-label="Aerial architectural rendering of a brick retail storefront with a weathered gray roof that changes to a new white TPO membrane as you scroll."></canvas>
+          <div class="roof-restoration-material" data-finish="before">
+            <span class="roof-state" data-state="before" aria-current="step"><b>Before</b> Weathered roof</span>
+            <span class="roof-state" data-state="after"><b>After</b> White TPO</span>
+          </div>
+        </div>
+      </section>
+      <section class="work-section section" id="roofing">
         <div class="wrap">
           <div class="section-heading">
             <div>
               <!--<p class="eyebrow">Commercial roofing services</p>-->
-              <h2>Commercial roofing services for<br /> Houston building owners.</h2>
+              <h2>Commercial roofing services</h2>
             </div>
             <a class="text-link" href="/services/commercial-roofing.html">
               Explore roofing
@@ -584,7 +322,6 @@
           </div>
           <div class="work-grid">
             <a class="work-card" href="/services/commercial-roofing/roof-repair-leak-detection.html">
-              <span class="work-number">01</span>
               <img
                 src="/images/services/roof-repair-2.webp"
                 alt="Sealed repair patch on a commercial roof membrane"
@@ -608,7 +345,6 @@
               </div>
             </a>
             <a class="work-card" href="/services/commercial-roofing/emergency-roof-repair.html">
-              <span class="work-number">02</span>
               <img
                 src="/images/services/commercial-metal-roof-patch-detail.webp"
                 alt="Roofing crew securing a tarp on a commercial roof"
@@ -632,7 +368,6 @@
               </div>
             </a>
             <a class="work-card" href="/services/commercial-roofing/roof-restoration.html">
-              <span class="work-number">03</span>
               <img
                 src="/images/services/roof-coating-2.webp"
                 alt="Completed protective white coating on a commercial roof"
@@ -656,7 +391,6 @@
               </div>
             </a>
             <a class="work-card" href="/services/commercial-roofing/roof-maintenance-inspections.html">
-              <span class="work-number">04</span>
               <img
                 src="/images/services/ac-curb-installation-1.webp"
                 alt="Commercial roof surface after cleaning and maintenance"
@@ -680,7 +414,6 @@
               </div>
             </a>
             <a class="work-card" href="/services/commercial-roofing/roof-maintenance-inspections.html">
-              <span class="work-number">05</span>
               <img
                 src="/images/optimized/20260729_134146.webp"
                 alt="Overview of a commercial roof and surrounding industrial equipment"
@@ -704,10 +437,9 @@
               </div>
             </a>
             <a class="work-card" href="/services/commercial-roofing/roof-replacement.html">
-              <span class="work-number">06</span>
               <img
-                src="/images/roof-systems/tpo.webp"
-                alt="TPO commercial roofing system"
+                src="/images/services/commercial-roof-replacement-crew.png"
+                alt="All-Type crew working on a commercial flat roof"
                 loading="lazy"
                 decoding="async"
               />
@@ -730,106 +462,63 @@
           </div>
         </div>
       </section>
-      <section class="property-section section wrap">
-        <div>
-          <p class="eyebrow">Commercial is our focus</p>
-          <h2>Your building has<br />its own demands.<br /><span>We understand that.</span></h2>
-          <a class="text-link" href="/properties-we-serve.html"
-            >Properties we serve
-            <span aria-hidden="true"
-              ><svg class="brand-arrow" viewBox="0 0 600 378" aria-hidden="true" focusable="false">
-                <g transform="translate(0,378) scale(0.05,-0.05)" fill="currentColor">
-                  <path
-                    d="M5465 6827 l5 -716 280 -162 c154 -89 429 -247 610 -352 462 -268 1778 -1026 1970 -1136 l160 -91 -4240 -10 -4240 -10 -5 -615 -6 -615 4172 0 c2294 0 4167 -7 4161 -16 -5 -9 -112 -76 -236 -148 -680 -394 -1274 -737 -1656 -956 -236 -135 -502 -288 -590 -340 -88 -52 -212 -123 -275 -158 l-115 -65 0 -708 c0 -390 4 -709 8 -709 11 0 602 340 3252 1870 138 79 462 266 720 415 259 149 578 333 710 410 577 333 788 455 1240 715 264 152 505 292 537 311 l56 35 -106 63 c-109 66 -549 320 -1317 760 -236 136 -479 277 -540 313 -141 83 -1887 1091 -2060 1188 -71 40 -251 143 -400 230 -148 86 -436 253 -640 370 -203 117 -523 302 -710 410 -187 108 -403 232 -480 276 -77 43 -169 96 -205 118 l-66 40 6 -717z"
-                  />
-                </g></svg></span
-          ></a>
+      <section class="experience-section" aria-label="Our experience">
+        <dl class="experience-stats">
+          <div><dt>Years of experience</dt><dd>30+</dd></div>
+          <div><dt>Customers</dt><dd>10,000+</dd></div>
+          <div><dt>Projects</dt><dd>10,000+</dd></div>
+        </dl>
+      </section>
+      <section class="home-about wrap section" aria-labelledby="home-about-title">
+        <div class="home-about-text-column">
+          <div class="home-about-copy">
+            <h2 id="home-about-title">About All-Type</h2>
+            <p>All-Type Roofing &amp; Construction is a family-owned company serving Greater Houston for more than 30 years. From roof repairs and replacements to renovations and ongoing property maintenance, we help owners protect their buildings and keep their businesses running.</p>
+            <a class="text-link" href="/about.html">Meet All-Type <span aria-hidden="true">&rarr;</span></a>
+          </div>
         </div>
-        <div class="property-list">
-          <a href="/properties-we-serve.html"
-            ><h3>Shopping centers &amp; retail</h3>
-            <span aria-hidden="true"
-              ><svg class="brand-arrow" viewBox="0 0 600 378" aria-hidden="true" focusable="false">
-                <g transform="translate(0,378) scale(0.05,-0.05)" fill="currentColor">
-                  <path
-                    d="M5465 6827 l5 -716 280 -162 c154 -89 429 -247 610 -352 462 -268 1778 -1026 1970 -1136 l160 -91 -4240 -10 -4240 -10 -5 -615 -6 -615 4172 0 c2294 0 4167 -7 4161 -16 -5 -9 -112 -76 -236 -148 -680 -394 -1274 -737 -1656 -956 -236 -135 -502 -288 -590 -340 -88 -52 -212 -123 -275 -158 l-115 -65 0 -708 c0 -390 4 -709 8 -709 11 0 602 340 3252 1870 138 79 462 266 720 415 259 149 578 333 710 410 577 333 788 455 1240 715 264 152 505 292 537 311 l56 35 -106 63 c-109 66 -549 320 -1317 760 -236 136 -479 277 -540 313 -141 83 -1887 1091 -2060 1188 -71 40 -251 143 -400 230 -148 86 -436 253 -640 370 -203 117 -523 302 -710 410 -187 108 -403 232 -480 276 -77 43 -169 96 -205 118 l-66 40 6 -717z"
-                  />
-                </g></svg></span></a
-          ><a href="/properties-we-serve.html"
-            ><h3>Office buildings</h3>
-            <span aria-hidden="true"
-              ><svg class="brand-arrow" viewBox="0 0 600 378" aria-hidden="true" focusable="false">
-                <g transform="translate(0,378) scale(0.05,-0.05)" fill="currentColor">
-                  <path
-                    d="M5465 6827 l5 -716 280 -162 c154 -89 429 -247 610 -352 462 -268 1778 -1026 1970 -1136 l160 -91 -4240 -10 -4240 -10 -5 -615 -6 -615 4172 0 c2294 0 4167 -7 4161 -16 -5 -9 -112 -76 -236 -148 -680 -394 -1274 -737 -1656 -956 -236 -135 -502 -288 -590 -340 -88 -52 -212 -123 -275 -158 l-115 -65 0 -708 c0 -390 4 -709 8 -709 11 0 602 340 3252 1870 138 79 462 266 720 415 259 149 578 333 710 410 577 333 788 455 1240 715 264 152 505 292 537 311 l56 35 -106 63 c-109 66 -549 320 -1317 760 -236 136 -479 277 -540 313 -141 83 -1887 1091 -2060 1188 -71 40 -251 143 -400 230 -148 86 -436 253 -640 370 -203 117 -523 302 -710 410 -187 108 -403 232 -480 276 -77 43 -169 96 -205 118 l-66 40 6 -717z"
-                  />
-                </g></svg></span></a
-          ><a href="/properties-we-serve.html"
-            ><h3>Industrial facilities</h3>
-            <span aria-hidden="true"
-              ><svg class="brand-arrow" viewBox="0 0 600 378" aria-hidden="true" focusable="false">
-                <g transform="translate(0,378) scale(0.05,-0.05)" fill="currentColor">
-                  <path
-                    d="M5465 6827 l5 -716 280 -162 c154 -89 429 -247 610 -352 462 -268 1778 -1026 1970 -1136 l160 -91 -4240 -10 -4240 -10 -5 -615 -6 -615 4172 0 c2294 0 4167 -7 4161 -16 -5 -9 -112 -76 -236 -148 -680 -394 -1274 -737 -1656 -956 -236 -135 -502 -288 -590 -340 -88 -52 -212 -123 -275 -158 l-115 -65 0 -708 c0 -390 4 -709 8 -709 11 0 602 340 3252 1870 138 79 462 266 720 415 259 149 578 333 710 410 577 333 788 455 1240 715 264 152 505 292 537 311 l56 35 -106 63 c-109 66 -549 320 -1317 760 -236 136 -479 277 -540 313 -141 83 -1887 1091 -2060 1188 -71 40 -251 143 -400 230 -148 86 -436 253 -640 370 -203 117 -523 302 -710 410 -187 108 -403 232 -480 276 -77 43 -169 96 -205 118 l-66 40 6 -717z"
-                  />
-                </g></svg></span
-          ></a>
-          <div class="area-note">
-            <span class="status-dot" aria-hidden="true"></span>
-            <p>
-              Based in Houston. Working across Greater Houston and surrounding communities.
-              <a href="/locations.html"
-                >View service areas
-                <svg class="brand-arrow" viewBox="0 0 600 378" aria-hidden="true" focusable="false">
-                  <g transform="translate(0,378) scale(0.05,-0.05)" fill="currentColor">
-                    <path
-                      d="M5465 6827 l5 -716 280 -162 c154 -89 429 -247 610 -352 462 -268 1778 -1026 1970 -1136 l160 -91 -4240 -10 -4240 -10 -5 -615 -6 -615 4172 0 c2294 0 4167 -7 4161 -16 -5 -9 -112 -76 -236 -148 -680 -394 -1274 -737 -1656 -956 -236 -135 -502 -288 -590 -340 -88 -52 -212 -123 -275 -158 l-115 -65 0 -708 c0 -390 4 -709 8 -709 11 0 602 340 3252 1870 138 79 462 266 720 415 259 149 578 333 710 410 577 333 788 455 1240 715 264 152 505 292 537 311 l56 35 -106 63 c-109 66 -549 320 -1317 760 -236 136 -479 277 -540 313 -141 83 -1887 1091 -2060 1188 -71 40 -251 143 -400 230 -148 86 -436 253 -640 370 -203 117 -523 302 -710 410 -187 108 -403 232 -480 276 -77 43 -169 96 -205 118 l-66 40 6 -717z"
-                    />
-                  </g></svg
-              ></a>
-            </p>
+        <img src="/images/alltype-contractor%20(4).png" alt="Exterior of the All-Type Roofing &amp; Construction building" loading="lazy" decoding="async">
+        <div class="proof-row">
+          <div>
+            <strong>1M+</strong><span>Commercial insurance.</span>
+          </div>
+          <div>
+            <strong>24/7</strong><span>Emergency response</span>
           </div>
         </div>
       </section>
-      <section class="contact-cta" id="contact-section">
-        <div class="wrap">
-          <div>
-            <p class="eyebrow">Put All-Type on your team</p>
-            <h2>What's next for<br />your property?</h2>
-          </div>
-          <div class="cta-actions">
-            <p>
-              A repair, a renovation, or a plan for ongoing care.<br />Let's start with a
-              conversation.
-            </p>
-            <a class="button light" href="/contact.html"
-              >Discuss your project
-              <span aria-hidden="true"
-                ><svg
-                  class="brand-arrow"
-                  viewBox="0 0 600 378"
-                  aria-hidden="true"
-                  focusable="false"
-                >
-                  <g transform="translate(0,378) scale(0.05,-0.05)" fill="currentColor">
-                    <path
-                      d="M5465 6827 l5 -716 280 -162 c154 -89 429 -247 610 -352 462 -268 1778 -1026 1970 -1136 l160 -91 -4240 -10 -4240 -10 -5 -615 -6 -615 4172 0 c2294 0 4167 -7 4161 -16 -5 -9 -112 -76 -236 -148 -680 -394 -1274 -737 -1656 -956 -236 -135 -502 -288 -590 -340 -88 -52 -212 -123 -275 -158 l-115 -65 0 -708 c0 -390 4 -709 8 -709 11 0 602 340 3252 1870 138 79 462 266 720 415 259 149 578 333 710 410 577 333 788 455 1240 715 264 152 505 292 537 311 l56 35 -106 63 c-109 66 -549 320 -1317 760 -236 136 -479 277 -540 313 -141 83 -1887 1091 -2060 1188 -71 40 -251 143 -400 230 -148 86 -436 253 -640 370 -203 117 -523 302 -710 410 -187 108 -403 232 -480 276 -77 43 -169 96 -205 118 l-66 40 6 -717z"
-                    />
-                  </g></svg></span></a
-            ><a class="cta-phone" href="tel:+12813976614">Prefer to call? (281) 397-6614</a>
-          </div>
+      <section class="houston-areas" aria-labelledby="houston-areas-title">
+        <div class="houston-areas-heading">
+          <h2 id="houston-areas-title">Serving Greater Houston</h2>
+          <a class="text-link" href="/locations.html">Explore all service areas <span aria-hidden="true"><svg class="brand-arrow" viewBox="0 0 600 378" aria-hidden="true" focusable="false" > <g transform="translate(0,378) scale(0.05,-0.05)" fill="currentColor"> <path d="M5465 6827 l5 -716 280 -162 c154 -89 429 -247 610 -352 462 -268 1778 -1026 1970 -1136 l160 -91 -4240 -10 -4240 -10 -5 -615 -6 -615 4172 0 c2294 0 4167 -7 4161 -16 -5 -9 -112 -76 -236 -148 -680 -394 -1274 -737 -1656 -956 -236 -135 -502 -288 -590 -340 -88 -52 -212 -123 -275 -158 l-115 -65 0 -708 c0 -390 4 -709 8 -709 11 0 602 340 3252 1870 138 79 462 266 720 415 259 149 578 333 710 410 577 333 788 455 1240 715 264 152 505 292 537 311 l56 35 -106 63 c-109 66 -549 320 -1317 760 -236 136 -479 277 -540 313 -141 83 -1887 1091 -2060 1188 -71 40 -251 143 -400 230 -148 86 -436 253 -640 370 -203 117 -523 302 -710 410 -187 108 -403 232 -480 276 -77 43 -169 96 -205 118 l-66 40 6 -717z" /> </g></svg></span></a>
         </div>
+        <ul class="houston-areas-list">
+          <li><a href="/commercial-roofing/houston.html">Houston <span aria-hidden="true"><svg class="brand-arrow" viewBox="0 0 600 378" aria-hidden="true" focusable="false" > <g transform="translate(0,378) scale(0.05,-0.05)" fill="currentColor"> <path d="M5465 6827 l5 -716 280 -162 c154 -89 429 -247 610 -352 462 -268 1778 -1026 1970 -1136 l160 -91 -4240 -10 -4240 -10 -5 -615 -6 -615 4172 0 c2294 0 4167 -7 4161 -16 -5 -9 -112 -76 -236 -148 -680 -394 -1274 -737 -1656 -956 -236 -135 -502 -288 -590 -340 -88 -52 -212 -123 -275 -158 l-115 -65 0 -708 c0 -390 4 -709 8 -709 11 0 602 340 3252 1870 138 79 462 266 720 415 259 149 578 333 710 410 577 333 788 455 1240 715 264 152 505 292 537 311 l56 35 -106 63 c-109 66 -549 320 -1317 760 -236 136 -479 277 -540 313 -141 83 -1887 1091 -2060 1188 -71 40 -251 143 -400 230 -148 86 -436 253 -640 370 -203 117 -523 302 -710 410 -187 108 -403 232 -480 276 -77 43 -169 96 -205 118 l-66 40 6 -717z" /> </g></svg></span></a></li>
+          <li><a href="/commercial-construction/cypress.html">Cypress <span aria-hidden="true"><svg class="brand-arrow" viewBox="0 0 600 378" aria-hidden="true" focusable="false" > <g transform="translate(0,378) scale(0.05,-0.05)" fill="currentColor"> <path d="M5465 6827 l5 -716 280 -162 c154 -89 429 -247 610 -352 462 -268 1778 -1026 1970 -1136 l160 -91 -4240 -10 -4240 -10 -5 -615 -6 -615 4172 0 c2294 0 4167 -7 4161 -16 -5 -9 -112 -76 -236 -148 -680 -394 -1274 -737 -1656 -956 -236 -135 -502 -288 -590 -340 -88 -52 -212 -123 -275 -158 l-115 -65 0 -708 c0 -390 4 -709 8 -709 11 0 602 340 3252 1870 138 79 462 266 720 415 259 149 578 333 710 410 577 333 788 455 1240 715 264 152 505 292 537 311 l56 35 -106 63 c-109 66 -549 320 -1317 760 -236 136 -479 277 -540 313 -141 83 -1887 1091 -2060 1188 -71 40 -251 143 -400 230 -148 86 -436 253 -640 370 -203 117 -523 302 -710 410 -187 108 -403 232 -480 276 -77 43 -169 96 -205 118 l-66 40 6 -717z" /> </g></svg></span></a></li>
+          <li><a href="/commercial-construction/katy.html">Katy <span aria-hidden="true"><svg class="brand-arrow" viewBox="0 0 600 378" aria-hidden="true" focusable="false" > <g transform="translate(0,378) scale(0.05,-0.05)" fill="currentColor"> <path d="M5465 6827 l5 -716 280 -162 c154 -89 429 -247 610 -352 462 -268 1778 -1026 1970 -1136 l160 -91 -4240 -10 -4240 -10 -5 -615 -6 -615 4172 0 c2294 0 4167 -7 4161 -16 -5 -9 -112 -76 -236 -148 -680 -394 -1274 -737 -1656 -956 -236 -135 -502 -288 -590 -340 -88 -52 -212 -123 -275 -158 l-115 -65 0 -708 c0 -390 4 -709 8 -709 11 0 602 340 3252 1870 138 79 462 266 720 415 259 149 578 333 710 410 577 333 788 455 1240 715 264 152 505 292 537 311 l56 35 -106 63 c-109 66 -549 320 -1317 760 -236 136 -479 277 -540 313 -141 83 -1887 1091 -2060 1188 -71 40 -251 143 -400 230 -148 86 -436 253 -640 370 -203 117 -523 302 -710 410 -187 108 -403 232 -480 276 -77 43 -169 96 -205 118 l-66 40 6 -717z" /> </g></svg></span></a></li>
+          <li>Spring</li>
+          <li>Aldine</li>
+          <li><a href="/commercial-construction/the-woodlands.html">The Woodlands <span aria-hidden="true"><svg class="brand-arrow" viewBox="0 0 600 378" aria-hidden="true" focusable="false" > <g transform="translate(0,378) scale(0.05,-0.05)" fill="currentColor"> <path d="M5465 6827 l5 -716 280 -162 c154 -89 429 -247 610 -352 462 -268 1778 -1026 1970 -1136 l160 -91 -4240 -10 -4240 -10 -5 -615 -6 -615 4172 0 c2294 0 4167 -7 4161 -16 -5 -9 -112 -76 -236 -148 -680 -394 -1274 -737 -1656 -956 -236 -135 -502 -288 -590 -340 -88 -52 -212 -123 -275 -158 l-115 -65 0 -708 c0 -390 4 -709 8 -709 11 0 602 340 3252 1870 138 79 462 266 720 415 259 149 578 333 710 410 577 333 788 455 1240 715 264 152 505 292 537 311 l56 35 -106 63 c-109 66 -549 320 -1317 760 -236 136 -479 277 -540 313 -141 83 -1887 1091 -2060 1188 -71 40 -251 143 -400 230 -148 86 -436 253 -640 370 -203 117 -523 302 -710 410 -187 108 -403 232 -480 276 -77 43 -169 96 -205 118 l-66 40 6 -717z" /> </g></svg></span></a></li>
+          <li><a href="/commercial-construction/sugar-land.html">Sugar Land <span aria-hidden="true"><svg class="brand-arrow" viewBox="0 0 600 378" aria-hidden="true" focusable="false" > <g transform="translate(0,378) scale(0.05,-0.05)" fill="currentColor"> <path d="M5465 6827 l5 -716 280 -162 c154 -89 429 -247 610 -352 462 -268 1778 -1026 1970 -1136 l160 -91 -4240 -10 -4240 -10 -5 -615 -6 -615 4172 0 c2294 0 4167 -7 4161 -16 -5 -9 -112 -76 -236 -148 -680 -394 -1274 -737 -1656 -956 -236 -135 -502 -288 -590 -340 -88 -52 -212 -123 -275 -158 l-115 -65 0 -708 c0 -390 4 -709 8 -709 11 0 602 340 3252 1870 138 79 462 266 720 415 259 149 578 333 710 410 577 333 788 455 1240 715 264 152 505 292 537 311 l56 35 -106 63 c-109 66 -549 320 -1317 760 -236 136 -479 277 -540 313 -141 83 -1887 1091 -2060 1188 -71 40 -251 143 -400 230 -148 86 -436 253 -640 370 -203 117 -523 302 -710 410 -187 108 -403 232 -480 276 -77 43 -169 96 -205 118 l-66 40 6 -717z" /> </g></svg></span></a></li>
+          <li><a href="/commercial-construction/pearland.html">Pearland <span aria-hidden="true"><svg class="brand-arrow" viewBox="0 0 600 378" aria-hidden="true" focusable="false" > <g transform="translate(0,378) scale(0.05,-0.05)" fill="currentColor"> <path d="M5465 6827 l5 -716 280 -162 c154 -89 429 -247 610 -352 462 -268 1778 -1026 1970 -1136 l160 -91 -4240 -10 -4240 -10 -5 -615 -6 -615 4172 0 c2294 0 4167 -7 4161 -16 -5 -9 -112 -76 -236 -148 -680 -394 -1274 -737 -1656 -956 -236 -135 -502 -288 -590 -340 -88 -52 -212 -123 -275 -158 l-115 -65 0 -708 c0 -390 4 -709 8 -709 11 0 602 340 3252 1870 138 79 462 266 720 415 259 149 578 333 710 410 577 333 788 455 1240 715 264 152 505 292 537 311 l56 35 -106 63 c-109 66 -549 320 -1317 760 -236 136 -479 277 -540 313 -141 83 -1887 1091 -2060 1188 -71 40 -251 143 -400 230 -148 86 -436 253 -640 370 -203 117 -523 302 -710 410 -187 108 -403 232 -480 276 -77 43 -169 96 -205 118 l-66 40 6 -717z" /> </g></svg></span></a></li>
+          <li>Conroe</li>
+          <li>Pasadena</li>
+          <li>Baytown</li>
+          <li>League City</li>
+          <li>Humble</li>
+          <li>Friendswood</li>
+        </ul>
       </section>
     </main>
-    <footer>
+    <footer class="site-footer">
       <div class="wrap footer-grid">
         <div>
           <a class="brand" href="/index.html"
             ><img
-              src="/images/Alltype%20Logo%202.png"
+              src="/images/optimized/alltype-logo.webp"
               alt="All-Type Roofing &amp; Construction"
-              width="615"
-              height="224"
+              width="214"
+              height="78"
               loading="lazy"
           /></a>
           <p>Commercial roofing, construction,<br />and property maintenance.</p>
@@ -845,7 +534,7 @@
         <div>
           <h2>Company</h2>
           <a href="/about.html">About All-Type</a><a href="/projects.html">Projects</a
-          ><a href="/properties-we-serve.html">Properties we serve</a
+          ><a href="/properties-we-serve.html">Explore property types</a
           ><a href="/locations.html">Service areas</a><a href="/contact.html">Contact</a>
         </div>
         <div>
@@ -861,6 +550,7 @@
       </div>
     </footer>
     <script src="/vendor/lenis.min.js" defer></script>
-    <script src="/homepage.js?v=20261115-consistent-type" defer></script>
+    <script src="/roof-restoration.js?v=20261210-restoration-comparison" defer></script>
+    <script src="/homepage.js?v=20261210-looping-carousel" defer></script>
   </body>
 </html>
