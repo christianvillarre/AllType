@@ -19,8 +19,6 @@ body.about-page main{background:var(--paper);color:var(--ink)}
 .about-page .about-proof strong{font-family:var(--slab);font-size:clamp(25px,2.8vw,40px);font-weight:500;letter-spacing:-.045em;white-space:nowrap}
 .about-page .about-proof span{font-size:11px;line-height:1.7;color:var(--muted)}
 .about-page .about-story-grid{display:grid;grid-template-columns:1fr 1.1fr;gap:100px}
-.about-page main .about-lead{font-size:18px;line-height:1.7;color:var(--ink)}
-.about-page .about-story-copy>p:not(.about-lead){color:var(--muted);max-width:570px}
 .about-page .about-roots{display:grid;grid-template-columns:1fr 1fr;background:#e5dfd5}
 .about-page .about-roots-photo{position:relative;min-height:560px}
 .about-page .about-roots-photo img{position:absolute;inset:0;height:100%;width:100%;object-fit:cover}
@@ -29,23 +27,11 @@ body.about-page main{background:var(--paper);color:var(--ink)}
 .about-page main .about-roots .eyebrow{color:#ff7878}
 .about-page main .about-roots-copy>p:not(.eyebrow){color:#cbc6bf;max-width:460px}
 .about-page .about-roots .text-link{color:#fff;border-color:#ff7878}
-.about-page .about-approach{background:#fbfaf7}
-.about-page .about-section-head{margin-bottom:50px}
-.about-page .about-steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px}
-.about-page .about-steps article{border-top:1px solid var(--line);padding-top:24px}
-.about-page .about-step-number{display:block;color:var(--red);font-size:10px;text-transform:uppercase;letter-spacing:.12em;margin-bottom:35px}
-.about-page main .about-steps h3{font-size:25px!important;margin-bottom:18px}
-.about-page .about-steps p{color:var(--muted);margin:0}
-.about-page .about-office{background:#e5dfd5}
-.about-page .about-office-grid{display:grid;grid-template-columns:1fr 1fr;gap:100px}
-.about-page .about-office-detail{align-self:center;border-left:1px solid #c4bcaf;padding-left:55px}
-.about-page .about-office-detail>p{max-width:450px}
-.about-page .about-office-detail>a:first-of-type{display:block;font-family:var(--slab);font-size:32px;letter-spacing:-.04em;margin:30px 0 20px}
 .about-page .button{min-height:54px}
 @media(max-width:1100px){
  .about-page .about-intro-grid{gap:35px}
  .about-page .about-proof-grid>div{flex-direction:column;align-items:flex-start;gap:12px;padding-inline:24px}
- .about-page .about-story-grid,.about-page .about-office-grid{gap:55px}
+ .about-page .about-story-grid{gap:55px}
 }
 @media(max-width:800px){
  .about-page .about-intro{padding-top:38px}
@@ -57,33 +43,165 @@ body.about-page main{background:var(--paper);color:var(--ink)}
  .about-page .about-proof-grid>div{padding-inline:0;border:0}
  .about-page .about-proof strong{white-space:normal;font-size:25px;line-height:1.15}
  .about-page .about-proof span{font-size:10px}
- .about-page .about-story-grid,.about-page .about-office-grid{grid-template-columns:1fr;gap:25px}
+ .about-page .about-story-grid{grid-template-columns:1fr;gap:25px}
  .about-page .about-roots{grid-template-columns:1fr}
  .about-page .about-roots-photo{min-height:330px}
  .about-page .about-roots-copy{padding:50px 28px}
- .about-page .about-steps{grid-template-columns:1fr;gap:30px}
- .about-page .about-step-number{margin-bottom:20px}
- .about-page .about-section-head{margin-bottom:30px}
- .about-page .about-office-detail{padding:25px 0 0;border-left:0;border-top:1px solid #c4bcaf}
 }
 @media(max-width:520px){
  .about-page .about-intro-photo{min-height:270px}
  .about-page .about-proof-grid{grid-template-columns:1fr 1fr;gap:25px 16px}
  .about-page .about-proof-grid>div:last-child{grid-column:1/-1;flex-direction:row;align-items:center;gap:20px;border-top:1px solid #c4bcaf;padding-top:22px}
  .about-page .about-roots-copy{padding:45px 20px}
- .about-page .about-office-detail>a:first-of-type{font-size:29px}
 }
 
 .about-page .about-intro h1 em:after{display:none}
 
-.about-page .about-photo-hero { isolation:isolate; align-items:flex-end; background:#19232a; }
-.about-page .about-photo-hero .hero-backdrop { inset:0; height:100%; mask-image:none; object-position:center; }
-.about-page .about-photo-hero::after { content:""; position:absolute; inset:0; z-index:-1; background:linear-gradient(0deg,rgba(8,16,23,.84),transparent 75%); }
-.about-page .about-photo-hero .hero-content { width:100%; max-width:none; padding:100px clamp(20px,4vw,72px) clamp(36px,6vw,84px); }
-.about-page .about-photo-hero .hero-content h1 { font:500 clamp(2.5rem,5.6vw,5.6rem)/1 "Barlow Semi Condensed",sans-serif; max-width:20ch; color:#fff; }
-.about-page .about-story, .about-page .about-approach { background:white; color:#19232a; }
-.about-page :is(.about-story,.about-approach,.about-office) > .wrap { width:calc(100% - 2 * clamp(20px,4vw,72px)); max-width:none; }
-.about-page .about-steps .approach-photo { padding:0 0 22px; background:transparent; border:0; }
-.about-page .approach-photo img { display:block; width:100%; aspect-ratio:1.65; object-fit:cover; margin-bottom:22px; }
-.about-page .about-steps { gap:clamp(16px,2vw,32px); background:transparent; }
-.about-page .text-link .brand-arrow { width:24px; height:auto; }
+/* Overlap the sticky header and hero without assuming a fixed menu height. */
+body.about-page {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.about-page > #home-navigation,
+.about-page > .about-main {
+  grid-area: 1 / 1;
+}
+
+.about-page .about-photo-hero {
+  isolation: isolate;
+  min-height: clamp(440px, 64svh, 680px);
+  background: #19232a;
+}
+
+.about-page .about-photo-hero .hero-backdrop {
+  inset: 0;
+  height: 100%;
+  object-position: center;
+  mask-image: none;
+}
+
+.about-page .about-photo-hero::after {
+  content: "";
+  background: linear-gradient(to bottom, rgb(8 16 23 / 58%), transparent 34%),
+              linear-gradient(to top, rgb(8 16 23 / 88%), rgb(8 16 23 / 48%) 50%, transparent 85%);
+}
+
+.about-page .about-photo-hero .hero-content {
+  width: 100%;
+  max-width: none;
+  padding: 112px clamp(20px, 4vw, 72px) clamp(32px, 4vw, 60px);
+}
+
+.about-page .about-photo-hero h1 {
+  margin: 0;
+}
+
+.about-page .about-photo-hero .hero-description {
+  max-width: 56ch;
+  margin: 14px 0 18px;
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+.about-page :is(.about-story, .about-approach) {
+  background: white;
+  color: #19232a;
+}
+
+.about-page main :is(.about-story, .about-approach, .about-why, .contact-cta) > .wrap,
+.about-page main .home-about.wrap {
+  width: calc(100% - 2 * clamp(20px, 4vw, 72px));
+  max-width: none;
+}
+
+.about-page .text-link .brand-arrow {
+  width: 24px;
+  height: auto;
+}
+
+.about-section-head,
+.about-why > .wrap {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(24px, 6vw, 100px);
+}
+
+.about-section-head {
+  align-items: end;
+  margin-bottom: clamp(24px, 3vw, 48px);
+}
+
+.about-page main :is(.about-story-grid, .about-section-head, .about-why) h2,
+.about-page main :is(.about-section-head, .about-why) p {
+  margin: 0;
+}
+
+.about-page main :is(.about-story-copy, .home-about-copy, .about-section-head, .about-why, .contact-cta .cta-actions) p {
+  max-width: 55ch;
+  font-size: clamp(1rem, 1.25vw, 1.2rem);
+  line-height: 1.55;
+}
+
+#main-content .about-approach .work-grid {
+  padding: 0;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.about-page main .work-card h3 {
+  margin: 0;
+}
+
+.about-why {
+  background: var(--surface);
+}
+
+.about-page main .about-why p {
+  margin-top: 16px;
+}
+
+.about-emergency {
+  border-left: 1px solid var(--line);
+  padding-left: clamp(24px, 5vw, 80px);
+  align-self: center;
+}
+
+.about-page main .about-emergency h3 {
+  margin: 0;
+  font-size: clamp(1.6rem, 2.5vw, 2.6rem) !important;
+}
+
+.about-emergency .emergency-phone {
+  display: inline-block;
+  margin-top: 16px;
+  color: var(--red);
+  font: 500 clamp(2rem, 3.2vw, 3.5rem)/1.1 var(--slab);
+}
+
+.about-emergency a:hover {
+  text-decoration: underline;
+  text-underline-offset: .15em;
+}
+
+@media (max-width: 800px) {
+  .about-page .about-photo-hero {
+    min-height: clamp(380px, 56svh, 510px);
+  }
+
+  .about-section-head,
+  .about-why > .wrap,
+  #main-content .about-approach .work-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .about-page .about-story-grid,
+  .about-section-head {
+    gap: 14px;
+  }
+
+  .about-emergency {
+    padding: 24px 0 0;
+    border-left: 0;
+    border-top: 1px solid var(--line);
+  }
+}

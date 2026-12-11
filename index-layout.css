@@ -1207,6 +1207,7 @@ body > .site-footer > .footer-bottom {
 
 @media (max-width: 800px) {
   .home-page .homepage-hero {
+    background: #172634;
     min-height: clamp(440px, 76svh, 640px);
   }
 }
