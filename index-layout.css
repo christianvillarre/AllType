@@ -1022,11 +1022,7 @@ main :is(h2, h3) {
   }
 }
 
-.hero-video:not(.is-playing) {
-  visibility: hidden;
-}
-
-.hero:has(.hero-video.is-playing:not([hidden]))::after {
+.homepage-hero::after {
   content: "";
   background: rgb(12 20 30 / 20%);
 }

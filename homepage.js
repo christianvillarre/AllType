@@ -15,13 +15,11 @@
   const play = () => {
     if (pendingPlay || document.hidden || video.error) return;
     video.muted = true;
-    video.hidden = false;
     pendingPlay = true;
     const attempt = video.play();
     if (attempt) attempt.catch(() => {}).finally(() => { pendingPlay = false; });
     else pendingPlay = false;
   };
-  video.addEventListener('playing', () => video.classList.add('is-playing'));
   video.addEventListener('loadeddata', play);
   video.addEventListener('canplay', play);
   window.addEventListener('pageshow', play);
@@ -30,9 +28,6 @@
   document.addEventListener('pointerdown', gesturePlay, { passive: true });
   document.addEventListener('touchend', gesturePlay, { passive: true });
   document.addEventListener('keydown', gesturePlay);
-  const fallback = () => { video.hidden = true; };
-  video.addEventListener('error', fallback);
-  video.querySelector('source').addEventListener('error', fallback);
   play();
 })();
 
