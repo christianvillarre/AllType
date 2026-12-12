@@ -901,7 +901,41 @@
   <meta content="Gutter and downspout along the roof edge of an industrial building" name="twitter:image:alt"/>
   <link href="/service-titles.css" rel="stylesheet"/>
   <style>
-   .roofing-photo-section{background:#d9d2c7;color:#171717;padding:clamp(42px,6vw,80px) 0}.roofing-photo-section h2{font-size:clamp(28px,3vw,44px);margin:0 0 24px}.roofing-photo-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}.roofing-photo-grid figure{margin:0;min-width:0}.roofing-photo-grid img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover}.roofing-photo-grid figcaption{font-size:14px;line-height:1.4;padding:10px 0}@media(max-width:800px){.roofing-photo-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:520px){.roofing-photo-grid{grid-template-columns:1fr}}
+   @media (max-width: 800px) {
+     .service-theme-page main .hero.roofing-hero {
+       min-height: max(630px, 90svh);
+     }
+   }
+
+   #metal-projects .wide-photo {
+     grid-column: span 2;
+   }
+
+   #metal-projects a {
+     display: block;
+     cursor: zoom-in;
+   }
+
+   #metal-projects a:focus-visible {
+     outline: 3px solid var(--red);
+     outline-offset: -3px;
+   }
+
+   #metal-projects img {
+     display: block;
+     height: auto;
+     aspect-ratio: 1;
+   }
+
+   #metal-projects .wide-photo img {
+     aspect-ratio: 2 / 1;
+   }
+
+   #metal-projects figcaption {
+     padding: 10px 8px 0;
+     font-size: .875rem;
+     line-height: 1.4;
+   }
   </style>
   <link href="/vendor/lenis.css" rel="stylesheet"/>
   <link href="/homepage.css?v=20261115-site-theme" rel="stylesheet"/>
@@ -1065,7 +1099,7 @@
       </details></div></div></article>
     </div>
    </section>
-   <section class="repair-spread repair-split"><div><h2>Sheet Metal Roofing Services</h2><p>Roofing scopes tailored to the building and its existing conditions.</p><img src="/images/sheetmetal.png" alt="" loading="lazy"></div><ul class="service-theme-list"><li>Metal Roof Installation</li><li>Metal Roof Replacement</li><li>Metal Roof Repairs</li><li>Flashing &amp; Edge Details</li><li>Penetration &amp; Transition Work</li><li>Roof Condition Assessment</li></ul></section>
+   <section class="repair-spread repair-split"><div><h2>Sheet Metal Roofing Services</h2><p>Roofing scopes tailored to the building and its existing conditions.</p><img src="/images/services/commercial-metal-roof-maintenance-overview.webp" width="1800" height="1350" alt="Ribbed metal roof with an exhaust duct and a long ridge vent at an industrial facility" loading="lazy" decoding="async"></div><ul class="service-theme-list"><li>Metal Roof Installation</li><li>Metal Roof Replacement</li><li>Metal Roof Repairs</li><li>Flashing &amp; Edge Details</li><li>Penetration &amp; Transition Work</li><li>Roof Condition Assessment</li></ul></section>
    <section class="why-section page-section">
     <div class="container">
      <div class="why-grid">
@@ -1156,34 +1190,6 @@
      </div>
     </div>
    </section>
-   <section class="property-services page-section">
-    <div class="container">
-     <h2>
-      Metal Roofing Project Photos
-     </h2>
-     <p class="property-services-intro">
-      Project photos will be added here.
-     </p>
-     <div class="property-photo-grid">
-      <figure class="property-photo">
-       <div aria-label="Project photo coming soon" class="property-photo-space" role="img">
-        Project photo coming soon
-       </div>
-       <figcaption>
-        Commercial metal roofing
-       </figcaption>
-      </figure>
-      <figure class="property-photo">
-       <div aria-label="Project photo coming soon" class="property-photo-space" role="img">
-        Project photo coming soon
-       </div>
-       <figcaption>
-        Flashing, roof-edge, and drainage details
-       </figcaption>
-      </figure>
-     </div>
-    </div>
-   </section>
    <section class="property-services page-section" id="planning-your-service">
     <div class="container">
      <h2>
@@ -1236,41 +1242,117 @@
      </p>
     </div>
    </section>
-   <section aria-label="Commercial roofing project photos" class="roofing-photo-section page-section">
+   <section class="roofing-photo-section page-section" aria-labelledby="metal-projects-title">
     <div class="container">
-     <h2>
-      Commercial Roofing Project Photos
-     </h2>
-     <div class="roofing-photo-grid">
-      <figure>
-       <img alt="Industrial standing-seam metal roof with rooftop equipment" decoding="async" height="1800" loading="lazy" src="/images/services/commercial-industrial-metal-roof-overview.webp" width="1350"/>
-       <figcaption>
-        Industrial standing-seam metal roof with rooftop equipment
-       </figcaption>
+     <h2 id="metal-projects-title">Sheet metal roofing project photos</h2>
+     <div class="roofing-photo-grid" id="metal-projects">
+      <figure class="wide-photo">
+       <a href="/images/services/commercial-metal-roof-seams-overview.webp" aria-label="View full photo of metal roof panels and ridge cap">
+        <img src="/images/services/commercial-metal-roof-seams-overview.webp" alt="Rows of exposed fasteners on panels sloping away from the ridge" width="1800" height="1350" loading="lazy" decoding="async"/>
+       </a>
+       <figcaption>Metal roof panels and ridge cap</figcaption>
       </figure>
       <figure>
-       <img alt="Industrial metal roof with skylight and translucent panels" decoding="async" height="1800" loading="lazy" src="/images/services/commercial-metal-roof-skylight-overview.webp" width="1350"/>
-       <figcaption>
-        Industrial metal roof with skylight and translucent panels
-       </figcaption>
+       <a href="/images/services/commercial-roof-ridge-repair-detail.webp" aria-label="View full photo of ridge cap repairs">
+        <img src="/images/services/commercial-roof-ridge-repair-detail.webp" alt="Overlapping metal sections and sealant along the ridge" width="1350" height="1800" loading="lazy" decoding="async"/>
+       </a>
+       <figcaption>Ridge cap repairs</figcaption>
       </figure>
       <figure>
-       <img alt="Metal roof beneath industrial pipe racks" decoding="async" height="1800" loading="lazy" src="/images/services/commercial-industrial-roof-pipe-rack.webp" width="1350"/>
-       <figcaption>
-        Metal roof beneath industrial pipe racks
-       </figcaption>
+       <a href="/images/services/commercial-metal-roof-repair-areas.webp" aria-label="View full photo of roof above a loading bay">
+        <img src="/images/services/commercial-metal-roof-repair-areas.webp" alt="Patches on both sides of the ridge above a roll-up door" width="1350" height="1800" loading="lazy" decoding="async"/>
+       </a>
+       <figcaption>Roof above a loading bay</figcaption>
       </figure>
       <figure>
-       <img alt="Industrial metal roof and overhead pipework" decoding="async" height="1800" loading="lazy" src="/images/services/commercial-industrial-metal-roof-pipework.webp" width="1350"/>
-       <figcaption>
-        Industrial metal roof and overhead pipework
-       </figcaption>
+       <a href="/images/services/commercial-roof-vent-flashing-repairs.webp" aria-label="View full photo of exhaust fan curbs">
+        <img src="/images/services/commercial-roof-vent-flashing-repairs.webp" alt="Two round exhaust fans on raised metal bases beside a wall" width="1350" height="1800" loading="lazy" decoding="async"/>
+       </a>
+       <figcaption>Exhaust fan curbs</figcaption>
       </figure>
       <figure>
-       <img alt="Industrial metal roof with skylight and equipment" decoding="async" height="1800" loading="lazy" src="/images/services/commercial-industrial-roof-context.webp" width="1350"/>
-       <figcaption>
-        Industrial metal roof with skylight and equipment
-       </figcaption>
+       <a href="/images/services/commercial-metal-roof-skylight-overview.webp" aria-label="View full photo of ridge vents and skylight panels">
+        <img src="/images/services/commercial-metal-roof-skylight-overview.webp" alt="Screened vents along the peak beside translucent roof panels" width="1350" height="1800" loading="lazy" decoding="async"/>
+       </a>
+       <figcaption>Ridge vents and skylight panels</figcaption>
+      </figure>
+      <figure>
+       <a href="/images/services/commercial-metal-roof-vent-curb-detail.webp" aria-label="View full photo of corrosion at a vent curb">
+        <img src="/images/services/commercial-metal-roof-vent-curb-detail.webp" alt="Rust along the corners and fasteners of a square metal curb" width="1350" height="1800" loading="lazy" decoding="async"/>
+       </a>
+       <figcaption>Corrosion at a vent curb</figcaption>
+      </figure>
+      <figure>
+       <a href="/images/services/commercial-industrial-metal-roof-overview.webp" aria-label="View full photo of roof panels and skylights">
+        <img src="/images/services/commercial-industrial-metal-roof-overview.webp" alt="Translucent strips between rows of ribbed metal panels" width="1350" height="1800" loading="lazy" decoding="async"/>
+       </a>
+       <figcaption>Roof panels and skylights</figcaption>
+      </figure>
+      <figure>
+       <a href="/images/services/commercial-roof-pipe-penetration-condition.webp" aria-label="View full photo of pipe and duct flashing">
+        <img src="/images/services/commercial-roof-pipe-penetration-condition.webp" alt="A black pipe boot beside a duct passing through the metal roof" width="1800" height="1350" loading="lazy" decoding="async"/>
+       </a>
+       <figcaption>Pipe and duct flashing</figcaption>
+      </figure>
+      <figure>
+       <a href="/images/services/commercial-roof-vent-penetration-condition.webp" aria-label="View full photo of rooftop exhaust assembly">
+        <img src="/images/services/commercial-roof-vent-penetration-condition.webp" alt="Rust at the joint between a curved duct and an exhaust housing" width="1800" height="1350" loading="lazy" decoding="async"/>
+       </a>
+       <figcaption>Rooftop exhaust assembly</figcaption>
+      </figure>
+      <figure class="wide-photo">
+       <a href="/images/services/commercial-roof-skylight-flashing-condition.webp" aria-label="View full photo of ridge vent flashing">
+        <img src="/images/services/commercial-roof-skylight-flashing-condition.webp" alt="Sheet metal flashing follows the roof ribs along the base of a screened vent" width="1800" height="1350" loading="lazy" decoding="async"/>
+       </a>
+       <figcaption>Ridge vent flashing</figcaption>
+      </figure>
+      <figure>
+       <a href="/images/services/commercial-industrial-metal-roof-pipework.webp" aria-label="View full photo of industrial roof and pipe racks">
+        <img src="/images/services/commercial-industrial-metal-roof-pipework.webp" alt="Overhead pipes crossing several metal roofs at an industrial plant" width="1350" height="1800" loading="lazy" decoding="async"/>
+       </a>
+       <figcaption>Industrial roof and pipe racks</figcaption>
+      </figure>
+      <figure>
+       <a href="/images/services/commercial-roof-stack-flashing-detail.webp" aria-label="View full photo of stack flashing detail">
+        <img src="/images/services/commercial-roof-stack-flashing-detail.webp" alt="Round metal collar and rectangular flashing where a stack meets the roof" width="1350" height="1800" loading="lazy" decoding="async"/>
+       </a>
+       <figcaption>Stack flashing detail</figcaption>
+      </figure>
+      <figure>
+       <a href="/images/services/commercial-roof-stack-flashing-overview.webp" aria-label="View full photo of capped exhaust stack">
+        <img src="/images/services/commercial-roof-stack-flashing-overview.webp" alt="A tall metal exhaust stack rising through a low roof beside pipework" width="1350" height="1800" loading="lazy" decoding="async"/>
+       </a>
+       <figcaption>Capped exhaust stack</figcaption>
+      </figure>
+      <figure>
+       <a href="/images/services/commercial-industrial-roof-pipe-rack.webp" aria-label="View full photo of roof edge beneath pipework">
+        <img src="/images/services/commercial-industrial-roof-pipe-rack.webp" alt="Brown perimeter trim at the corner of a white metal roof below a pipe rack" width="1350" height="1800" loading="lazy" decoding="async"/>
+       </a>
+       <figcaption>Roof edge beneath pipework</figcaption>
+      </figure>
+      <figure>
+       <a href="/images/services/commercial-metal-roof-finished-area.webp" aria-label="View full photo of roof-to-wall transition">
+        <img src="/images/services/commercial-metal-roof-finished-area.webp" alt="White roof panels meeting two taller metal walls at an inside corner" width="1350" height="1800" loading="lazy" decoding="async"/>
+       </a>
+       <figcaption>Roof-to-wall transition</figcaption>
+      </figure>
+      <figure>
+       <a href="/images/services/commercial-metal-roof-patch-detail.webp" aria-label="View full photo of individual panel repairs">
+        <img src="/images/services/commercial-metal-roof-patch-detail.webp" alt="Two sections of white patch material running across an older metal roof" width="1350" height="1800" loading="lazy" decoding="async"/>
+       </a>
+       <figcaption>Individual panel repairs</figcaption>
+      </figure>
+      <figure>
+       <a href="/images/services/commercial-industrial-roof-context.webp" aria-label="View full photo of ridge and eave details">
+        <img src="/images/services/commercial-industrial-roof-context.webp" alt="Raised vents along a metal roof ridge with brown trim at the eaves" width="1350" height="1800" loading="lazy" decoding="async"/>
+       </a>
+       <figcaption>Ridge and eave details</figcaption>
+      </figure>
+      <figure>
+       <a href="/images/services/commercial-metal-roof-restored-surface.webp" aria-label="View full photo of panel laps and edge trim">
+        <img src="/images/services/commercial-metal-roof-restored-surface.webp" alt="A line of panel overlaps extending to the dark trim along the roof edge" width="1350" height="1800" loading="lazy" decoding="async"/>
+       </a>
+       <figcaption>Panel laps and edge trim</figcaption>
       </figure>
      </div>
     </div>
