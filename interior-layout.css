@@ -86,6 +86,44 @@ body.site-page.unified-page {
 .unified-page main .interior-hero-copy p { max-width: 74ch; margin: 14px 0 0; font: 400 clamp(1rem,1.25vw,1.2rem)/1.5 Inter,sans-serif; color: white; }
 .interior-actions { display: flex; flex-wrap: wrap; gap: 20px; margin-top: 24px; }
 .interior-actions a { color: white; }
+
+/* Keep the navigation over the opening photo and sticky through the footer. */
+body.interior-hero-page {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.interior-hero-page > #home-navigation {
+  grid-area: 1 / 1 / 3;
+}
+
+.interior-hero-page > main {
+  grid-area: 1 / 1;
+}
+
+.interior-hero-page > .site-footer {
+  grid-area: 2 / 1;
+}
+
+.interior-hero-page main .interior-photo-hero {
+  padding-block-start: max(112px, 5vw);
+}
+
+.interior-hero-page .interior-photo-hero::before {
+  background: linear-gradient(180deg, rgb(8 16 23 / 68%) 95px, transparent 220px),
+              linear-gradient(0deg, #09131ef0, #09131e78 58%, transparent);
+}
+
+.interior-hero-page .interior-photo-hero .seo-breadcrumbs {
+  margin: 0 0 12px;
+  padding: 0;
+  color: #fff;
+}
+
+.interior-hero-page .interior-photo-hero .seo-breadcrumbs a {
+  color: inherit;
+}
+
 .interior-comparison { display:grid; gap:8px; grid-template-columns:repeat(3,minmax(0,1fr)); }
 .unified-page main .interior-comparison figure { position:relative; min-height:240px; margin:0; }
 .unified-page main .interior-comparison figure img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
